@@ -15,10 +15,19 @@ New-GAUserProperty creates a [[UserProperty object|GAUserProperty]] specific to 
 Aside from the -PropertyType property that is standard for all seven types, the remaining properties will change depending on which -PropertyType you select. The syntax and parameters for each are grouped in to the seven possible types below.
 
 ##General Parameters
-####Unique Parameters
 
 #####*PropertyType*
 The extended property type to create. Possible options are: address, email, externalid, im, organization, phone, and relation.
+
+---
+##Parameter Sets
+- [Address](#address)
+- [Email](#email)
+- [ExternalId](#externalid)
+- [Im](#im)
+- [Organization](#organization)
+- [Phone](#phone)
+- [Relation](#relation)
 
 
 ##Address
@@ -65,6 +74,7 @@ If this is the user's primary address. The addresses list may contain only one p
 #####*CountryCode*
 The country code. Uses the ISO 3166-1 standard.
 
+---
 
 ##Email
 ```powershell
@@ -83,6 +93,7 @@ Idicates if this is the user's primary email. Only one entry can be marked as pr
 #####*Type*
 The type of the email account. Valid values are: custom, home, other, work
 
+---
 
 ##ExternalId
 ```powershell
@@ -98,6 +109,7 @@ The type of the ID. Allowed values are: account, custom, customer, network, orga
 #####*Value*
 The value of the ID.
 
+---
 
 ##Im
 ```powershell
@@ -122,6 +134,7 @@ An IM protocol identifies the IM network. The value can be a custom network or t
 #####*Type*
 The type must be one of these values: custom, home, other, work
 
+---
 
 ##Organization
 ```powershell
@@ -161,6 +174,7 @@ The user's title within the organization, for example 'member' or 'engineer'.
 #####*Type*
 The type of organization. Possible values are: unknown, school, work, domain_only, custom
 
+---
 
 ##Phone
 ```powershell
@@ -179,7 +193,7 @@ The type of phone number. Allowed values are: custom, home, work, other, home_fa
 #####*CustomType*
 If the value of type is custom, this property contains the custom type.
 
-
+---
 
 ##Relation
 ```powershell

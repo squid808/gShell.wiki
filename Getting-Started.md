@@ -1,5 +1,47 @@
-Welcome to the gShell wiki! This page and the rest of the wiki are all in the process of being documented. Stay Tuned!
+##Welcome to gShell, now let's get started!
 
-If you'd like to check out a list of all Cmdlets that are currently available, check out the [[Cmdlets Index|Cmdlets-Index]].
+As an overview, you'll need to do the following steps to start using gShell
+1. [Install Prerequisites](#prerequisites)
+2. [Enable API](#enable-the-api)
+3. [Install gShell](#installation)
+4. [First cmdlet](#first-cmdlet)
+4. [Authenticate](#authentication)
 
-This will eventually have information on installation and some basic sample cmdlets...
+##Prerequisites
+In order to use gShell, you'll need PowerShell. To my knowledge, PowerShell only works on Windows XP and higher. (If you get it working on another OS somehow, let me know! I'll add instructions somewhere.)
+
+I recommend you have at least PowerShell 3.0, but if you're installing you may as well go ahead and install PowerShell 4.0. Both come as part of their respective Windows Management Framework installers which can be found along with a list of their own prerequisites on the [Windows PowerShell System Requirements](https://technet.microsoft.com/en-us/library/hh847769.aspx) page.
+
+##Enable the API
+You'll need to configure your Google Apps domain to allow the use of the APIs. If you haven't already, you can do so by following the *Provisioning API and Google Apps utilities* instructions on the [Administrative APIs](https://support.google.com/a/answer/60757?hl=en).
+
+##Installation
+Once you have the prerequisites installed and the API enabled for your domain(s), head on over to the [[Downloads]] page and find the newest version of gShell to install.
+
+##First Cmdlet
+Once you've installed go ahead and boot up PowerShell.
+
+**Note:** If you've never run PowerShell before you may run in to an issue at some point where you see an error regarding 'the execution of scripts'. If you do, you may want to read [this article](http://blogs.technet.com/b/heyscriptingguy/archive/2009/04/27/how-can-i-write-and-run-a-windows-powershell-script.aspx) that gives some PowerShell basics, and [this page](https://technet.microsoft.com/en-us/library/hh847748.aspx) that has more information specific to the execution policy.
+
+The first time you're in PowerShell after installing gShell, you'll need to import the module. That's as easy as typing the following:
+```powershell
+Import-Module gShell
+```
+
+You may see a pause and a brief loading bar, but once that's done you're ready to start using gShell!
+
+You'll need to authenticate yourself the first time you run, but that can be done by running pretty much any Cmdlet that talks to Google's servers. So, let's start with an easy one:
+
+```powershell
+Get-GAUser myuser mydomain.com
+```
+
+After you hit enter after typing that in with your own username and domain, your primary brower will open up taking you to a page asking you to authenticate. Just make sure you log in to (or are already logged in to) the domain and account you want to authenticate with, and follow the prompts. After you accept the browser window will either close itself or you'll see the message:
+
+  *Received verification code. Closing...*
+
+At that point you can go back to your PowerShell window and carry on!
+
+That's it! Once you get the information back you're all set and ready to go. From here you can take a look at the [[Cmdlets Index|Cmdlets-Index]] to see what other cmdlets are available and how to use them or do anything else.
+
+Enjoy!

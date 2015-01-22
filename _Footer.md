@@ -1,1 +1,1 @@
-[[News]] - [[Get Started|Getting-Started]] - [[Cmdlet Index|Cmdlets-Index]] - [[FAQ]] - [[Discussion|Discussion-Groups]] - [[Downloads]]
+[[News]] - [[Get Started|Getting-Started]] - [[Cmdlet Index|Cmdlets-Index]] - [[FAQ]] - [[Discussion|Discussion-Groups]] - [[Download]]
