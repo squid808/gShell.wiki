@@ -1,11 +1,11 @@
 ##Welcome to gShell, now let's get started!
 
-As an overview, you'll need to do the following steps to start using gShell
-1. [Install Prerequisites](#prerequisites)
-2. [Enable API](#enable-the-api)
-3. [Install gShell](#installation)
-4. [First cmdlet](#first-cmdlet)
-4. [Authenticate](#authentication)
+As an overview, you'll need to do the following steps to start using gShell.<br>
+1. [Install Prerequisites](#prerequisites)<br>
+2. [Enable API](#enable-the-api)<br>
+3. [Install gShell](#installation)<br>
+4. [First cmdlet](#first-cmdlet)<br>
+5. [Authenticate](#authentication)<br>
 
 ##Prerequisites
 In order to use gShell, you'll need PowerShell. To my knowledge, PowerShell only works on Windows XP and higher. (If you get it working on another OS somehow, let me know! I'll add instructions somewhere.)

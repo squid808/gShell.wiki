@@ -49,7 +49,9 @@ The new password for the account. Must be at least 8 characters and less than 10
 Indicates if the user is forced to change their password at next login.
 
 #####*PropertyCollection*
-If included sets all extended properties to the values found in the attached PropertyCollection. If a value is empty, it is ignored but not removed. To remove Properties from a user, see [[Remove-GAUserProperty|Remove-GAUserProperty]].
+If included sets all extended properties to the values found in the attached PropertyCollection. If a property value in the collection is empty, it is ignored and not removed. To remove Properties from a user, see [[Remove-GAUserProperty|Remove-GAUserProperty]].
+
+<font color="red">Important! When you are working with multiple properties of the same type, you MUST keep all of those properties in the PropertyCollection you are working with and pass them all back to Google, even if you didn't update all of them. For instance, if you have three Im objects and want to update one of them, you must retrieve all three in to a PropertyCollection, make your desired change, and then supply all three in a property collection. Otherwise, only the included Im object(s) would be saved to the User and the others would be lost!
 
 ####Other Parameters
 

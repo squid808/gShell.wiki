@@ -12,7 +12,7 @@ New-GAUserProperty [[-PropertyType] <GAUserPropertyType>] [-WhatIf [<SwitchParam
 ##Detailed Description
 New-GAUserProperty creates a [[UserProperty object|GAUserProperty]] specific to the type identified in the Cmdlet. It is important to identify the -PropertyType parameter as the first parameter if you are using the IntelliSense for auto-completion, otherwise you will see the default set of parameters for the *address* type only. See [[Working-With-User-Properties|Working-With-User-Properties]] for more information.
 
-Aside from the -PropertyType property that is standard for all seven types, the remaining properties will change depending on which -PropertyType you select. The syntax and parameters for each are grouped in to the seven possible types below.
+Aside from the ```-PropertyType``` property that is standard for all seven types, the remaining properties will change depending on which ```-PropertyType``` you select. The syntax and parameters for each are grouped in to the seven possible types below.
 
 ##General Parameters
 

@@ -24,7 +24,7 @@ $Phone = New-GAUserProperty -PropertyType phone -Type callback -Value "867-5309"
 
 ###Adding to the Collections
 
-The collections have methods on them which allow easy adding of any GAUserProperty type object. Given a collection $UPC and a property $Phone, you can do the following:
+The collections have methods on them which allow easy adding of any [[GAUserProperty]] type object. Given a collection $UPC and a property $Phone, you can do the following:
 ```powershell
 $UPC.Add($Phone)
 ```
@@ -39,6 +39,10 @@ Once you have the GAUserPropertyCollection all set up, you need to update the us
 ```powershell
 Set-GAUser MyUser -PropertyCollection $UPC
 ```
+
+**Important! If you want to update or add only one User Property, you MUST first retrieve the collection of all types of that property and work with the set of properties as a whole.**
+
+For instance, if you have a user with three Im properties already saved and you want to update the third one, you must first retrieve all three Im properties, make the desired changes and then put all three Im properties back in to a collection to pass to Set-GAUser. If you do not, Google will only save the one that you provided in the collection and all other Im type properties will be lost.
 
 **Note:** If any property types in the collection are null (empty), they will be ignored. If you want to delete any of these 7 properties, you'll need to use the separate ```[[Remove-GAUserProperty]]``` cmdlet.
 
