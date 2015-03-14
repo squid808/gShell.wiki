@@ -9,11 +9,11 @@ Get-GAGroupMember [-GroupName] <String> [[-UserName] <String>] [[-Members] [<Swi
 ```
 
 ```powershell
-Get-GAGroupMember [-All] [<SwitchParameter>] [[-Cache] [<SwitchParameter>]] [[-ForceCacheReload] [<SwitchParameter>]] [[-Members] [<SwitchParameter>]] [[-Managers] [<SwitchParameter>]] [[-Owners] [<SwitchParameter>]] [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAGroupMember [-All] [<SwitchParameter>] [<SwitchParameter>]] [[-Members] [<SwitchParameter>]] [[-Managers] [<SwitchParameter>]] [[-Owners] [<SwitchParameter>]] [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ##Detailed Description
-Get-GAGroupMember allows you retrieve one Member from a Group, all Members for one Group, or all Members for all Groups in a Google Apps domain. It supports the gShell [[Caching|Caching]] and [[Max Results|Max-Results]] functionality.
+Get-GAGroupMember allows you retrieve one Member from a Group, all Members for one Group, or all Members for all Groups in a Google Apps domain. It supports the gShell [[Max Results|Max-Results]] functionality.
 
 If you retrieve one Member or all Members from one group, you will get a Member object. Multiple results will return a List<> of Member objects, and if you get all members in the domain (which will take a while) you will get a [[gShell Multi-Group Members List|GAMultiGroupMembersList]].
 
@@ -27,8 +27,6 @@ If you retrieve one Member or all Members from one group, you will get a Member 
 ***Standard GroupMember Parameters*** - GroupName, UserName, Domain
 
 ***Common Get All Parameters*** - All, MaxResults
-
-***Cache Parameters*** - Cache, ForceCacheReload
 
 ##Examples
 
@@ -44,3 +42,5 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+
+######Edited: 3/13/2015

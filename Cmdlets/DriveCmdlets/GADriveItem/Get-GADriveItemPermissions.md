@@ -1,5 +1,8 @@
 #Get-GADriveItemPermissions
 
+#WARNING:
+<font color="red">***As of release 0.0.6.0 this Cmdlet has been discontinued. This is due to a change in the underlying code which caused this Cmdlet to no longer work. This Cmdlet will return in another form in the future. Sorry for any inconvenience.***</font>
+
 ##Summary
 Retrieve the permissions for one or more Google Drive items
 
@@ -39,3 +42,5 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+
+######Edited: 3/13/2015

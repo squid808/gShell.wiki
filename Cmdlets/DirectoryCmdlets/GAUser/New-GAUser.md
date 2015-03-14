@@ -5,11 +5,11 @@ Create a new Google Apps user.
 
 ##Syntax
 ```powershell
-New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ```powershell
-New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ##Detailed Description
@@ -45,6 +45,9 @@ If true, the user's IP address is white listed.
 #####*ChangePasswordAtNextLogin*
 Indicates if the user is forced to change their password at next login.
 
+#####*OrgUnitPath*
+The full path of the parent organization associated with the user. If the parent organization is the top-level, it is represented as a forward slash (/).
+
 ####Other Parameters
 
 ***Standard User Parameters*** - UserName, Domain
@@ -63,3 +66,5 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+
+######Edited: 3/13/2015

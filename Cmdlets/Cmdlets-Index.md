@@ -1,6 +1,7 @@
 #gShell Cmdlets
-Below you will find a comprehensive list of all cmdlets currently available in gShell.
+Below you will find a comprehensive list of all cmdlets currently available in gShell, sorted by the API they reference.
 
+#Directory API
 ###Users
 - [[Get-GAUser|Get-GAUser]]
 - [[Set-GAUser|Set-GAUser]]
@@ -31,9 +32,17 @@ Below you will find a comprehensive list of all cmdlets currently available in g
 - [[Add-GAGroupMember|Add-GAGroupMember]]
 - [[Remove-GAGroupMember|Remove-GAGroupMember]]
 
+#Drive API
 ###Drive
-- [[Get-GADriveItem|Get-GADriveItem]]
-- [[Get-GADriveItemPermissions|Get-GADriveItemPermissions]]
+- [[Get-GADriveItem|Get-GADriveItem]] (Discontinued)
+- [[Get-GADriveItemPermissions|Get-GADriveItemPermissions]] (Discontinued)
+
+#Reports API
+- [[Get-GRepActivity|Get-GRepActivity]]
+- [[Watch-GRepActivity|Watch-GRepActivity]]
+- [[Stop-GRepChannel|Stop-GRepChannel]]
+- [[Get-GRepCustomerUsageReport|Get-GRepCustomerUsageReport]]
+- [[Get-GRepUserUsageReport|Get-GRepUserUsageReport]]
 
 ###gShell Helper Cmdlets#
 - [[Get-GADefaultDomain|Get-GADefaultDomain]]
@@ -41,3 +50,5 @@ Below you will find a comprehensive list of all cmdlets currently available in g
 - [[Get-GASavedDomainList|Get-GASavedDomainList]]
 - [[Remove-GASavedDomain|Remove-GASavedDomain]]
 - [[Set-GAServiceAccount|Set-GAServiceAccount]]
+
+######Edited: 3/13/2015

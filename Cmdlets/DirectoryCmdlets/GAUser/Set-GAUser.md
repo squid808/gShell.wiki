@@ -5,15 +5,15 @@ Update an existing Google Apps user.
 
 ##Syntax
 ```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-NewPassword] <String>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-NewPassword] <String>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
 ```
 
 ##Detailed Description
@@ -48,6 +48,9 @@ The new password for the account. Must be at least 8 characters and less than 10
 #####*ChangePasswordAtNextLogin*
 Indicates if the user is forced to change their password at next login.
 
+#####*OrgUnitPath*
+The full path of the parent organization associated with the user. If the parent organization is the top-level, it is represented as a forward slash (/).
+
 #####*PropertyCollection*
 If included sets all extended properties to the values found in the attached PropertyCollection. If a property value in the collection is empty, it is ignored and not removed. To remove Properties from a user, see [[Remove-GAUserProperty|Remove-GAUserProperty]].
 
@@ -71,3 +74,5 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+
+######Edited: 3/13/2015

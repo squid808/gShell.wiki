@@ -17,7 +17,7 @@ Get-GAUserAlias [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Doma
 ```
 
 ##Detailed Description
-Get-GAUserAlias allows you retrieve one or all UserAliases in a Google Apps domain. It supports the gShell [[Caching|Caching]] and [[Max Results|Max-Results]] functionality.
+Get-GAUserAlias allows you retrieve one or all UserAliases in a Google Apps domain. It supports the gShell [[Max Results|Max-Results]] functionality.
 
 You have the option to look for all of one user's aliases by name or to get all user aliases in the domain (up to the maximum, if specified).
 
@@ -30,8 +30,6 @@ You have the option to look for all of one user's aliases by name or to get all 
 ***Standard User Parameters*** - UserName, Domain
 
 ***Common Get All Parameters*** - All, MaxResults
-
-***Cache Parameters*** - Cache, ForceCacheReload
 
 ##Examples
 
@@ -47,3 +45,5 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+
+######Edited: 3/13/2015

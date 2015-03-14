@@ -5,32 +5,31 @@ Retrieve one or more Google Apps groups.
 
 ##Syntax
 ```powershell
-Get-GAGroup [-MaxResults <Int32>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAGroup [[-Domain] <string>] [-UserName] <string> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ```powershell
-Get-GAGroup [-GroupName] <String> [-MaxResults <Int32>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAGroup [-GroupName] <string> [[-Domain] <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ```powershell
-Get-GAGroup [-All] [<SwitchParameter>] [[-Cache] [<SwitchParameter>]] [[-ForceCacheReload] [<SwitchParameter>]] [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAGroup [[-Domain] <string>] [-All] [-MaxResults <int>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ##Detailed Description
-Get-GAGroup allows you retrieve one or all Groups in a Google Apps domain. It supports the gShell [[Caching|Caching]] and [[Max Results|Max-Results]] functionality.
+Get-GAGroup allows you retrieve one or all Groups in a Google Apps domain. It supports the gShell [[Max Results|Max-Results]] functionality.
 
-You have the option to look for one group by name or to get all groups in the domain (up to the maximum, if specified).
+You have the option to look for one group by name or to get all groups in the domain (up to the maximum, if specified). You can also look up all the groups for one particular user.
 
 ##Parameters
 ####Unique Parameters
-None
+#####*UserName*
+The user for whom you want to get all the groups. This will retrieve group memberships both in and outside of your domain.
 
 ####*Other Parameters*
 ***Standard Group Parameters*** - GroupName, Domain
 
 ***Common Get All Parameters*** - All, MaxResults
-
-***Cache Parameters*** - Cache, ForceCacheReload
 
 
 
@@ -49,4 +48,4 @@ Command Prompt: *C:\PS>*
 
 ##See Also
 
-######Edited: 1/19/2015
+######Edited: 3/13/2015
