@@ -1,5 +1,6 @@
 #Using gShell with C# and .Net
 gShell can be used with C# and .Net to allow you to simply make API calls, wrapping themselves in the secure gShell authentication files. It only takes a few steps.
+
 1. Build or install gShell as you normally would (installing is easier - someday I'll try to set this up with NuGet)
 2. Reference the gShell .dll file in your project (if you need the google APIs, I recommend using NuGet to add them as well)
 3. In your project, create a new service, authenticate that service once for each domain you need to use it with and begin making your method calls:
