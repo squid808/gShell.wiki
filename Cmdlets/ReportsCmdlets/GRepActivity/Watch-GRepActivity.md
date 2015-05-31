@@ -5,11 +5,17 @@ Start receiving notifications for account activities.
 
 ##Syntax
 ```powershell
-Watch-GRepActivity [-ApplicationName] <string> [-UserKey] <string> [-EventName <string>] [-Filters <string>] [-Id <string>] [-Token <string>] [-Expiration <long>] [-Type <string>] [-Address <string>] [-Payload <bool>] [-Ttl <string>] [-Domain <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Watch-GRepActivity [-ApplicationName] <ApplicationName> {admin | calendar
+    | drive | login | token} [-UserKey] <string> [-EventName <string>]
+    [-Filters <string>] [-Id <string>] [-Token <string>] [-Expiration <long>]
+    [-Type <string>] [-Address <string>] [-Payload <bool>] [-Ttl <string>]
+    [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Watch-GRepActivity allows you to initiate the process to start receiving notifications for account activities. Once you have set something to be watched, you will need a way to [Receive Push Notifications](https://developers.google.com/admin-sdk/reports/v1/guides/push).
+
+For more information, see the [Reports API Activities Reference](https://developers.google.com/admin-sdk/reports/v1/reference/activities).
 
 ##Parameters
 ####[API Parameters](https://developers.google.com/admin-sdk/reports/v1/reference/activities/watch)

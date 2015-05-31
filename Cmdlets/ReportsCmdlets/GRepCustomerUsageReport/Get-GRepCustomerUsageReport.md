@@ -5,15 +5,19 @@ Retrieves a report which is a collection of properties and statistics for a spec
 
 ##Syntax
 ```powershell
-Get-GRepCustomerUsageReport [-Date] <datetime> [[-CustomerId] <string>] [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
-```
+Get-GRepCustomerUsageReport [-Date] <datetime> [[-CustomerId] <string>]
+    [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain <string>]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Get-GRepCustomerUsageReport [-DateString] <string> [[-CustomerId] <string>] [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
+Get-GRepCustomerUsageReport [-DateString] <string> [[-CustomerId]
+    <string>] [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain
+    <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
-Get-GRepCustomerUsageReport returns Google Apps service activities within and account. These reports can be customized and filtered for specific usage information. The maximum time period for each report is the last 180 days. For more information [click here](https://developers.google.com/admin-sdk/reports/v1/reference/customerUsageReports/get).
+Get-GRepCustomerUsageReport returns Google Apps service activities within and account. These reports can be customized and filtered for specific usage information. The maximum time period for each report is the last 180 days.
+
+For more information, see the [Reports API CustomerUsageReports Reference](https://developers.google.com/admin-sdk/reports/v1/reference/customerUsageReports).
 
 ##Parameters
 ####[API Parameters](https://developers.google.com/admin-sdk/reports/v1/reference/customerUsageReports/get)

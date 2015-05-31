@@ -5,11 +5,14 @@ Stop watching for changes to a resource.
 
 ##Syntax
 ```powershell
-Stop-GRepChannel -Id <string> -ResourceId <string> [-Force] [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
+Stop-GRepChannel -Id <string> -ResourceId <string> [-Force] [-Domain
+    <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Stop watching for changes to a resource. Seriously.
+
+For more information, see the [Reports API Channels Reference](https://developers.google.com/admin-sdk/reports/v1/reference/channels).
 
 ##Parameters
 ####[API Parameters](https://developers.google.com/admin-sdk/reports/v1/reference/channels/stop)

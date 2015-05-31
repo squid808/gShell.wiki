@@ -1,11 +1,12 @@
 #Set-GAServiceAccount
 
 ##Summary
-Set the Service Account used by gShell when using non-admin cmdlets.
+Set the Service Account used by gShell when using non-admin cmdlets. This cmdlet has been disabled in the current release for development.
 
 ##Syntax
 ```powershell
-Set-GAServiceAccount [-Email] <String> [-CertificatePath] <String> [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAServiceAccount [-Email] <string> [-CertificatePath] <string>
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description

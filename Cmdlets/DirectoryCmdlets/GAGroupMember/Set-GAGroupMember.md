@@ -5,15 +5,15 @@ Update the role of an existing Google Apps group member.
 
 ##Syntax
 ```powershell
-Set-GAGroupMember [-GroupName] <String> [-UserName] <String> [-Role] <GroupMembershipRoles> [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
-
-```powershell
-Set-GAGroupMember [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAGroupMember [-GroupName] <string> [[-Domain] <string>] [-UserName]
+    <string> [-Role] <GroupMembershipRoles> {MEMBER | MANAGER | OWNER}
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Set-GAGroupMember allows you to update the role of an existing Google Apps group member.
+
+For more information, see the [Directory API Members Reference](https://developers.google.com/admin-sdk/directory/v1/reference/members).
 
 ##Parameters
 ####Unique Parameters

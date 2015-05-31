@@ -6,19 +6,22 @@
 ```powershell
 
 ```
-- Param1
-- Param2
 
 ##Detailed Description
+CMDLETNAME allows you to ____.
+
+For more information, see the [API Reference]().
 
 ##Parameters
+####[API Parameters]()
+#####*PARAMHERE*
 
-##Parameters
-####Unique Parameters
+####*Other Parameters*
+***Standard Parameters*** - Domain
 
-#####*PARAM*
+***Common Get All Parameters*** - All, MaxResults
 
-####Other Parameters
+***Are-you-sure Parameters*** - Force
 
 ##Examples
 

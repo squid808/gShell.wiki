@@ -1,4 +1,58 @@
 #Most Recent News
+###2015/04/15 - gShell [[v.0.0.7.0 Released|Downloads]]!
+This release is not too shabby, featuring a ton of new stuff (41 Cmdlets - whoa)!
+- A new way to control the scopes (permissions ) you want to grant to gShell, via an interactive wizard!
+- The ability to set your *very own* Client Secrets, so you can set up a Google Project and have your own API quotas!
+- The rest of the massive Directory APIs... in Cmdlet form!
+- The Discovery API, *also* in Cmdlet form!
+- Refactored gShell Utility Cmdlets!
+- The Wiki can now be updated by anyone! From now on, Wiki Pages will get the bare minimum information - this will allow me to spend more time on the project, and less on writing things up. Plus you can add examples, fix typos, etc.
+
+Here's the list of APIs that finish out the Admin [Directory API](https://developers.google.com/admin-sdk/directory/).
+
+- **Asp:**
+  [[Get-GAAsp]], [[Remove-GAAsp]]
+- **Channel:**
+  [[Stop-GAChannel]]
+- **Chrome OS Device:**
+  [[Get-GAChromeosdevice]], [[Set-GAChromeosdevice]]
+- **Mobile Device:**
+  [[Get-GAMobiledevice]], [[Remove-GAMobiledevice]], [[Invoke-GAMobiledevice]]
+- **Notification:**
+  [[Get-GANotification]], [[Remove-GANotification]], [[Set-GANotification]]
+- **Org Unit:**
+  [[New-GAOrgUnit]], [[Get-GAOrgUnit]], [[Remove-GAOrgUnit]], [[Set-GAOrgUnit]]
+- **Schema:**
+  [[Get-GASchema]], [[Remove-GASchema]], [[Set-GASchema]], [[New-GASchema]], [[Add-GASchema]]
+- **SchemaField:**
+  [[New-GASchemaField]], [[New-GASchemaFieldCollection]]
+- **Token:**
+  [[Get-GAToken]], [[Remove-GAToken]]
+- **User Photo:**
+  [[Get-GAUserPhoto]], [[Remove-GAUserPhoto]], [[Set-GAUserPhoto]]
+- **Verification Code:**
+  [[Get-GAVerificationCode]], [[Revoke-GAVerificationCode]], [[New-GAVerificationCode]]
+
+The Discovery API doesn't need authentication because it just provides you with a list of information on the APIs. So meta!
+- **List**
+  [[Get-GDiscoveryList]]
+- **RestData**
+  [[Get-GDiscoveryRestData]]
+
+In addition, I have altered some of the gShell Utility Cmdlets (both the names and the functionality), and added a very important new one!
+- **Client Secrets:**
+  [[Get-gShellClientSecrets]], [[Set-gShellClientSecrets]], [[Remove-gShellClientSecrets]]
+- **Domain:**
+  [[Get-gShellDomain]], [[Set-gShellDomain]], [[Remove-gShellDomain]]
+- **User:**
+  [[Get-gShellUser]], [[Remove-gShellUser]]
+- **Scope Manager:**
+  [[Invoke-ScopeManager]]
+
+#####About the Scope Manager - What and Why?
+Now when you try to run gShell for the first time (or with a new domain or user) you will *automatically* be prompted to run through the same kind of scope wizard that you'll find if you manually run Invoke-ScopeManager. The best part is that once you authenticate you'll be returned to gShell without interrupting the rest of your Cmdlet. Sweet!
+
+#OlderNews
 ###2015/03/13 - gShell [[v.0.0.6.0 Released|Downloads]]!
 And what a release it is! The biggest news of this release is that gShell is now available for .Net developers and PowerShell users alike! All the power of the gShell authentication system bundled up in a tidy package, allowing you to make API calls in as little as three lines. Check out the [[DotNet Guide|Dotnet-Guide]] for more info on that.
 
@@ -21,11 +75,6 @@ Finally, I've removed the GADrive cmdlets for now. Based on the restructuring of
 
 Find this release on the [[Downloads]] page.
 
-Enjoy!
-
-
-
-#OlderNews
 ###2015/01/19 - gShell v.0.0.5.0 Released!
 In this release, a few bugs have been worked out and some new functionality has been added. In addition, the project has been moved from Google Code to Github.
 

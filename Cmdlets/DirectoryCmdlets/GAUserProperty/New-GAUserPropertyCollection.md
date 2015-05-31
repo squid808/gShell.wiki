@@ -5,7 +5,7 @@ Create a new GAUserPropertyCollection object in Powershell. Does not make change
 
 ##Syntax
 ```powershell
-New-GAUserPropertyCollection [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+New-GAUserPropertyCollection [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description

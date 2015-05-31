@@ -5,15 +5,21 @@ Retrieves a report which is a collection of properties and statistics for a set 
 
 ##Syntax
 ```powershell
-Get-GRepUserUsageReport [-Date] <datetime> [-UserKey] <string> [[-CustomerId] <string>] [[-Filters] <string>] [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
+Get-GRepUserUsageReport [-Date] <datetime> [-UserKey] <string>
+    [[-CustomerId] <string>] [[-Filters] <string>] [[-Parameters] <string>]
+    [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 
-```powershell
-Get-GRepUserUsageReport [-DateString] <string> [-UserKey] <string> [[-CustomerId] <string>] [[-Filters] <string>] [[-Parameters] <string>] [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-GRepUserUsageReport [-DateString] <string> [-UserKey] <string>
+    [[-CustomerId] <string>] [[-Filters] <string>] [[-Parameters] <string>]
+    [[-MaxResults] <int>] [-Domain <string>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description
-Get-GRepUserUsageReport returns Google Apps service activities across your account's users. For more information [click here](https://developers.google.com/admin-sdk/reports/v1/reference/userUsageReport).
+Get-GRepUserUsageReport returns Google Apps service activities across your account's users.
+
+For more information, see the [Reports API UserUsageReport Reference](https://developers.google.com/admin-sdk/reports/v1/reference/userUsageReport).
 
 ##Parameters
 ####[API Parameters](https://developers.google.com/admin-sdk/reports/v1/reference/userUsageReport)

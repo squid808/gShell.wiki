@@ -5,11 +5,13 @@ Create a new Google Apps group.
 
 ##Syntax
 ```powershell
-New-GAGroup [-GroupName] <String> [[-FormattedName] <String>] [[-Description] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+New-GAGroup [-GroupName] <string> [[-Domain] <string>] [[-FormattedName]
+    <string>] [[-Description] <string>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description
-New-GAGroup allows you to create a new Google Apps group.
+New-GAGroup allows you to create a new Google Apps group. For more information, see the [Directory API Groups Reference](https://developers.google.com/admin-sdk/directory/v1/reference/groups).
 
 ##Parameters
 ####Unique Parameters

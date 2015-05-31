@@ -5,15 +5,23 @@ Create a new Google Apps user.
 
 ##Syntax
 ```powershell
-New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+New-GAUser [-UserName] <string> [[-Domain] <string>] [-GivenName] <string>
+    [-FamilyName] <string> [[-PasswordLength] <int>] [[-ShowNewPassword]]
+    [[-IncludeInDirectory] <bool>] [[-Suspended] <bool>] [[-IpWhiteListed]
+    <bool>] [[-ChangePasswordAtNextLogin] <bool>] [-OrgUnitPath <string>]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>] [[-IncludeInDirectory] <Nullable`1[Boolean]>] [[-Suspended] <Nullable`1[Boolean]>] [[-IpWhiteListed] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+New-GAUser [-UserName] <string> [[-Domain] <string>] [-GivenName] <string>
+    [-FamilyName] <string> [[-Password] <string>] [[-IncludeInDirectory]
+    <bool>] [[-Suspended] <bool>] [[-IpWhiteListed] <bool>]
+    [[-ChangePasswordAtNextLogin] <bool>] [-OrgUnitPath <string>] [-WhatIf]
+    [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 New-GAGroup allows you to create a new Google Apps user.
+
+For more information, see the [Directory API Users Reference](https://developers.google.com/admin-sdk/directory/v1/reference/users).
 
 ##Parameters
 ####Unique Parameters

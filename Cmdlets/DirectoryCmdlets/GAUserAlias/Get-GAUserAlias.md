@@ -5,21 +5,20 @@ Retrieve one or more Google Apps aliases.
 
 ##Syntax
 ```powershell
-Get-GAUserAlias [-UserName] <String> [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Get-GAUserAlias [-UserName] <string> [[-Domain] <string>] [-WhatIf]
+    [-Confirm]  [<CommonParameters>]
 
-```powershell
-Get-GAUserAlias [[-All] [<SwitchParameter>]] [[-Cache] [<SwitchParameter>]] [[-ForceCacheReload] [<SwitchParameter>]] [[-ReturnGoogleAPIObjects] [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
-
-```powershell
-Get-GAUserAlias [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAUserAlias [[-Domain] <string>] [[-All]] [[-Cache]]
+    [[-ForceCacheReload]] [[-ReturnGoogleAPIObjects]] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description
 Get-GAUserAlias allows you retrieve one or all UserAliases in a Google Apps domain. It supports the gShell [[Max Results|Max-Results]] functionality.
 
 You have the option to look for all of one user's aliases by name or to get all user aliases in the domain (up to the maximum, if specified).
+
+For more information, see the [Directory API Users.aliases Reference](https://developers.google.com/admin-sdk/directory/v1/reference/users/aliases).
 
 ##Parameters
 ####Unique Parameters

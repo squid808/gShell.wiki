@@ -5,15 +5,15 @@ Remove an existing Google Apps group.
 
 ##Syntax
 ```powershell
-Remove-GAGroup [-GroupName] <String> [[-Force] [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Remove-GAGroup [-GroupName] <string> [[-Domain] <string>] [[-Force]]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Remove-GAGroup [-GAGroupObject] <Group> [[-Force] [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Remove-GAGroup [[-Domain] <string>] [[-Force]] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description
-Remove-GAGroup allows for the deletion of an existing Google Apps group from the server. This action should be considered permanent.
+Remove-GAGroup allows for the deletion of an existing Google Apps group from the server. This action should be considered permanent. For more information, see the [Directory API Groups Reference](https://developers.google.com/admin-sdk/directory/v1/reference/groups).
 
 ##Parameters
 ####Unique Parameters

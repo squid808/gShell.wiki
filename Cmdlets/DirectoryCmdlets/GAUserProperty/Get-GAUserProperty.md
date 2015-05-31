@@ -5,11 +5,14 @@ Retrieve one or all extra properties for a Google Apps user.
 
 ##Syntax
 ```powershell
-Get-GAUserProperty [[-GShellObject] <GShellUserObject>] [[-PropertyType] <GAUserPropertyType>] [[-UserName] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Get-GAUserProperty [[-UserName] <string>] [[-Domain] <string>]
+    [[-GShellObject] <GShellUserObject>] [-PropertyType] <GAUserPropertyType>
+    {address | email | externalid | im | organization | phone | relation}
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Get-GAUserProperty [[-GShellObject] <GShellUserObject>] [[-AllTypes] [<SwitchParameter>]] [[-UserName] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Get-GAUserProperty [[-UserName] <string>] [[-Domain] <string>]
+    [[-GShellObject] <GShellUserObject>] [-AllTypes] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description

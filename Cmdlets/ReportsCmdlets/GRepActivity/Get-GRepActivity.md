@@ -5,15 +5,23 @@ Retrieves a list of activities for a specific customer's account and application
 
 ##Syntax
 ```powershell
-Get-GRepActivity [-ApplicationName] <string> [-UserKey] <string> [[-MaxResults] <int>] [-CustomerId <string>] [-ActorIpAddress <string>] [-StartDateTime <datetime>] [-EndDateTime <datetime>] [-EventName <string>] [-Filters <string>] [-Domain <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
+Get-GRepActivity [-ApplicationName] <ApplicationName> {admin | calendar |
+    drive | login | token} [-UserKey] <string> [[-MaxResults] <int>]
+    [-CustomerId <string>] [-ActorIpAddress <string>] [-StartDateTime
+    <datetime>] [-EndDateTime <datetime>] [-EventName <string>] [-Filters
+    <string>] [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Get-GRepActivity [-ApplicationName] <string> [-UserKey] <string> [[-MaxResults] <int>] [-CustomerId <string>] [-ActorIpAddress <string>] [-StartTime <string>] [-EndTime <string>] [-EventName <string>] [-Filters <string>] [-Domain <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
+Get-GRepActivity [-ApplicationName] <ApplicationName> {admin | calendar |
+    drive | login | token} [-UserKey] <string> [[-MaxResults] <int>]
+    [-CustomerId <string>] [-ActorIpAddress <string>] [-StartTime <string>]
+    [-EndTime <string>] [-EventName <string>] [-Filters <string>] [-Domain
+    <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
-Get-GRepActivity allows you to
+Get-GRepActivity allows you to retrieve a list of activities for... you know what, just read the summary.
+
+For more information, see the [Reports API Activities Reference](https://developers.google.com/admin-sdk/reports/v1/reference/activities).
 
 ##Parameters
 ####[API Parameters](https://developers.google.com/admin-sdk/reports/v1/reference/activities/list)

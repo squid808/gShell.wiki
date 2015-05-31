@@ -5,11 +5,15 @@ Update the settings of an existing Google Apps group.
 
 ##Syntax
 ```powershell
-Set-GAGroup [-GroupName] <String> [[-NewDescription] <String>] [[-NewName] <String>] [[-NewEmailAddress] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAGroup [-GroupName] <string> [[-Domain] <string>] [[-NewDescription]
+    <string>] [[-NewName] <string>] [[-NewEmailAddress] <string>] [-WhatIf]
+    [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Set-GAGroup allows you to update one or more settings of an existing Google Apps Group. The GroupName is the existing GroupName of the address (the bit before @domain.com). This is required to identify the group that needs to be changed.
+
+For more information, see the [Directory API Groups Reference](https://developers.google.com/admin-sdk/directory/v1/reference/groups).
 
 ##Parameters
 ####Unique Parameters

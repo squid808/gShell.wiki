@@ -6,7 +6,14 @@ Create a new GAUserProperty object in Powershell. Does not make changes on the s
 ##Syntax
 The Syntax for each Property Type is different. See below for details.
 ```powershell
-New-GAUserProperty [[-PropertyType] <GAUserPropertyType>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [Additional Type-Specific Parameters[]] [<CommonParameters>]
+New-GAUserProperty [[-PropertyType] <GAUserPropertyType> {address | email
+    | externalid | im | organization | phone | relation}] [-Type]
+    <GAUserAddressType> {custom | home | work | other} [[-CustomType]
+    <string>] [[-SourceIsStructured] <bool>] [[-Formatted] <string>] [[-PoBox]
+    <string>] [[-ExtendedAddress] <string>] [[-StreetAddress] <string>]
+    [[-Locality] <string>] [[-Region] <string>] [[-PostalCode] <string>]
+    [[-Country] <string>] [[-Primary] <bool>] [[-CountryCode] <string>]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description

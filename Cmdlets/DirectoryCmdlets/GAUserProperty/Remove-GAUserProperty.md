@@ -8,19 +8,20 @@ Remove one or more properties from a Google Apps user.
 
 ##Syntax
 ```powershell
-Remove-GAUserProperty [-GShellObject <GShellUserObject>] [[-PropertyType] <GAUserPropertyType>] [[-ClearType] [<SwitchParameter>]] [[-Force] [<SwitchParameter>]] [[-UserName] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Remove-GAUserProperty [[-UserName] <string>] [[-Domain] <string>]
+    [[-PropertyType] <GAUserPropertyType> {address | email | externalid | im |
+    organization | phone | relation}] [[-Index] <int>] [[-Force]]
+    [-GShellObject <GShellUserObject>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 
-```powershell
-Remove-GAUserProperty [-GShellObject <GShellUserObject>] [[-PropertyType] <GAUserPropertyType>] [[-Index] <Int32>] [[-Force] [<SwitchParameter>]] [[-UserName] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Remove-GAUserProperty [[-UserName] <string>] [[-Domain] <string>]
+    [[-PropertyType] <GAUserPropertyType> {address | email | externalid | im |
+    organization | phone | relation}] [[-ClearType]] [[-Force]] [-GShellObject
+    <GShellUserObject>] [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Remove-GAUserProperty [-GShellObject <GShellUserObject>] [[-ClearAll] [<SwitchParameter>]] [[-Force] [<SwitchParameter>]] [[-UserName] <String>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
-
-```powershell
-Remove-GAUserProperty [-GShellObject <GShellUserObject>] [[-Force] [<SwitchParameter>]] [[-UserName] <String>] [-MaxResults <Int32>] [-MultiDomain [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Remove-GAUserProperty [[-UserName] <string>] [[-Domain] <string>]
+    [[-ClearAll]] [[-Force]] [-GShellObject <GShellUserObject>] [-WhatIf]
+    [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description

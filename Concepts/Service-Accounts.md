@@ -6,6 +6,6 @@ Most Cmdlets for Google Apps require that you have authenticated as an administr
 In order to use a Service Account, you will need to take some additional steps.
 
 ###Overview
-IOU
+This feature has not been implented fully yet. Stay tuned!
 
 ###Details

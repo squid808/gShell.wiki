@@ -5,21 +5,33 @@ Update an existing Google Apps user.
 
 ##Syntax
 ```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Set-GAUser [-UserName] <string> [[-Domain] <string>] [[-NewGivenName]
+    <string>] [[-NewFamilyName] <string>] [[-NewUserName] <string>]
+    [[-Suspended] <bool>] [[-ChangePasswordAtNextLogin] <bool>] [-OrgUnitPath
+    <string>] [-PropertyCollection <GAUserPropertyCollection>] [-WhatIf]
+    [-Confirm]  [<CommonParameters>]
 
-```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-NewPassword] <String>] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Set-GAUser [-UserName] <string> [[-Domain] <string>] [[-NewGivenName]
+    <string>] [[-NewFamilyName] <string>] [[-NewUserName] <string>]
+    [[-Suspended] <bool>] [[-NewPassword] <string>]
+    [[-ChangePasswordAtNextLogin] <bool>] [-OrgUnitPath <string>]
+    [-PropertyCollection <GAUserPropertyCollection>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 
-```powershell
-Set-GAUser [-UserName] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>] [[-Suspended] <Nullable`1[Boolean]>] [[-PasswordLength] <Nullable`1[Int32]>] [[-ShowNewPassword] [<SwitchParameter>]] [[-ChangePasswordAtNextLogin] <Nullable`1[Boolean]>] [[-OrgUnitPath] <String>] [-PropertyCollection <GAUserPropertyCollection>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Set-GAUser [-UserName] <string> [[-Domain] <string>] [[-NewGivenName]
+    <string>] [[-NewFamilyName] <string>] [[-NewUserName] <string>]
+    [[-Suspended] <bool>] [[-PasswordLength] <int>] [[-ShowNewPassword]]
+    [[-ChangePasswordAtNextLogin] <bool>] [-OrgUnitPath <string>]
+    [-PropertyCollection <GAUserPropertyCollection>] [-WhatIf] [-Confirm]  
+    [<CommonParameters>]
 ```
 
 ##Detailed Description
 Set-GAUser allows you to update one or more settings of an existing Google Apps User. The UserName is the existing UserName of the address (the bit before @domain.com). This is required to identify the user that needs to be changed.
 
-This Cmdlet can be used in conjunction with the products of [[Get-GAUserProperty|Get-GAUserProperty]], [[New-GAUserProperty|New-GAUserProperty]] and [[New-GAUerPropertyCollection|New-GAUerPropertyCollection]]. See [[Working-With-User-Properties|Working-With-User-Properties]] for more information.
+This Cmdlet can be used in conjunction with the products of [[Get-GAUserProperty|Get-GAUserProperty]], [[New-GAUserProperty|New-GAUserProperty]] and [[New-GAUerPropertyCollection|New-GAUerPropertyCollection]]. See [[Working-With-User-Properties|Working-With-User-Properties]] for more information on gShell's User Properties.
+
+For more information, see the [Directory API Users Reference](https://developers.google.com/admin-sdk/directory/v1/reference/users).
 
 ##Parameters
 ####Unique Parameters

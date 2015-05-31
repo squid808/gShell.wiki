@@ -5,15 +5,17 @@ Remove an existing Google Apps user.
 
 ##Syntax
 ```powershell
-Remove-GAUser [-UserName] <String> [[-Force] [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
-```
+Remove-GAUser [-UserName] <string> [[-Domain] <string>] [[-Force]]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 
-```powershell
-Remove-GAUser [-GAUserObject] <User> [[-Force] [<SwitchParameter>]] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Remove-GAUser [-GAUserObject] <User> [[-Domain] <string>] [[-Force]]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Remove-GAUser allows for the deletion of an existing Google Apps user from the server. This action should be considered permanent.
+
+For more information, see the [Directory API Users Reference](https://developers.google.com/admin-sdk/directory/v1/reference/users).
 
 ##Parameters
 ####Unique Parameters

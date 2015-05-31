@@ -1,6 +1,6 @@
 ##Welcome to gShell, now let's get started!
 
-As an overview, you'll need to do the following steps to start using gShell.<br>
+As an overview, you'll need to do the following steps to start using gShell. If gShell has Cmdlets that work with a Gmail account and you have no intention of using anything else, you can skip anything related to a domain (step 2, mostly).<br>
 1. [Install Prerequisites](#prerequisites)<br>
 2. [Enable API](#enable-the-api)<br>
 3. [Install gShell](#installation)<br>
@@ -30,18 +30,19 @@ Import-Module gShell
 
 You may see a pause and a brief loading bar, but once that's done you're ready to start using gShell!
 
-You'll need to authenticate yourself the first time you run, but that can be done by running pretty much any Cmdlet that talks to Google's servers. So, let's start with an easy one:
+##Authentication
+You'll need to authenticate yourself the first time you run, but that can be done by running pretty much any Cmdlet that talks to Google's servers. (Alternately you can force this by running [[Invoke-ScopeManager]].) So, let's start with an easy one:
 
 ```powershell
 Get-GAUser myuser mydomain.com
 ```
 
-After you hit enter after typing that in with your own username and domain, your primary brower will open up taking you to a page asking you to authenticate. Just make sure you log in to (or are already logged in to) the domain and account you want to authenticate with, and follow the prompts. After you accept the browser window will either close itself or you'll see the message:
+After you hit enter after typing that in with your own username and domain, you will have to interact with a scope (permissions) wizard in PowerShell - just follow the directions. Once you have finished your primary brower will open up taking you to a page asking you to authenticate. Just make sure you log in to (or are already logged in to) the domain and account you want to authenticate with, and follow the prompts. After you accept the browser window will either close itself or you'll see the message:
 
   *Received verification code. Closing...*
 
 At that point you can go back to your PowerShell window and carry on!
 
-That's it! Once you get the information back you're all set and ready to go. From here you can take a look at the [[Cmdlets Index|Cmdlets-Index]] to see what other cmdlets are available and how to use them or do anything else.
+That's it! Once you get the information back you're all set and ready to go. From here you can take a look at the [[Cmdlets Index|Cmdlets-Index]] to see what other Cmdlets are available and how to use them or do anything else.
 
 Enjoy!

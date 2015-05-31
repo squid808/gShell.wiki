@@ -5,11 +5,15 @@ Add a user to a Google Apps group as a member.
 
 ##Syntax
 ```powershell
-Add-GAGroupMember [-GroupName] <String> [-UserName] <String> [[-Role] <GroupMembershipRoles>] [[-Domain] <String>] [-WhatIf [<SwitchParameter>]] [-Confirm [<SwitchParameter>]] [<CommonParameters>]
+Add-GAGroupMember [-GroupName] <string> [[-Domain] <string>] [-UserName]
+    <string> [[-Role] <GroupMembershipRoles> {MEMBER | MANAGER | OWNER}]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
 ```
 
 ##Detailed Description
 Add an existing Google Apps User to a Group as a Member. Currently you can only add members from the same domain to a group, remind me to look in to that.
+
+For more information, see the [Directory API Members Reference](https://developers.google.com/admin-sdk/directory/v1/reference/members).
 
 ##Parameters
 ####Unique Parameters
