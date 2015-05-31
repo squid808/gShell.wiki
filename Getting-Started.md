@@ -41,7 +41,7 @@ After you hit enter after typing that in with your own username and domain, you 
 
   *Received verification code. Closing...*
 
-At that point you can go back to your PowerShell window and carry on!
+At that point you can close the window and go back to your PowerShell window and carry on!
 
 That's it! Once you get the information back you're all set and ready to go. From here you can take a look at the [[Cmdlets Index|Cmdlets-Index]] to see what other Cmdlets are available and how to use them or do anything else.
 

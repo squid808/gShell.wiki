@@ -1,7 +1,7 @@
 #Downloads
 
 ###Most Recent
-**Note:** gShell v0.0.7.0 is currently in a 'release candidate' state since there could be bugs. As such, it can be found be heading to the [Discussion Group](https://groups.google.com/forum/#!forum/gshell-discuss).
+**Note:** gShell v0.0.7.0 is currently in a 'release candidate' state since there could be bugs. As such, it can be found be heading to the [Discussion Group](https://groups.google.com/forum/#!forum/gshell-discuss). The wiki has been updated to reflect this version, however.
 ###[gShell v0.0.7.0 - 2015/05/30]([Discussion Group](https://groups.google.com/forum/#!forum/gshell-discuss)
 
 #####[[What's new?|News]]
