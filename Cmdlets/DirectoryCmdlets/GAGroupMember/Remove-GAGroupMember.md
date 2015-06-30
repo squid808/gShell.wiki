@@ -28,11 +28,11 @@ For more information, see the [Directory API Members Reference](https://develope
 ####-------------------------- EXAMPLE 1 --------------------------
 Command Prompt: *C:\PS>*
 ```powershell
-
+Remove-GAGroupMember -GroupName "group@domain.edu" -UserName "user.01@domain.edu" -Force
 ```
 
 #####Description
-
+Silence Remove user from group without a question.
 
 #####Output
 
