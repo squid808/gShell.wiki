@@ -111,7 +111,7 @@ Move user from one OU to another.
 
 #####Output
 
-####-------------------------- EXAMPLE 2 --------------------------
+####-------------------------- EXAMPLE 3 --------------------------
 Command Prompt: *C:\PS>*
 ```powershell
 Set-GAUser "user.03@domain.edu" -NewPassword "Testing123"
