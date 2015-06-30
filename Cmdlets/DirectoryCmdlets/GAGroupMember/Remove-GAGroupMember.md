@@ -37,3 +37,6 @@ Command Prompt: *C:\PS>*
 #####Output
 
 ##See Also
+[[Add-GAGroupMember|Add-GAGroupMember]] Add members to a group.
+
+[[Get-GAGroupMember|Get-GAGroupMember]] Menbership of users
