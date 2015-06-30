@@ -61,5 +61,8 @@ Type  : USER
 ```
 
 ##See Also
+[[Add-GAGroupMember|Add-GAGroupMember]] - Add members to a group.
+
+[[Remove-GAGroupMember|Remove-GAGroupMember]] - Remove Menbership from users
 
 ######Edited: 3/13/2015
