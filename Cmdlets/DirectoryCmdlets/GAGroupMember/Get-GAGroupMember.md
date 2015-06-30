@@ -34,9 +34,9 @@ For more information, see the [Directory API Members Reference](https://develope
 ##Examples
 
 ####-------------------------- EXAMPLE 1 --------------------------
-Command Prompt: *C:\PS> Get-GAGroupMember -GroupName "groupmail@domain.edu"
+Command Prompt: *C:\PS> 
 ```powershell
-
+Get-GAGroupMember -GroupName "groupmail@domain.edu"
 ```
 
 #####Description
