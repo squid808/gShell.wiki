@@ -77,11 +77,48 @@ If included sets all extended properties to the values found in the attached Pro
 ####-------------------------- EXAMPLE 1 --------------------------
 Command Prompt: *C:\PS>*
 ```powershell
+$Emp = new-gauserProperty -PropertyType externalid -Type organization -Value "myexternalid"
+$PC = new-gauserpropertyCollection
+$PC += $Emp
+Set-GAUser "user.01@domain.edu" -PropertyCollection $PC
 
 ```
 
 #####Description
+Set the externalID value for a user.
 
+#####Output
+
+####-------------------------- EXAMPLE 2 --------------------------
+Command Prompt: *C:\PS>*
+```powershell
+# Change OU of user
+$OUmoved = "/MovedUsers"
+                try {
+                    $PCnew = new-gauserpropertyCollection
+                    Set-GAUser "user.02@domain.edu" -PropertyCollection $PCnew -OrgUnitPath $OUmoved
+                } catch {
+                    if ($_.Exception.Message -like "*INVALID_OU_ID*") {
+                        Write-Host "INVALID_OU_ID: $OUmoved" -ForegroundColor Red
+                    } else {
+                        $_.Exception
+                    }
+                }
+```
+
+#####Description
+Move user from one OU to another.
+
+#####Output
+
+####-------------------------- EXAMPLE 2 --------------------------
+Command Prompt: *C:\PS>*
+```powershell
+Set-GAUser "user.03@domain.edu" -NewPassword "Testing123"
+```
+
+#####Description
+Change user password.
 
 #####Output
 
