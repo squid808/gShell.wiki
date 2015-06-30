@@ -44,7 +44,7 @@ Get all users from a specific group.
 
 #####Output
 
-##See Also
+```powershell
 Email : uesr.01@domain.edu
 ETag  : "xxxASDFxxx"
 Id    : 100000000000000000001
@@ -58,5 +58,8 @@ Id    : 100000000000000000002
 Kind  : admin#directory#member
 Role  : MEMBER
 Type  : USER
+```
+
+##See Also
 
 ######Edited: 3/13/2015
