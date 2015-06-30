@@ -40,10 +40,23 @@ Get-GAGroupMember -GroupName "groupmail@domain.edu"
 ```
 
 #####Description
-
+Get all users from a specific group.
 
 #####Output
 
 ##See Also
+Email : uesr.01@domain.edu
+ETag  : "xxxASDFxxx"
+Id    : 100000000000000000001
+Kind  : admin#directory#member
+Role  : MEMBER
+Type  : USER
+
+Email : user.02@domain.edu
+ETag  : "xxxASDFxxx"
+Id    : 100000000000000000002
+Kind  : admin#directory#member
+Role  : MEMBER
+Type  : USER
 
 ######Edited: 3/13/2015
