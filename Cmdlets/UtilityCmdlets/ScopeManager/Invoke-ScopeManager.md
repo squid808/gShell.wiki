@@ -16,6 +16,10 @@ The scopes set with the wizard are unique for each account, and need to be set u
 
 See the example to get an idea.
 
+After the script runs, your default web browser will open with a request to allow the API to use your Google account with the permissions (scopes) you have indicated.  So before you run the command, make sure you are logged out of Google Apps.  Then, when presented with a request for credentials, enter in an account that you generally use for service accounts.
+
+Note that the account that you use must have Google API access enabled on it.
+
 Note: In the oauth2:v2 API, the third scope shown below is *always* required. As such, it is not given a number. This is used to help determine that the domain provided matches the domain of the authenticated user, and adjust if necessary.
 - https://www.googleapis.com/auth/userinfo.email (Required for gShell) - View
 your email address)
