@@ -10,7 +10,7 @@ Set-gShellClientSecrets [-ClientId] <string> [-ClientSecret] <string>
 ```
 
 ##Detailed Description
-If you have set up your own project in the [Google Developers Console](https://console.developers.google.com/), you can go to the *APIs & auth* section and create a new Client ID of the **Client ID for native application** type. This provides you with a Client ID and Secret, which you can save for use in gShell.
+If you have set up your own project in the [Google Developers Console](https://console.developers.google.com/), you can go to the *APIs & auth* section and create a new Client ID of the **OAuth 2.0 Client ID** type, with subtype *Other* option. This provides you with a Client ID and Secret, which you can save for use in gShell.
 
 This provides you with your own set of API quotas, rather than using the default pool that all other gShell users share.
 
