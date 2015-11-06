@@ -20,6 +20,9 @@ Note: In the oauth2:v2 API, the third scope shown below is *always* required. As
 - https://www.googleapis.com/auth/userinfo.email (Required for gShell) - View
 your email address)
 
+Note:  In option 2, admin:directory_v1, a number of the scopes are not mutually compatible.  If you would like to conduct basic user management, as a suggestion, use:  8,10,11,14,15,19,20,23
+
+
 ##Parameters
 #####*UserName*
 A username you'd like to authenticate. It's not necessary, since the authentication will make you choose an account anyways. It just helps gShell if you want to update an existing user.
