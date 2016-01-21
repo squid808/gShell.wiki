@@ -53,5 +53,6 @@ Below you will find a comprehensive list of all Cmdlets currently available in g
 - [[Set-gShellClientSecrets|Set-gShellClientSecrets]]
 - [[Remove-gShellClientSecrets|Remove-gShellClientSecrets]]
 - [[Invoke-ScopeManager|Invoke-ScopeManager]]
+- [[Set-gShellSettings]]
 
 ######Edited: 3/13/2015

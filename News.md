@@ -1,4 +1,12 @@
 #Most Recent News
+###2016/01/20 - gShell [[v.0.0.8.0 Released|Downloads]]!
+This release aims to fix some oversights and misunderstandings around the previous release. Mainly:
+- You can now [[save your auth settings in JSON|Set-gShellSettings]] so they're easy to view and troubleshoot, if needed. However, this means it's less secure! And json is not the default format.
+- [[ScopeManager|Invoke-ScopeManager]] has been re-tooled to only work with one API at a time, but with some additional parameters. This is due to...
+- Significant overhaul of the underlying authentication flow of gShell, completely rewritten to be betterer.er. Had to do this because...
+- gShell no longer stores all permissions in one token per user. Instead, each domain has one or more users, who each have one or more APIs, and each API has it's own auth settings that must be stored.
+
+#OlderNews
 ###2015/04/15 - gShell [[v.0.0.7.0 Released|Downloads]]!
 This release is not too shabby, featuring a ton of new stuff (41 Cmdlets - whoa)!
 - A new way to control the scopes (permissions ) you want to grant to gShell, via an interactive wizard!
@@ -52,7 +60,6 @@ In addition, I have altered some of the gShell Utility Cmdlets (both the names a
 #####About the Scope Manager - What and Why?
 Now when you try to run gShell for the first time (or with a new domain or user) you will *automatically* be prompted to run through the same kind of scope wizard that you'll find if you manually run Invoke-ScopeManager. The best part is that once you authenticate you'll be returned to gShell without interrupting the rest of your Cmdlet. Sweet!
 
-#OlderNews
 ###2015/03/13 - gShell [[v.0.0.6.0 Released|Downloads]]!
 And what a release it is! The biggest news of this release is that gShell is now available for .Net developers and PowerShell users alike! All the power of the gShell authentication system bundled up in a tidy package, allowing you to make API calls in as little as three lines. Check out the [[DotNet Guide|Dotnet-Guide]] for more info on that.
 

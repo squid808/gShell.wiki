@@ -1,13 +1,14 @@
 #Downloads
 
 ###Most Recent
-###[gShell v0.0.7.0 - 2015/05/30](https://goo.gl/irzx05)
+###[gShell v0.0.8.0 - 2016/01/20](https://goo.gl/shWuty)
 
 #####[[What's new?|News]]
 
 ---
 
 ###Older Downloads (not recommended!)<br>
+[gShell v0.0.7.0 - 2015/05/30](https://goo.gl/irzx05)<br>
 [gShell v0.0.6.0 - 2015/03/13](http://goo.gl/LJQhGt)<br>
 [gShell v0.0.5.0 - 2015/01/21](http://goo.gl/u8KFVm)<br>
 [gShell v0.0.4.5 - 2014/06/26](http://goo.gl/C1vdMJ)<br>
