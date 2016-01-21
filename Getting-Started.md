@@ -5,7 +5,7 @@ As an overview, you'll need to do the following steps to start using gShell. If 
 2. [Enable API](#enable-the-api)<br>
 3. [Install gShell](#installation)<br>
 4. [First cmdlet](#first-cmdlet)<br>
-5. [Set the Client ID and Secret](#set-the-client-id-and-secret)<br>
+5. [Set the Client ID and Secret](#enter-the-client-id-and-secret)<br>
 6. [Authenticate](#authentication)<br>
 
 ##Prerequisites
