@@ -6,7 +6,7 @@ As an overview, you'll need to do the following steps to start using gShell. If 
 3. [Install gShell](#installation)<br>
 4. [First cmdlet](#first-cmdlet)<br>
 5. [Set the Client ID and Secret](#set-the-client-id-and-secret)<br>
-5. [Authenticate](#authentication)<br>
+6. [Authenticate](#authentication)<br>
 
 ##Prerequisites
 In order to use gShell, you'll need PowerShell, which is a Windows OS only tool, available in Windows XP and higher.
