@@ -1,7 +1,7 @@
 #Downloads
 
 ###Most Recent
-###[gShell v0.0.8.0 - 2016/01/20](https://goo.gl/shWuty)
+###[gShell v0.0.8.1 - 2016/01/25](https://goo.gl/TyM8G2)
 
 #####[[What's new?|News]]
 
