@@ -1,10 +1,12 @@
 #Most Recent News
-###2016/01/20 - gShell [[v.0.0.8.0 Released|Downloads]]!
+###2016/01/20 - gShell [[v.0.0.8.1 Released|Downloads]]!
 This release aims to fix some oversights and misunderstandings around the previous release. Mainly:
 - You can now [[save your auth settings in JSON|Set-gShellSettings]] so they're easy to view and troubleshoot, if needed. However, this means it's less secure! And json is not the default format.
 - [[ScopeManager|Invoke-ScopeManager]] has been re-tooled to only work with one API at a time, but with some additional parameters. This is due to...
 - Significant overhaul of the underlying authentication flow of gShell, completely rewritten to be betterer.er. Had to do this because...
 - gShell no longer stores all permissions in one token per user. Instead, each domain has one or more users, who each have one or more APIs, and each API has it's own auth settings that must be stored.
+- Includes a hotfix for 0.0.8.1 which fixes a missing file in the installer and an issue in the new authentication. Apparently not paying your QA team means crap releases, even when you are your own QA team.
+
 
 #OlderNews
 ###2015/04/15 - gShell [[v.0.0.7.0 Released|Downloads]]!
