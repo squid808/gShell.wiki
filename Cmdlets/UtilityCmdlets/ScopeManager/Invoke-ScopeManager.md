@@ -58,7 +58,7 @@ Note: In powershell, text is colored for easy viewing.
 
 Command Prompt: *C:\PS>*
 ```powershell
-> Invoke-ScopeManager -domain mydomain.com
+> Invoke-ScopeManager
 Please choose an API to explore its scope options:
 
 [1]	oauth2:v2
