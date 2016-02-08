@@ -32,11 +32,13 @@ Note:  In option 2, admin:directory_v1, a number of the scopes are not mutually 
 
 ##Parameters
 #####*ApiName*
+If you would like to skip the interactive wizard and pre-choose your scopes, this is the name of the API for which you are choosing scopes.
 
 #####*ApiVersion*
+If you would like to skip the interactive wizard and pre-choose your scopes, this is the version of the API for which you are choosing scopes.
 
 #####*PreSelectScopes*
-
+If you would like to skip the interactive wizard and pre-choose your scopes, this is the type of the scopes you are choosing. Values are: None, All or ReadOnly.
 
 #####*UserName - DEPRECIATED IN 0.0.8.0*
 A username you'd like to authenticate. It's not necessary, since the authentication will make you choose an account anyways. It just helps gShell if you want to update an existing user.
