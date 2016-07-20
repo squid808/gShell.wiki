@@ -10,21 +10,21 @@ You will need to create a service account in the Google Developer's console. Onc
 
 ## Step By Step
 ### Step 1 - Create the Service Account
-##### A) Log in to the [Google Developer's Console](https://console.developers.google.com/) and choose the project you set up to use gShell.
-##### B) In the navigation menu on the left, choose the Credentials link. Click the blue *Create credentials* button and choose _Service account key_.<br>
-##### C) When prompted in the next screen, in the Service account drop-down choose *New service account*. Give your service account a name, and note how it correlates to the Service Account ID.<br>
-##### D) Choose either the JSON or P12 key type, this will be the file downloaded to your computer.<br>
-##### E) Hit Create, and confirm that you downloaded the key file (you'll need that shortly).<br>
-##### F) In the Credentials section again you should now see the service account listed at the bottom of the page. Click the blue link in the top right of that section for *Manage service accounts*.<br>
-##### G) To the far right in the row for your service account click the three-dot button to open a menu, and choose *Edit*.<br>
-##### H) In the form that opens, check the box for *Enable Google Apps Domain-wide Delegation*, and hit save.
+**A)** Log in to the [Google Developer's Console](https://console.developers.google.com/) and choose the project you set up to use gShell.
+**B)** In the navigation menu on the left, choose the Credentials link. Click the blue *Create credentials* button and choose _Service account key_.<br>
+**C)** When prompted in the next screen, in the Service account drop-down choose *New service account*. Give your service account a name, and note how it correlates to the Service Account ID.<br>
+**D)** Choose either the JSON or P12 key type, this will be the file downloaded to your computer.<br>
+**E)** Hit Create, and confirm that you downloaded the key file (you'll need that shortly).<br>
+**F)** In the Credentials section again you should now see the service account listed at the bottom of the page. Click the blue link in the top right of that section for *Manage service accounts*.<br>
+**G)** To the far right in the row for your service account click the three-dot button to open a menu, and choose *Edit*.<br>
+**H)** In the form that opens, check the box for *Enable Google Apps Domain-wide Delegation*, and hit save.
 
 ### Step 2 - [[Set-GShellServiceAccount]]
 Back in PowerShell, make sure you have run at least one command for your domain that has successfully worked prior to this step, for instance Get-GAUser.
 
 Once you have verified that is working, run [[Set-GShellServiceAccount]] with your appropriate settings, like so:
 ```powershell
-PS C:\> Set-GShellServiceAccount -Domain mydomain.com -Email "Whatever-The-Name-Was@apiauthflowtest.iam.gserviceaccount.com"
+PS C:\> Set-GShellServiceAccount -Domain mydomain.com -ServiceAccountId "Whatever-The-Name-Was@apiauthflowtest.iam.gserviceaccount.com"
 -CertificatePath "C:/The-Path-To-The-Key-File-You-Downloaded/ProjectName-5f8582c7f.json"
 ```
 
