@@ -10,7 +10,7 @@ You will need to create a service account in the Google Developer's console. Onc
 
 ## Step By Step
 ### Step 1 - Create the Service Account
-**A)** Log in to the [Google Developer's Console](https://console.developers.google.com/) and choose the project you set up to use gShell.
+**A)** Log in to the [Google Developer's Console](https://console.developers.google.com/) and choose the project you set up to use gShell.<br>
 **B)** In the navigation menu on the left, choose the Credentials link. Click the blue *Create credentials* button and choose _Service account key_.<br>
 **C)** When prompted in the next screen, in the Service account drop-down choose *New service account*. Give your service account a name, and note how it correlates to the Service Account ID.<br>
 **D)** Choose either the JSON or P12 key type, this will be the file downloaded to your computer.<br>
