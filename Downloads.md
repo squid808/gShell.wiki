@@ -1,13 +1,17 @@
 #Downloads
+The downloads here are hosted in Google Drive. The links are open to the public so you shouldn't have to request any sharing.
+
+The installers provided here were created with the [WIX Toolset](http://wixtoolset.org/) and can be found in the source code.
 
 ###Most Recent
-###[gShell v0.0.8.1 - 2016/01/25](https://goo.gl/TyM8G2)
+###[gShell v0.0.9.0 - 2016/07/19](https://goo.gl/VOPiRh)
 
 #####[[What's new?|News]]
 
 ---
 
 ###Older Downloads (not recommended!)<br>
+[gShell v0.0.8.1 - 2016/01/25](https://goo.gl/TyM8G2)<br>
 [gShell v0.0.7.0 - 2015/05/30](https://goo.gl/irzx05)<br>
 [gShell v0.0.6.0 - 2015/03/13](http://goo.gl/LJQhGt)<br>
 [gShell v0.0.5.0 - 2015/01/21](http://goo.gl/u8KFVm)<br>

@@ -10,3 +10,7 @@ When you call a gShell Cmdlet that returns an object, what you're going to get i
 - [[GAGroup]]
 - [[GAGroupMember]]
 - [[GADriveItemObject]]
+
+##Update
+
+As of release 0.0.9.0 I've stopped doing custom objects for all of the new cmdlets. This is primarily due to the huge amount of work that would need to be done to manually analyze all of the APIs and their endpoints. That's not to say there isn't a case for it, however. If you find there is a niche need for a custom object elsewhere, please feel free to hit me up in the [[Discussion Groups|Discussion-Groups]]. Chances are though you may be better off with some custom functions and code of your own.

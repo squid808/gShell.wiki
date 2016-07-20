@@ -1,3 +1,7 @@
+#Depreciated
+Yeah, sorry. So this was rubbish. I've left it in for version 0.0.9.0, but I'll be taking it out in v0.1.0.0. Instead, look for cmdlets that end in *Obj - these will create the objects you need when a Cmdlet requires a complex object instead of just a single set of parameters. Uh, I'll write something up on that soon. If not, find me and yell at me.
+
+
 #User Properties
 One of the newest features of gShell is the option to work with what I call 'additional properties'. These properties differ from regular user properties mostly in ways that will hopefully not be too apparent to you. However, they certainly require a bit more knowledge to use appropriately.
 

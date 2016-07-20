@@ -1,3 +1,6 @@
+#Out Of Date
+This really has to be updated. If I've not done it yet, find me and yell at me. Sorry.
+
 #Using gShell with C# and .Net
 gShell can be used with C# and .Net to allow you to simply make API calls, wrapping themselves in the secure gShell authentication files. It only takes a few steps.
 

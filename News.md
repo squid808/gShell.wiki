@@ -1,4 +1,19 @@
 #Most Recent News
+###2016/07/19 - gShell [[v.0.0.9.0 Beta Release|Downloads]]!
+This release adds a few minor features. And by minor, I mean huge! With now over 300 Cmdlets (338 at current count, though that will likely change around a bit) gShell covers all of the APIs that are in the [Admin SDK](https://developers.google.com/admin-sdk/). In addition, the Calendar, Gmail and Google Drive APIs have been represented as well. You can find a list of all Cmdlets in the [[Cmdlets Index|Cmdlets-Index]].
+
+Furthermore, support for service accounts in Calendar, Gmail and Drive Cmdlets has been added. This allows the administrator to call Cmdlets on behalf of one of their users where the Cmdlet would normally only work for the user making the call. [[Information on the service accounts can be found here|Service-Accounts]].
+
+Also, gShell now contains a large number of Accessory Cmdlets. These cmdlets end in *Obj, and they create objects that you need to pass in to other Cmdlets. For example, if you were trying to create a [[New Calendar Event|New-GCalendarEvent]] you would see a parameter for EventBody which is of type *Event*. So, look for [[New-GCalendarEventObj]] and use that! Easy peasy.
+
+A few other minor additions and changes to be noted:
+- By default, gShell now uses the .Json format for storing your authentication information. You can still change this with [[Set-gShellSettings]].
+- By default, gShell now stores the settings and the authentication information in the *same directory as the .dll files* in the PowerShell Modules. This can now be changed to any directory you want, also with [[Set-gShellSettings]].
+- [[New-GAUser]] and [[Set-GAUser]] now contain a new parameter that accepts passwords via a [SecureString](https://technet.microsoft.com/en-us/library/hh849818.aspx), great for things that [I'm sure you'll figure out](https://github.com/squid808/gShell/issues/13).
+- All documentation is now generated from the code, but can still be edited by the community. The examples are mostly generated via code, so if something isn't right, OR if you'd like to add more examples, please feel free! This has become bigger than me.
+- Similarly, much of the dependencies have also been generated and integrated with the project, which means less .dll clutter! I mean, that was basically the biggest update here that nobody else will know.
+- If you're still reading, thank you. :)
+
 ###2016/01/20 - gShell [[v.0.0.8.1 Released|Downloads]]!
 This release aims to fix some oversights and misunderstandings around the previous release. Mainly:
 - You can now [[save your auth settings in JSON|Set-gShellSettings]] so they're easy to view and troubleshoot, if needed. However, this means it's less secure! And json is not the default format.
@@ -114,4 +129,4 @@ No past news! It was all lost during the transition to Github - sorry! But inste
 Ahh, yeah. That's the stuff.
 
 
-######Edited: 3/13/2015
+######Edited: 2016/07/19
