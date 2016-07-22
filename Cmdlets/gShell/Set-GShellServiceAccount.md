@@ -19,7 +19,7 @@ This will not work with Gmail accounts (unless maybe you work for Google).
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\> Set-GShellServiceAccount -Domain $SomeDomainString -Email $SomeEmailString
+PS C:\> Set-GShellServiceAccount -Domain $SomeDomainString -Email $SomeEmailString -CertificatePath $SomeCertificatePathString
 ```
 
 This example serves to show the bare minimum required to call this Cmdlet.
