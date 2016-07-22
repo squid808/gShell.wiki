@@ -6,7 +6,7 @@ Most Cmdlets for Google Apps require that you have authenticated as an administr
 In order to use a Service Account, you will need to take some additional steps beyond what is needed to run the Cmdlets as they are. Details from Google can be [found here](https://developers.google.com/+/domains/authentication/delegation).
 
 ### Overview
-You will need to create a service account in the Google Developer's console. Once you have created that service account, you will have downloaded a key file that you will use with [[Set-GShellServiceAccount]]. You then have to set the service account up to have domain-wide-delegation, and you have to register this service account in your domain's CPanel. After you have done this, you will be able to use any target cmdlet (if it supports service accounts) in the [[Gmail, Drive or Calendar APIs|Cmdlet-Index]] by using the additional parameter *TargetUserEmail*.
+You will need to create a service account in the Google Developer's console. Once you have created that service account, you will have downloaded a key file that you will use with [[Set-GShellServiceAccount]]. You then have to set the service account up to have domain-wide-delegation, and you have to register this service account in your domain's CPanel. After you have done this, you will be able to use any target cmdlet (if it supports service accounts) in the [[Gmail, Drive or Calendar APIs|Cmdlets-Index]] by using the additional parameter *TargetUserEmail*.
 
 ## Step By Step
 ### Step 1 - Create the Service Account
