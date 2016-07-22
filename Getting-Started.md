@@ -18,18 +18,18 @@ I recommend you have at least PowerShell 3.0, but if you're installing you may a
 You'll need to configure your Google Apps domain to allow the use of the APIs. If you haven't already, you can do so by following the *Provisioning API and Google Apps utilities* instructions on the [Administrative APIs](https://support.google.com/a/answer/60757?hl=en).
 
 ## Create a Google Developer's Console project
-Before you can use gShell, you must create your own project in the [[The Google Developer's Console]](https://console.developers.google.com/) and get a Client ID and Secret. GShell is a toolbelt that you customize to work for you, on behalf of you. With a Developer's Console project, you're creating the bits that gShell will connect to, customized just for you. More or less. Either way, it's necessary!
+Before you can use gShell, you must create your own project in the [The Google Developer's Console](https://console.developers.google.com/) and get a Client ID and Secret. GShell is a toolbelt that you customize to work for you, on behalf of you. With a Developer's Console project, you're creating the bits that gShell will connect to, customized just for you. More or less. Either way, it's necessary!
 
-For more information on OAuth 2.0 setup, see [[setting Up Oauth 2.0]](https://support.google.com/cloud/answer/6158849).
+For more information on OAuth 2.0 setup, see [setting Up Oauth 2.0](https://support.google.com/cloud/answer/6158849).
 
 Here is a rundown of what you need to do:
 
 ### 1) Create a new project.
-Name it something that makes sense to you, like 'gShell Toolkit for My Domain'. For more information, see [[how to create, shut down, and restore projects]](https://support.google.com/cloud/answer/6251787).
+Name it something that makes sense to you, like 'gShell Toolkit for My Domain'. For more information, see [how to create, shut down, and restore projects](https://support.google.com/cloud/answer/6251787).
 ### 2) Choose and enable which APIs you'd like to access.
 Once you're in the API manager, look for a tab called Enabled APIs (accessible from the Overview area). Choose and enable any APIs you'll be using. If you don't enable an API here, gShell won't be able to access that API on your behalf.
 
-For more information, see [[how to enable and disable APIs]](https://support.google.com/cloud/answer/6158841).
+For more information, see [how to enable and disable APIs](https://support.google.com/cloud/answer/6158841).
 
 If you're not sure which APIs to enable, you can see which APIs are available [[here|Cmdlets-Index]]. You can always come back and change this later. For instance, if you only plan to use this to create users, use the Admin Directory API.
 ### 3) Create new credentials.
