@@ -9,7 +9,7 @@ Get-GEmailSettingsLabel [-UserName] <String> [-Domain <String>] [-WhatIf] [-Conf
 ```
 
 ## DESCRIPTION
-Reetrieve all labels and their settings in Google Mail.
+Retrieve all labels and their settings in Google Mail.
 
 ## EXAMPLES
 
