@@ -13,7 +13,7 @@ Get-GAUser [-UserKey] <String> [[-CustomFieldMask] <String>] [[-Projection] <Pro
 ### AllUsers
 ```
 Get-GAUser [-All] [[-CustomFieldMask] <String>] [[-ProjectionType] <ProjectionEnum>]
- [[-ViewType] <ViewTypeEnum>] [[-Customer] <String>] [[-OneDomain] <String>] [[-Event] <EventEnum>]
+ [[-ViewType] <ViewTypeEnum>] [[-Customer] <String>] [[-OneDomain] <String>] 
  [[-MaxResults] <Int32>] [[-OrderBy] <OrderByEnum>] [[-Query] <String>] [[-ShowDeleted] <String>]
  [[-SortOrder] <SortOrderEnum>] [-Domain <String>] [-WhatIf] [-Confirm]
 ```
