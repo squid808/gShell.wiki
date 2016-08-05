@@ -6,7 +6,7 @@ List all aliases for a user
 
 ### OneUser (Default)
 ```
-Get-GAUserAlias [-UserKey] <String> [-Event] <EventEnum> [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GAUserAlias [-UserKey] <String> [-Domain <String>] [-WhatIf] [-Confirm]
 ```
 
 ### AllUserAliases
@@ -37,24 +37,6 @@ Email or immutable Id of the user
 Type: String
 Parameter Sets: OneUser
 Aliases: 
-
-Required: True
-Position: 0
-Default value: 
-Accept pipeline input: True (ByPropertyName, ByValue)
-Accept wildcard characters: False
-```
-
-### -Event
-Event on which subscription is intended (if subscribing)
-
-Possible values: Add, Delete
-
-```yaml
-Type: EventEnum
-Parameter Sets: OneUser
-Aliases: 
-Accepted values: Add, Delete
 
 Required: True
 Position: 0
