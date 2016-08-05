@@ -191,24 +191,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Event
-Event on which subscription is intended (if subscribing)
-
-Possible values: Add, Delete, MakeAdmin, Undelete, Update
-
-```yaml
-Type: EventEnum
-Parameter Sets: AllUsers
-Aliases: 
-Accepted values: Add, Delete, MakeAdmin, Undelete, Update
-
-Required: False
-Position: 7
-Default value: 
-Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
 ### -MaxResults
 Maximum number of results to return.
 Default is 100.
