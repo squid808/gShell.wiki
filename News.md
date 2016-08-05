@@ -1,5 +1,5 @@
 #Most Recent News
-###2016/07/19 - gShell [[v.0.0.9.0 Beta Release|Downloads]]!
+###2016/07/19 - gShell [[v.0.9 Beta Release|Downloads]]!
 This release adds a few minor features. And by minor, I mean huge! With now over 300 Cmdlets (338 at current count, though that will likely change around a bit) gShell covers all of the APIs that are in the [Admin SDK](https://developers.google.com/admin-sdk/). In addition, the Calendar, Gmail and Google Drive APIs have been represented as well. You can find a list of all Cmdlets in the [[Cmdlets Index|Cmdlets-Index]].
 
 Furthermore, support for service accounts in Calendar, Gmail and Drive Cmdlets has been added. This allows the administrator to call Cmdlets on behalf of one of their users where the Cmdlet would normally only work for the user making the call. [[Information on the service accounts can be found here|Service-Accounts]].
