@@ -13,7 +13,7 @@ Get-GDriveFile [-FileId] <String> [[-AcknowledgeAbuse] <Boolean>] [-TargetUserEm
 ### list
 ```
 Get-GDriveFile [-All] [[-Corpus] <CorpusEnum>] [[-OrderBy] <String>] [[-PageSize] <Int32>] [[-Q] <String>]
- [[-Spaces] <String>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-Spaces] <String>] [-TargetUserEmail <String>] [-MaxResults <System.Nullable<Int32>>] [-Domain <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -166,6 +166,21 @@ Aliases:
 
 Required: False
 Position: 5
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -MaxResults
+Maximum number of results to return.
+
+```yaml
+Type: System.Nullable<Int32>
+Parameter Sets: list
+Aliases: 
+
+Required: False
+Position: 6
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
