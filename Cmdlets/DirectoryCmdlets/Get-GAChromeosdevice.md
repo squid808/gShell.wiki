@@ -141,7 +141,7 @@ Accept wildcard characters: False
 ```
 
 ### -Query
-Search string in the format given at http://support.google.com/chromeos/a/bin/answer.py?hl=en=1698333
+Search string in the format given at https://support.google.com/chrome/a/answer/1698333
 
 ```yaml
 Type: String
