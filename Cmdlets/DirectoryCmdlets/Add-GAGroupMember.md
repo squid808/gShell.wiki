@@ -16,7 +16,7 @@ Add user to the specified group.
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\> Add-GAMembers -GroupKey $SomeGroupKeyString -MemberBody $SomeMemberObj
+PS C:\> Add-GAGroupMember -GroupKey $SomeGroupKeyString -MemberBody $SomeMemberObj
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
