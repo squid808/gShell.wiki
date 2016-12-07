@@ -1,4 +1,7 @@
 # Get-GAdminSettingsOrganizationName
+
+### [<font color="darkred">Warning: The Admin Settings API is deprecated and is scheduled to be sunset on August 16, 2017.</font>](https://developers.google.com/admin-sdk/admin-settings/)
+
 ## SYNOPSIS
 Retrieve the domain's organization name.
 

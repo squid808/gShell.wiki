@@ -1,20 +1,25 @@
 # Set-GEmailSettingsForwarding
+
+### [<font color="darkred">Warning: This API is deprecated and will be turned down on July 7, 2017. Migrate to the Gmail API as soon as possible to avoid disruptions to your application.</font>](https://developers.google.com/admin-sdk/email-settings/)
+
 ## SYNOPSIS
+Update Google Mail forwarding settings
 
 ## SYNTAX
 
 ```
 Set-GEmailSettingsForwarding [-UserName] <String> [-Enable] <Boolean> [-ForwardTo] <String>
- [-Action] <ForwardingActionEnum> [-Domain <String>] [-WhatIf] [-Confirm]
+ [-Action] <ForwardingActionEnum> [-Domain <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
+Update Google Mail forwarding settings
 
 ## EXAMPLES
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\> Set-GEmailSettingsForwarding -UserName $SomeUserNameString
+PS C:\>Set-GEmailSettingsForwarding -UserName $SomeUserNameString
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -88,7 +93,22 @@ Accept wildcard characters: False
 ```
 
 ### -Domain
-{{Fill Domain Description}}
+The target domain for this email settings cmdlet.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The domain against which this cmdlet should run.
 
 ```yaml
 Type: String
@@ -133,6 +153,9 @@ Accept wildcard characters: False
 ```
 
 ## INPUTS
+
+### System.String
+The target domain for this email settings cmdlet.
 
 ## OUTPUTS
 

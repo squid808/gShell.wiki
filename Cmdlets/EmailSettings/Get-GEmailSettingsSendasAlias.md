@@ -1,4 +1,7 @@
 # Get-GEmailSettingsSendasAlias
+
+### [<font color="darkred">Warning: This API is deprecated and will be turned down on July 7, 2017. Migrate to the Gmail API as soon as possible to avoid disruptions to your application.</font>](https://developers.google.com/admin-sdk/email-settings/)
+
 ## SYNOPSIS
 Retrieve a Google Mail send-as alias.
 
