@@ -1,37 +1,58 @@
 # Set-GGmailMessage
 ## SYNOPSIS
+Modifies the labels on the specified message.
 
 ## SYNTAX
 
 ### modify (Default)
 ```
 Set-GGmailMessage [-UserId] <String> [-Id] <String> [[-AddLabelIds] <String[]>] [[-RemoveLabelIds] <String[]>]
- [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### trash
 ```
-Set-GGmailMessage [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>] [-Domain <String>]
+Set-GGmailMessage [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>] [-GAuthId <String>]
  [-WhatIf] [-Confirm]
 ```
 
 ### untrash
 ```
-Set-GGmailMessage [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>] [-Domain <String>]
+Set-GGmailMessage [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>] [-GAuthId <String>]
  [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Modifies the labels on the specified message.
 
 ## EXAMPLES
 
-### Example 1
+### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>  {{ Add example code here }}
+PS C:\>Set-GGmailMessage -UserId $SomeUserIdString -Id $SomeIdString -AddLabelIds $SomeAddLabelIds{ get; set; }
 ```
 
-{{ Add example description here }}
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
+
+### ----------  EXAMPLE 2  ----------
+```
+PS C:\>Set-GGmailMessage -UserId $SomeUserIdString -Id $SomeIdString -Trash
+```
+
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
+
+### ----------  EXAMPLE 3  ----------
+```
+PS C:\>Set-GGmailMessage -UserId $SomeUserIdString -Id $SomeIdString -Untrash
+```
+
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
 ## PARAMETERS
 
@@ -127,12 +148,12 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -141,7 +162,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
+### -GAuthId
 The domain against which this cmdlet should run.
 
 ```yaml
@@ -210,6 +231,11 @@ Removes the specified message from the trash.
 ## OUTPUTS
 
 ## NOTES
+Part of the gShell Project, relating to the Google Gmail API; see Related Links or use the -Online parameter.
 
 ## RELATED LINKS
+
+[[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GGmailMessage)
+
+[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 

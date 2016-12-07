@@ -1,23 +1,26 @@
 # Remove-GAAsp
 ## SYNOPSIS
+Delete an ASP issued by a user.
 
 ## SYNTAX
 
 ```
-Remove-GAAsp [-UserKey] <String> [-CodeId] <Int32> [-Force] [-Domain <String>] [-WhatIf] [-Confirm]
+Remove-GAAsp [-UserKey] <String> [-CodeId] <Int32> [-Force] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Delete an ASP issued by a user.
 
 ## EXAMPLES
 
-### Example 1
+### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>  {{ Add example code here }}
+PS C:\>Remove-GAAsp -UserKey $SomeUserKeyString -CodeId $SomeCodeId
 ```
 
-{{ Add example description here }}
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
 ## PARAMETERS
 
@@ -67,7 +70,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
+### -GAuthId
 The domain against which this cmdlet should run.
 
 ```yaml
@@ -124,6 +127,11 @@ The unique ID of the ASP to be deleted.
 ## OUTPUTS
 
 ## NOTES
+Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.
 
 ## RELATED LINKS
+
+[[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Remove-GAAsp)
+
+[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 

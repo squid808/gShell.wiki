@@ -1,31 +1,42 @@
 # Get-GDataTransferApplication
 ## SYNOPSIS
+Retrieves information about an application for the given application ID.
 
 ## SYNTAX
 
 ### One
 ```
-Get-GDataTransferApplication [-ApplicationId] <Int64> [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
- [-Confirm]
+Get-GDataTransferApplication [-ApplicationId] <Int64> [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GDataTransferApplication [-All] [[-CustomerId] <String>] [[-MaxResults] <Int32>]
- [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GDataTransferApplication [-All] [[-CustomerId] <String>] [[-MaxResults] <Int32>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Retrieves information about an application for the given application ID.
 
 ## EXAMPLES
 
-### Example 1
+### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>  {{ Add example code here }}
+PS C:\>Get-GDataTransferApplication -ApplicationId $SomeApplicationId
 ```
 
-{{ Add example description here }}
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
+
+### ----------  EXAMPLE 2  ----------
+```
+PS C:\>Get-GDataTransferApplication -All
+```
+
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
 ## PARAMETERS
 
@@ -90,23 +101,8 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-{{Fill Domain Description}}
+### -GAuthId
+The domain against which this cmdlet should run.
 
 ```yaml
 Type: String
@@ -165,6 +161,11 @@ Default is 100.
 ## OUTPUTS
 
 ## NOTES
+Part of the gShell Project, relating to the Google DataTransfer API; see Related Links or use the -Online parameter.
 
 ## RELATED LINKS
+
+[[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GDataTransferApplication)
+
+[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 

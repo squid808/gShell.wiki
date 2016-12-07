@@ -1,29 +1,41 @@
 # Get-GAAsp
 ## SYNOPSIS
+Get information about an ASP(s) issued by a user.
 
 ## SYNTAX
 
 ### One (Default)
 ```
-Get-GAAsp [-UserKey] <String> [-CodeId] <Int32> [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GAAsp [-UserKey] <String> [-CodeId] <Int32> [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GAAsp [-UserKey] <String> [-All] [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GAAsp [-UserKey] <String> [-All] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Get information about an ASP(s) issued by a user.
 
 ## EXAMPLES
 
-### Example 1
+### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>  {{ Add example code here }}
+PS C:\>Get-GAAsp -UserKey $SomeUserKeyString -CodeId $SomeCodeId
 ```
 
-{{ Add example description here }}
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
+
+### ----------  EXAMPLE 2  ----------
+```
+PS C:\>Get-GAAsp -UserKey $SomeUserKeyString -All
+```
+
+This automatically generated example serves to show the bare minimum required to call this Cmdlet.
+
+Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
 ## PARAMETERS
 
@@ -73,7 +85,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
+### -GAuthId
 The domain against which this cmdlet should run.
 
 ```yaml
@@ -130,6 +142,11 @@ The unique ID of the ASP.
 ## OUTPUTS
 
 ## NOTES
+Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.
 
 ## RELATED LINKS
+
+[[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAAsp)
+
+[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 
