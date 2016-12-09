@@ -1,4 +1,4 @@
-# Get-GAAsp
+﻿# Get-GAAsp
 ## SYNOPSIS
 Get information about an ASP(s) issued by a user.
 
@@ -21,7 +21,7 @@ Get information about an ASP(s) issued by a user.
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>Get-GAAsp -UserKey $SomeUserKeyString -CodeId $SomeCodeId
+PS C:\> Get-GAAsp -UserKey $SomeUserKeyString -CodeId $SomeCodeId
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -30,7 +30,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 
 ### ----------  EXAMPLE 2  ----------
 ```
-PS C:\>Get-GAAsp -UserKey $SomeUserKeyString -All
+PS C:\> Get-GAAsp -UserKey $SomeUserKeyString -All
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -86,42 +86,12 @@ Accept wildcard characters: False
 ```
 
 ### -GAuthId
-The domain against which this cmdlet should run.
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -149,4 +119,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAAsp)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

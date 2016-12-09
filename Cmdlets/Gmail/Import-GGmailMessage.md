@@ -1,4 +1,4 @@
-# Import-GGmailMessage
+﻿# Import-GGmailMessage
 ## SYNOPSIS
 Imports a message into only this user's mailbox, with standard email delivery scanning and classification similar to receiving via SMTP.
 Does not send a message.
@@ -8,7 +8,7 @@ Does not send a message.
 ```
 Import-GGmailMessage [-UserId] <String> [[-MessageBody] <Message>] [[-Deleted] <Boolean>]
  [[-InternalDateSource] <InternalDateSourceEnum>] [[-NeverMarkSpam] <Boolean>]
- [[-ProcessForCalendar] <Boolean>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-ProcessForCalendar] <Boolean>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -124,57 +124,27 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -215,4 +185,5 @@ Part of the gShell Project, relating to the Google Gmail API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Import-GGmailMessage)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

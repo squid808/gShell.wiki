@@ -1,4 +1,4 @@
-# Get-GGmailMessage
+﻿# Get-GGmailMessage
 ## SYNOPSIS
 Gets the specified message.
 
@@ -7,13 +7,13 @@ Gets the specified message.
 ### one (Default)
 ```
 Get-GGmailMessage [-UserId] <String> [-Id] <String> [[-Format] <FormatEnum>] [[-MetadataHeaders] <String[]>]
- [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
 Get-GGmailMessage [-UserId] <String> [-All] [[-IncludeSpamTrash] <Boolean>] [[-LabelIds] <String[]>]
- [[-MaxResults] <Int32>] [[-Query] <String>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
+ [[-MaxResults] <Int32>] [[-Query] <String>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
  [-Confirm]
 ```
 
@@ -184,57 +184,27 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -282,4 +252,5 @@ Part of the gShell Project, relating to the Google Gmail API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GGmailMessage)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

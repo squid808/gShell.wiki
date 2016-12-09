@@ -1,4 +1,4 @@
-# Watch-GCalendarSettings
+﻿# Watch-GCalendarSettings
 ## SYNOPSIS
 Watch for changes to Settings resources.
 
@@ -6,7 +6,7 @@ Watch for changes to Settings resources.
 
 ```
 Watch-GCalendarSettings [[-ChannelBody] <Channel>] [[-MaxResults] <Int32>] [[-SyncToken] <String>]
- [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -26,7 +26,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 ## PARAMETERS
 
 ### -ChannelBody
-{{Fill ChannelBody Description}}
+A ChannelBody object
 
 ```yaml
 Type: Channel
@@ -81,7 +81,7 @@ The email account to be targeted by the service account.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -90,8 +90,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
@@ -105,39 +105,10 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### Google.Apis.Calendar.v3.Data.Channel
+A ChannelBody object
 
 ### System.Int32
 Maximum number of entries returned on one result page.
@@ -160,4 +131,5 @@ Part of the gShell Project, relating to the Google Calendar API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Watch-GCalendarSettings)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

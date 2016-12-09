@@ -1,4 +1,4 @@
-# Get-GClassroomGuardian
+﻿# Get-GClassroomGuardian
 ## SYNOPSIS
 Returns a specific guardian, or a list of guardians that the requesting user is permitted to view, restricted to those that match the request.
 This method returns the following error codes: * \`PERMISSION_DENIED\` if the requesting user is not permitted to view guardian information for the student identified by the \`student_id\`, if guardians are not enabled for the domain in question, or for other access errors.
@@ -28,7 +28,7 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>Get-GClassroomGuardian -StudentId $SomeStudentIdString -GuardianId $SomeGuardianIdString
+PS C:\> Get-GClassroomGuardian -StudentId $SomeStudentIdString -GuardianId $SomeGuardianIdString
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -37,7 +37,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 
 ### ----------  EXAMPLE 2  ----------
 ```
-PS C:\>Get-GClassroomGuardian -StudentId $SomeStudentIdString -All
+PS C:\> Get-GClassroomGuardian -StudentId $SomeStudentIdString -All
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -111,42 +111,12 @@ Accept wildcard characters: False
 ```
 
 ### -GAuthId
-The domain against which this cmdlet should run.
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -183,4 +153,5 @@ Part of the gShell Project, relating to the Google Classroom API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GClassroomGuardian)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

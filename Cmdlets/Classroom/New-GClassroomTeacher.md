@@ -1,4 +1,4 @@
-# New-GClassroomTeacher
+﻿# New-GClassroomTeacher
 ## SYNOPSIS
 Creates a teacher of a course.
 This method returns the following error codes: * \`PERMISSION_DENIED\` if the requesting user is not permitted to create teachers in this course or for access errors.
@@ -8,8 +8,7 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 ## SYNTAX
 
 ```
-New-GClassroomTeacher [-CourseId] <String> [[-TeacherBody] <Teacher>] [-TargetUserEmail <String>]
- [-Domain <String>] [-WhatIf] [-Confirm]
+New-GClassroomTeacher [-CourseId] <String> [[-TeacherBody] <Teacher>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -62,58 +61,13 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -141,4 +95,5 @@ Part of the gShell Project, relating to the Google Classroom API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GClassroomTeacher)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

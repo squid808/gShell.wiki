@@ -1,4 +1,4 @@
-# Get-GAUserAlias
+﻿# Get-GAUserAlias
 ## SYNOPSIS
 List all aliases for a user
 
@@ -6,12 +6,12 @@ List all aliases for a user
 
 ### OneUser (Default)
 ```
-Get-GAUserAlias [-UserKey] <String> [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GAUserAlias [-UserKey] <String> [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### AllUserAliases
 ```
-Get-GAUserAlias [-All] [-ReturnGoogleAPIObjects] [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GAUserAlias [-All] [-ReturnGoogleAPIObjects] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -61,7 +61,7 @@ Accept wildcard characters: False
 ```
 
 ### -ReturnGoogleAPIObjects
-{{Fill ReturnGoogleAPIObjects Description}}
+Return the actual Google API Objects.
 
 ```yaml
 Type: SwitchParameter
@@ -75,8 +75,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
@@ -90,43 +90,10 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.String
 Email or immutable Id of the user
-
-### Google.Apis.admin.Directory.directory_v1.UsersResource+AliasesResource+ListRequest+EventEnum
-Event on which subscription is intended (if subscribing)
 
 ## OUTPUTS
 
@@ -138,4 +105,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAUserAlias)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

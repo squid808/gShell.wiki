@@ -1,3 +1,5 @@
+﻿## This Cmdlet has been depreciated and discontinued as of v0.9.8
+
 # New-GAUserProperty
 ## SYNOPSIS
 
@@ -39,22 +41,6 @@ Default value: Address
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Country
 Country.
 
@@ -254,22 +240,6 @@ Default value:
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ## OUTPUTS
@@ -277,4 +247,5 @@ Accept wildcard characters: False
 ## NOTES
 
 ## RELATED LINKS
+
 

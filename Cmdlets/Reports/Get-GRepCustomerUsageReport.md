@@ -1,4 +1,4 @@
-# Get-GRepCustomerUsageReport
+﻿# Get-GRepCustomerUsageReport
 ## SYNOPSIS
 Retrieves a report which is a collection of properties / statistics for a specific customer.
 
@@ -7,13 +7,13 @@ Retrieves a report which is a collection of properties / statistics for a specif
 ### datetime (Default)
 ```
 Get-GRepCustomerUsageReport [-Date] <DateTime> [[-CustomerId] <String>] [[-Parameters] <String>]
- [[-MaxResults] <Int32>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### datestring
 ```
 Get-GRepCustomerUsageReport [-DateString] <String> [[-CustomerId] <String>] [[-Parameters] <String>]
- [[-MaxResults] <Int32>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -108,43 +108,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -171,4 +141,5 @@ Part of the gShell Project, relating to the Google Reports API; see Related Link
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GRepCustomerUsageReport)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

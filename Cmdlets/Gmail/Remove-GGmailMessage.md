@@ -1,4 +1,4 @@
-# Remove-GGmailMessage
+﻿# Remove-GGmailMessage
 ## SYNOPSIS
 Immediately and permanently deletes the specified message.
 This operation cannot be undone.
@@ -8,14 +8,14 @@ Prefer messages.trash instead.
 
 ### one (Default)
 ```
-Remove-GGmailMessage [-UserId] <String> [-Id] <String> [-Force] [-TargetUserEmail <String>] [-Domain <String>]
+Remove-GGmailMessage [-UserId] <String> [-Id] <String> [-Force] [-TargetUserEmail <String>] [-GAuthId <String>]
  [-WhatIf] [-Confirm]
 ```
 
 ### batch
 ```
 Remove-GGmailMessage [-UserId] <String> [[-BatchDeleteIds] <String[]>] [-Force] [-TargetUserEmail <String>]
- [-Domain <String>] [-WhatIf] [-Confirm]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -107,57 +107,27 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -188,4 +158,5 @@ Part of the gShell Project, relating to the Google Gmail API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Remove-GGmailMessage)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

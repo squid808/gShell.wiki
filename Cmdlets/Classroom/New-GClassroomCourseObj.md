@@ -1,14 +1,16 @@
-# New-GClassroomCourseObj
+﻿# New-GClassroomCourseObj
 ## SYNOPSIS
 Creates a new Classroom API Course object.
 
 ## SYNTAX
 
 ```
-New-GClassroomCourseObj [[-AlternateLink] <String>] [[-CourseState] <String>] [[-CreationTime] <String>]
- [[-Description] <String>] [[-DescriptionHeading] <String>] [[-EnrollmentCode] <String>] [[-Id] <String>]
- [[-Name] <String>] [[-OwnerId] <String>] [[-Room] <String>] [[-Section] <String>] [[-UpdateTime] <String>]
- [-WhatIf] [-Confirm]
+New-GClassroomCourseObj [[-AlternateLink] <String>] [[-CourseGroupEmail] <String>]
+ [[-CourseMaterialSets] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterialSet]>]
+ [[-CourseState] <String>] [[-CreationTime] <String>] [[-Description] <String>]
+ [[-DescriptionHeading] <String>] [[-EnrollmentCode] <String>] [[-GuardiansEnabled] <Boolean>] [[-Id] <String>]
+ [[-Name] <String>] [[-OwnerId] <String>] [[-Room] <String>] [[-Section] <String>]
+ [[-TeacherFolder] <DriveFolder>] [[-TeacherGroupEmail] <String>] [[-UpdateTime] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -45,9 +47,10 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -CourseState
-State of the course.
-If unspecified, the default state is \`PROVISIONED\`.
+### -CourseGroupEmail
+The email address of a Google group containing all members of the course.
+This group does not accept email and can only be used for permissions.
+Read-only.
 
 ```yaml
 Type: String
@@ -61,9 +64,41 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
+### -CourseMaterialSets
+Sets of materials that appear on the "about" page of this course.
+Read-only.
+
+```yaml
+Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterialSet]
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 2
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -CourseState
+State of the course.
+If unspecified, the default state is \`PROVISIONED\`.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 3
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
 ### -CreationTime
 Creation time of the course.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 Read-only.
 
 ```yaml
@@ -72,7 +107,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 2
+Position: 4
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -89,7 +124,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 3
+Position: 5
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -105,7 +140,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 4
+Position: 6
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -113,7 +148,7 @@ Accept wildcard characters: False
 
 ### -EnrollmentCode
 Enrollment code to use when joining this course.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 Read-only.
 
 ```yaml
@@ -122,7 +157,23 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 5
+Position: 7
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -GuardiansEnabled
+Whether or not guardian notifications are enabled for this course.
+Read-only.
+
+```yaml
+Type: Boolean
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 8
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -132,7 +183,7 @@ Accept wildcard characters: False
 Identifier for this course assigned by Classroom.
 When creating a course, you may optionally set this identifier to an alias string in the request to create a corresponding alias.
 The \`id\` is still assigned by Classroom and cannot be updated after the course is created.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 
 ```yaml
 Type: String
@@ -140,7 +191,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 6
+Position: 9
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -158,7 +209,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 7
+Position: 10
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -168,7 +219,7 @@ Accept wildcard characters: False
 The identifier of the owner of a course.
 When specified as a parameter of a create course request, this field is required.
 The identifier can be one of the following: * the numeric identifier for the user * the email address of the user * the string literal \`"me"\`, indicating the requesting user This must be set in a create request.
-Specifying this field in a course update mask will result in an \`INVALID_ARGUMENT\` error.
+Specifying this field in a course update mask results in an \`INVALID_ARGUMENT\` error.
 
 ```yaml
 Type: String
@@ -176,7 +227,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 8
+Position: 11
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -193,7 +244,7 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 9
+Position: 12
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -210,15 +261,32 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 10
+Position: 13
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -UpdateTime
-Time of the most recent update to this course.
-Specifying this field in a course update mask will result in an error.
+### -TeacherFolder
+Information about a Drive Folder that is shared with all teachers of the course.
+This field will only be set for teachers of the course and domain administrators.
+Read-only.
+
+```yaml
+Type: DriveFolder
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 14
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -TeacherGroupEmail
+The email address of a Google group containing all teachers of the course.
+This group does not accept email and can only be used for permissions.
 Read-only.
 
 ```yaml
@@ -227,39 +295,26 @@ Parameter Sets: (All)
 Aliases: 
 
 Required: False
-Position: 11
+Position: 15
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
+### -UpdateTime
+Time of the most recent update to this course.
+Specifying this field in a course update mask results in an error.
+Read-only.
 
 ```yaml
-Type: SwitchParameter
+Type: String
 Parameter Sets: (All)
-Aliases: cf
+Aliases: 
 
 Required: False
-Position: Named
+Position: 16
 Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
@@ -270,12 +325,21 @@ Absolute link to this course in the Classroom web UI.
 Read-only.
 
 ### System.String
+The email address of a Google group containing all members of the course.
+This group does not accept email and can only be used for permissions.
+Read-only.
+
+### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.CourseMaterialSet, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+Sets of materials that appear on the "about" page of this course.
+Read-only.
+
+### System.String
 State of the course.
 If unspecified, the default state is \`PROVISIONED\`.
 
 ### System.String
 Creation time of the course.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 Read-only.
 
 ### System.String
@@ -289,14 +353,18 @@ For example, "Welcome to 10th Grade Biology." If set, this field must be a valid
 
 ### System.String
 Enrollment code to use when joining this course.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
+Read-only.
+
+### System.Boolean
+Whether or not guardian notifications are enabled for this course.
 Read-only.
 
 ### System.String
 Identifier for this course assigned by Classroom.
 When creating a course, you may optionally set this identifier to an alias string in the request to create a corresponding alias.
 The \`id\` is still assigned by Classroom and cannot be updated after the course is created.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 
 ### System.String
 Name of the course.
@@ -308,7 +376,7 @@ It must be between 1 and 750 characters and a valid UTF-8 string.
 The identifier of the owner of a course.
 When specified as a parameter of a create course request, this field is required.
 The identifier can be one of the following: * the numeric identifier for the user * the email address of the user * the string literal \`"me"\`, indicating the requesting user This must be set in a create request.
-Specifying this field in a course update mask will result in an \`INVALID_ARGUMENT\` error.
+Specifying this field in a course update mask results in an \`INVALID_ARGUMENT\` error.
 
 ### System.String
 Optional room location.
@@ -320,9 +388,19 @@ Section of the course.
 For example, "Period 2".
 If set, this field must be a valid UTF-8 string and no longer than 2800 characters.
 
+### Google.Apis.Classroom.v1.Data.DriveFolder
+Information about a Drive Folder that is shared with all teachers of the course.
+This field will only be set for teachers of the course and domain administrators.
+Read-only.
+
+### System.String
+The email address of a Google group containing all teachers of the course.
+This group does not accept email and can only be used for permissions.
+Read-only.
+
 ### System.String
 Time of the most recent update to this course.
-Specifying this field in a course update mask will result in an error.
+Specifying this field in a course update mask results in an error.
 Read-only.
 
 ## OUTPUTS
@@ -337,4 +415,5 @@ Part of the gShell Project, relating to the Google Classroom API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GClassroomCourseObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

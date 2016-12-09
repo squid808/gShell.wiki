@@ -1,4 +1,4 @@
-# New-GADomainsObj
+﻿# New-GADomainsObj
 ## SYNOPSIS
 Creates a new Directory API Domains object.
 
@@ -106,43 +106,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.Int64
 Creation time of the domain.
 (Read-only).
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.Directory.directory_v1.Data.DomainAlias, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.admin.Directory.directory_v1.Data.DomainAlias, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 List of domain alias objects.
 (Read-only)
 
@@ -168,4 +138,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GADomainsObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

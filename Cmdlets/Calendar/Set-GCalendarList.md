@@ -1,4 +1,4 @@
-# Set-GCalendarList
+﻿# Set-GCalendarList
 ## SYNOPSIS
 Updates an entry on the user's calendar list.
 This method supports patch semantics.
@@ -7,7 +7,7 @@ This method supports patch semantics.
 
 ```
 Set-GCalendarList [-CalendarId] <String> [[-CalendarListEntryBody] <CalendarListEntry>]
- [[-ColorRgbFormat] <Boolean>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-ColorRgbFormat] <Boolean>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -45,7 +45,7 @@ Accept wildcard characters: False
 ```
 
 ### -CalendarListEntryBody
-{{Fill CalendarListEntryBody Description}}
+A CalendarListEntryBody object
 
 ```yaml
 Type: CalendarListEntry
@@ -83,7 +83,7 @@ The email account to be targeted by the service account.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -92,43 +92,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -145,6 +115,7 @@ To retrieve calendar IDs call the calendarList.list method.
 If you want to access the primary calendar of the currently logged in user, use the "primary" keyword.
 
 ### Google.Apis.Calendar.v3.Data.CalendarListEntry
+A CalendarListEntryBody object
 
 ### System.Boolean
 Whether to use the foregroundColor and backgroundColor fields to write the calendar colors (RGB).
@@ -162,4 +133,5 @@ Part of the gShell Project, relating to the Google Calendar API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GCalendarList)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

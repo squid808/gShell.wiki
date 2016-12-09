@@ -1,4 +1,4 @@
-# New-GDriveFileObj
+﻿# New-GDriveFileObj
 ## SYNOPSIS
 Creates a new Drive API File object.
 
@@ -711,36 +711,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.Collections.Generic.IDictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
@@ -820,7 +790,7 @@ This is only available for files with binary content in Drive.
 ### System.Boolean
 Whether the user owns the file.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.User, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.User, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 The owners of the file.
 Currently, only certain legacy files may have more than one owner.
 
@@ -828,7 +798,7 @@ Currently, only certain legacy files may have more than one owner.
 The IDs of the parent folders which contain the file.If not specified as part of a create request, the file will be placed directly in the My Drive folder.
 Update requests must use the addParents and removeParents parameters to modify the values.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Permission, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Permission, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 The full list of permissions for the file.
 This is only available if the requesting user can share the file.
 
@@ -907,4 +877,5 @@ Part of the gShell Project, relating to the Google Drive API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GDriveFileObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

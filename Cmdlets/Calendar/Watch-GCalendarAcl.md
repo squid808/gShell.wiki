@@ -1,4 +1,4 @@
-# Watch-GCalendarAcl
+﻿# Watch-GCalendarAcl
 ## SYNOPSIS
 Watch for changes to ACL resources.
 
@@ -6,7 +6,7 @@ Watch for changes to ACL resources.
 
 ```
 Watch-GCalendarAcl [-CalendarId] <String> [[-ChannelBody] <Channel>] [[-MaxResults] <Int32>]
- [[-ShowDeleted] <Boolean>] [[-SyncToken] <String>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
+ [[-ShowDeleted] <Boolean>] [[-SyncToken] <String>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
  [-Confirm]
 ```
 
@@ -44,7 +44,7 @@ Accept wildcard characters: False
 ```
 
 ### -ChannelBody
-{{Fill ChannelBody Description}}
+A ChannelBody object
 
 ```yaml
 Type: Channel
@@ -119,7 +119,7 @@ The email account to be targeted by the service account.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -128,43 +128,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -181,6 +151,7 @@ To retrieve calendar IDs call the calendarList.list method.
 If you want to access the primary calendar of the currently logged in user, use the "primary" keyword.
 
 ### Google.Apis.Calendar.v3.Data.Channel
+A ChannelBody object
 
 ### System.Int32
 Maximum number of entries returned on one result page.
@@ -211,4 +182,5 @@ Part of the gShell Project, relating to the Google Calendar API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Watch-GCalendarAcl)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

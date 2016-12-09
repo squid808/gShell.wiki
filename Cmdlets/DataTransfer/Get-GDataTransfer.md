@@ -1,4 +1,4 @@
-# Get-GDataTransfer
+﻿# Get-GDataTransfer
 ## SYNOPSIS
 Retrieves a data transfer request by its resource ID.
 
@@ -6,15 +6,13 @@ Retrieves a data transfer request by its resource ID.
 
 ### One
 ```
-Get-GDataTransfer [-DataTransferId] <String> [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
- [-Confirm]
+Get-GDataTransfer [-DataTransferId] <String> [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
 Get-GDataTransfer [-All] [[-CustomerId] <String>] [[-MaxResults] <Int32>] [[-NewOwnerUserId] <String>]
- [[-OldOwnerUserId] <String>] [[-Status] <String>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
- [-Confirm]
+ [[-OldOwnerUserId] <String>] [[-Status] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -149,58 +147,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-{{Fill Domain Description}}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -241,4 +194,5 @@ Part of the gShell Project, relating to the Google DataTransfer API; see Related
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GDataTransfer)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

@@ -1,4 +1,4 @@
-# New-GDriveCommentObj
+﻿# New-GDriveCommentObj
 ## SYNOPSIS
 Creates a new Drive API Comment object.
 
@@ -199,36 +199,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.String
@@ -262,7 +232,7 @@ The last time the comment or any of its replies was modified (RFC 3339 date-time
 The file content to which the comment refers, typically within the anchor region.
 For a text file, for example, this would be the text at the location of the comment.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Reply, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Reply, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 The full list of replies to the comment in chronological order.
 
 ### System.Boolean
@@ -280,4 +250,5 @@ Part of the gShell Project, relating to the Google Drive API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GDriveCommentObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

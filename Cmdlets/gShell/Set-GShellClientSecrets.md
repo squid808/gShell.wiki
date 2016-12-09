@@ -1,4 +1,4 @@
-# Set-GShellClientSecrets
+﻿# Set-GShellClientSecrets
 ## SYNOPSIS
 Set or update the client secrets used by gShell.
 
@@ -10,6 +10,15 @@ Set-GShellClientSecrets [-ClientId] <String> [-ClientSecret] <String> [-WhatIf] 
 
 ## DESCRIPTION
 Set or update the client secrets used by gShell.
+Before you can use gShell, you must create your own project in the Google Developers Console and get a Client ID and Secret.
+This allows you to tell Google which APIs you will be using with gShell, and allows them to keep track of your quotas.
+If you're unsure of how to proceed, please see a brief description below: Step 1) Create a new project.
+Name it something that makes sense to you, like 'gShell Toolkit for My Domain'.
+Step 2) Choose and enable which APIs you'd like to access.
+If you don't enable an API here, gShell won't be able to access that API on your behalf.
+Step 3) Create new credentials.
+On step 6, choose 'Other' as the Application Type.
+Following the above steps provides you with a Client ID and Secret, which you can save for use in gShell by using this Cmdlet.
 
 ## EXAMPLES
 
@@ -30,11 +39,11 @@ The ClientID provided in the project's APIs & auth section in the Google Develop
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases:
+Aliases: 
 
 Required: True
 Position: 0
-Default value:
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -45,41 +54,11 @@ The ClientSecret provided in the project's APIs & auth section in the Google Dev
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases:
+Aliases: 
 
 Required: True
 Position: 1
-Default value:
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value:
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value:
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -96,3 +75,13 @@ Part of the gShell Project, relating to the Google Drive API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GShellClientSecrets)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
+[[The Google Developer's Console]](https://console.developers.google.com/)
+
+[[Create, shut down, and restore projects]](https://support.google.com/cloud/answer/6251787)
+
+[[Enable and disable APIs]](https://support.google.com/cloud/answer/6158841)
+
+[[Setting Up Oauth 2.0]](https://support.google.com/cloud/answer/6158849)
+
+

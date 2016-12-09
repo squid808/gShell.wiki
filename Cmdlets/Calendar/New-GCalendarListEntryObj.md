@@ -1,4 +1,4 @@
-# New-GCalendarListEntryObj
+﻿# New-GCalendarListEntryObj
 ## SYNOPSIS
 Creates a new Calendar API CalendarListEntry object.
 
@@ -303,36 +303,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.String
@@ -355,7 +325,7 @@ This is an ID referring to an entry in the calendar section of the colors defini
 This property is superseded by the backgroundColor and foregroundColor properties and can be ignored when using these properties.
 Optional.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventReminder, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventReminder, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 The default reminders that the authenticated user has for this calendar.
 
 ### System.Boolean
@@ -427,4 +397,5 @@ Part of the gShell Project, relating to the Google Calendar API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GCalendarListEntryObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

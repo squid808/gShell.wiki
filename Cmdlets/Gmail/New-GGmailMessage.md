@@ -1,4 +1,4 @@
-# New-GGmailMessage
+﻿# New-GGmailMessage
 ## SYNOPSIS
 Directly inserts a message into only this user's mailbox similar to IMAP APPEND, bypassing most scanning and classification.
 Does not send a message.
@@ -7,7 +7,7 @@ Does not send a message.
 
 ```
 New-GGmailMessage [-UserId] <String> [[-MessageBody] <Message>] [[-Deleted] <Boolean>]
- [[-InternalDateSource] <InternalDateSourceEnum>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf]
+ [[-InternalDateSource] <InternalDateSourceEnum>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
  [-Confirm]
 ```
 
@@ -94,57 +94,27 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -179,4 +149,5 @@ Part of the gShell Project, relating to the Google Gmail API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GGmailMessage)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

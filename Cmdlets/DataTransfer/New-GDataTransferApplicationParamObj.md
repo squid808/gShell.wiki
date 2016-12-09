@@ -1,4 +1,4 @@
-# New-GDataTransferApplicationParamObj
+﻿# New-GDataTransferApplicationParamObj
 ## SYNOPSIS
 Creates a new DataTransfer API ApplicationTransferParam object.
 
@@ -59,36 +59,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.String
@@ -111,4 +81,5 @@ Part of the gShell Project, relating to the Google DataTransfer API; see Related
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GDataTransferApplicationParamObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

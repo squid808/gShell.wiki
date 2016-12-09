@@ -1,11 +1,11 @@
-# New-GDriveComment
+﻿# New-GDriveComment
 ## SYNOPSIS
 Creates a new comment on a file.
 
 ## SYNTAX
 
 ```
-New-GDriveComment [-FileId] <String> [[-CommentBody] <Comment>] [-TargetUserEmail <String>] [-Domain <String>]
+New-GDriveComment [-FileId] <String> [[-CommentBody] <Comment>] [-TargetUserEmail <String>] [-GAuthId <String>]
  [-WhatIf] [-Confirm]
 ```
 
@@ -61,7 +61,7 @@ The email account to be targeted by the service account.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -70,43 +70,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -133,4 +103,5 @@ Part of the gShell Project, relating to the Google Drive API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GDriveComment)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

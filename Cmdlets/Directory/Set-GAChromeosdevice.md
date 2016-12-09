@@ -1,4 +1,4 @@
-# Set-GAChromeosdevice
+﻿# Set-GAChromeosdevice
 ## SYNOPSIS
 Update Chrome OS Device.
 This method supports patch semantics.
@@ -8,7 +8,7 @@ This method supports patch semantics.
 ```
 Set-GAChromeosdevice [[-CustomerId] <String>] [-DeviceId] <String> [[-AnnotatedAssetId] <String>]
  [[-AnnotatedLocation] <String>] [[-AnnotatedUser] <String>] [[-Notes] <String>] [[-OrgUnitPath] <String>]
- [[-Projection] <ProjectionEnum>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-Projection] <ProjectionEnum>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -29,7 +29,9 @@ Additional examples may be added, viewed and edited by users on the community wi
 ## PARAMETERS
 
 ### -CustomerId
-{{Fill CustomerId Description}}
+The unique ID for the customer's Google account.
+As an account administrator, you can also use the my_customer alias to represent your account's customerId.
+The customerId is also returned as part of the Users resource.
 
 ```yaml
 Type: String
@@ -151,43 +153,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -231,4 +203,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GAChromeosdevice)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

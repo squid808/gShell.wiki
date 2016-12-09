@@ -1,4 +1,4 @@
-# Update-GCalendarEvent
+﻿# Update-GCalendarEvent
 ## SYNOPSIS
 Updates an event.
 
@@ -7,7 +7,7 @@ Updates an event.
 ```
 Update-GCalendarEvent [-CalendarId] <String> [-EventId] <String> [[-EventBody] <Event>]
  [[-AlwaysIncludeEmail] <Boolean>] [[-MaxAttendees] <Int32>] [[-SendNotifications] <Boolean>]
- [[-SupportsAttachments] <Boolean>] [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-SupportsAttachments] <Boolean>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -59,7 +59,7 @@ Accept wildcard characters: False
 ```
 
 ### -EventBody
-{{Fill EventBody Description}}
+An EventBody object.
 
 ```yaml
 Type: Event
@@ -150,7 +150,7 @@ The email account to be targeted by the service account.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: ServiceAccountTarget
 
 Required: False
 Position: Named
@@ -159,43 +159,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -215,6 +185,7 @@ If you want to access the primary calendar of the currently logged in user, use 
 Event identifier.
 
 ### Google.Apis.Calendar.v3.Data.Event
+An EventBody object.
 
 ### System.Boolean
 Whether to always include a value in the email field for the organizer, creator and attendees, even if no real email is available (i.e.
@@ -249,4 +220,5 @@ Part of the gShell Project, relating to the Google Calendar API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Update-GCalendarEvent)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

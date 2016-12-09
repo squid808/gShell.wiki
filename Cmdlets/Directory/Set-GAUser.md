@@ -1,42 +1,34 @@
-# Set-GAUser
+﻿# Set-GAUser
 ## SYNOPSIS
 update user.
 This method supports patch semantics.
 
 ## SYNTAX
 
-### NoPasswordProvided (Default)
-```
-Set-GAUser [-UserKey] <String> [-Domain <String>] [-WhatIf] [-Confirm]
-```
-
-### SecureString
-```
-Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
- [[-Suspended] <Boolean>] [[-SecureStringPassword] <SecureString>] [[-ChangePasswordAtNextLogin] <Boolean>]
- [[-OrgUnitPath] <String>] [[-PropertyCollection] <GAUserPropertyCollection>] [-Domain <String>] [-WhatIf]
- [-Confirm]
-```
-
-### PasswordProvided
+### PasswordProvided (Default)
 ```
 Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
  [[-Suspended] <Boolean>] [[-NewPassword] <String>] [[-ChangePasswordAtNextLogin] <Boolean>]
- [[-OrgUnitPath] <String>] [[-PropertyCollection] <GAUserPropertyCollection>] [-Domain <String>] [-WhatIf]
- [-Confirm]
+ [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+```
+
+### Body
+```
+Set-GAUser [-UserKey] <String> [[-UserBody] <User>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### PasswordGenerated
 ```
 Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
  [[-Suspended] <Boolean>] [[-PasswordLength] <Int32>] [-ShowNewPassword]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
- [[-PropertyCollection] <GAUserPropertyCollection>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
-### Body
+### SecureString
 ```
-Set-GAUser [-UserKey] <String> [[-UserBody] <User>] [-Domain <String>] [-WhatIf] [-Confirm]
+Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
+ [[-Suspended] <Boolean>] [[-SecureStringPassword] <SecureString>] [[-ChangePasswordAtNextLogin] <Boolean>]
+ [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -71,12 +63,27 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
+### -UserBody
+JSON template for User object in Directory API.
+
+```yaml
+Type: User
+Parameter Sets: Body
+Aliases: 
+
+Required: False
+Position: 1
+Default value: 
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
 ### -NewGivenName
 First Name
 
 ```yaml
 Type: String
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -91,7 +98,7 @@ Last Name
 
 ```yaml
 Type: String
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -106,7 +113,7 @@ Updated user's name
 
 ```yaml
 Type: String
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -121,7 +128,7 @@ Indicates if user is suspended
 
 ```yaml
 Type: Boolean
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -196,7 +203,7 @@ Boolean indicating if the user should change password in next login
 
 ```yaml
 Type: Boolean
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -211,7 +218,7 @@ OrgUnit of User
 
 ```yaml
 Type: String
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
+Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
 Aliases: 
 
 Required: False
@@ -221,74 +228,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -PropertyCollection
-A supplied property collection to update the user with.
-Create with New/Get-GAUserPropertyCollection and update with New/Remove-GauserProperty
-
-```yaml
-Type: GAUserPropertyCollection
-Parameter Sets: SecureString, PasswordProvided, PasswordGenerated
-Aliases: 
-
-Required: False
-Position: 11
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -UserBody
-JSON template for User object in Directory API.
-
-```yaml
-Type: User
-Parameter Sets: Body
-Aliases: 
-
-Required: False
-Position: 1
-Default value: 
-Accept pipeline input: True (ByPropertyName, ByValue)
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -315,4 +261,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GAUser)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

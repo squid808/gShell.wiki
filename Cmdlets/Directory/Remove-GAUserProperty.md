@@ -1,4 +1,7 @@
+﻿## This Cmdlet has been depreciated and discontinued as of v0.9.8
+
 # Remove-GAUserProperty
+
 ## SYNOPSIS
 
 ## SYNTAX
@@ -143,50 +146,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ## INPUTS
 
@@ -199,4 +158,5 @@ Accept wildcard characters: False
 ## NOTES
 
 ## RELATED LINKS
+
 

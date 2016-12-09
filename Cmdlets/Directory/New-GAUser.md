@@ -1,4 +1,4 @@
-# New-GAUser
+﻿# New-GAUser
 ## SYNOPSIS
 create user.
 
@@ -8,7 +8,14 @@ create user.
 ```
 New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-PasswordLength] <Int32>]
  [-ShowNewPassword] [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>] [[-IpWhiteListed] <Boolean>]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+```
+
+### PasswordProvided
+```
+New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>]
+ [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>] [[-IpWhiteListed] <Boolean>]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### SecureString
@@ -16,19 +23,12 @@ New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-
 New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String>
  [[-SecureStringPassword] <SecureString>] [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>]
  [[-IpWhiteListed] <Boolean>] [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
- [-Domain <String>] [-WhatIf] [-Confirm]
-```
-
-### PasswordProvided
-```
-New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>]
- [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>] [[-IpWhiteListed] <Boolean>]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Body
 ```
-New-GAUser [-UserName] <String> [[-UserBody] <User>] [-Domain <String>] [-WhatIf] [-Confirm]
+New-GAUser [-UserName] <String> [[-UserBody] <User>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -67,7 +67,7 @@ First Name
 
 ```yaml
 Type: String
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: True
@@ -82,7 +82,7 @@ Last Name
 
 ```yaml
 Type: String
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: True
@@ -157,7 +157,7 @@ Boolean indicating if user is included in Global Address List
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: False
@@ -172,7 +172,7 @@ Indicates if user is suspended
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: False
@@ -187,7 +187,7 @@ Boolean indicating if ip is whitelisted
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: False
@@ -202,7 +202,7 @@ Boolean indicating if the user should change password in next login
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: False
@@ -217,7 +217,7 @@ OrgUnit of User
 
 ```yaml
 Type: String
-Parameter Sets: PasswordGenerated, SecureString, PasswordProvided
+Parameter Sets: PasswordGenerated, PasswordProvided, SecureString
 Aliases: 
 
 Required: False
@@ -242,43 +242,13 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -308,4 +278,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GAUser)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

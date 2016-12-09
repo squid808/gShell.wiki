@@ -1,4 +1,4 @@
-# Set-GGroupssettings
+﻿# Set-GGroupssettings
 ## SYNOPSIS
 Updates an existing resource.
 This method supports Set semantics.
@@ -8,16 +8,16 @@ This method supports Set semantics.
 ### Body
 ```
 Set-GGroupssettings [-GroupUniqueId] <String> [[-GroupsBody] <Groups>]
- [[-DefaultMessageDenyNotificationText] <String>] [[-Description] <String>] [[-Email] <String>]
- [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-DefaultMessageDenyNotificationText] <String>] [-Description <String>] [-Email <String>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ### Params
 ```
 Set-GGroupssettings [-GroupUniqueId] <String> [[-AllowExternalMembers] <Boolean>]
  [[-AllowGoogleCommunication] <Boolean>] [[-AllowWebPosting] <Boolean>] [[-ArchiveOnly] <Boolean>]
- [[-CustomReplyTo] <String>] [[-DefaultMessageDenyNotificationText] <String>] [[-Description] <String>]
- [[-Email] <String>] [[-IncludeInGlobalAddressList] <Boolean>] [[-IsArchived] <Boolean>]
+ [[-CustomReplyTo] <String>] [[-DefaultMessageDenyNotificationText] <String>] [-Description <String>]
+ [-Email <String>] [[-IncludeInGlobalAddressList] <Boolean>] [[-IsArchived] <Boolean>]
  [[-MaxMessageBytes] <Int32>] [[-MembersCanPostAsTheGroup] <Boolean>]
  [[-MessageDisplayFont] <MessageDisplayFontEnum>] [[-MessageModerationLevel] <MessageModerationLevelEnum>]
  [[-Name] <String>] [[-PrimaryLanguage] <LanguageLanguageAbbrevEnum>] [[-ReplyTo] <String>]
@@ -26,7 +26,7 @@ Set-GGroupssettings [-GroupUniqueId] <String> [[-AllowExternalMembers] <Boolean>
  [[-WhoCanContactOwner] <WhoCanContactOwnerEnum>] [[-WhoCanInvite] <WhoCanInviteEnum>]
  [[-WhoCanJoin] <WhoCanJoinEnum>] [[-WhoCanLeaveGroup] <WhoCanLeaveGroupEnum>]
  [[-WhoCanPostMessage] <WhoCanPostMessageEnum>] [[-WhoCanViewGroup] <WhoCanViewGroupEnum>]
- [[-WhoCanViewMembership] <WhoCanViewMembershipEnum>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-WhoCanViewMembership] <WhoCanViewMembershipEnum>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -187,7 +187,7 @@ Parameter Sets: Body
 Aliases: 
 
 Required: False
-Position: 7
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -199,7 +199,7 @@ Parameter Sets: Params
 Aliases: 
 
 Required: False
-Position: 7
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -214,7 +214,7 @@ Parameter Sets: Body
 Aliases: 
 
 Required: False
-Position: 8
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -226,7 +226,7 @@ Parameter Sets: Params
 Aliases: 
 
 Required: False
-Position: 8
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -580,43 +580,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -739,4 +709,5 @@ Part of the gShell Project, relating to the Google Groupssettings API; see Relat
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GGroupssettings)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

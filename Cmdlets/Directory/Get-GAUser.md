@@ -1,4 +1,4 @@
-# Get-GAUser
+﻿# Get-GAUser
 ## SYNOPSIS
 retrieve user
 
@@ -7,15 +7,15 @@ retrieve user
 ### OneUser (Default)
 ```
 Get-GAUser [-UserKey] <String> [[-CustomFieldMask] <String>] [[-Projection] <ProjectionEnum>]
- [[-View] <ViewTypeEnum>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-View] <ViewTypeEnum>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### AllUsers
 ```
 Get-GAUser [-All] [[-CustomFieldMask] <String>] [[-ProjectionType] <ProjectionEnum>]
- [[-ViewType] <ViewTypeEnum>] [[-Customer] <String>] [[-OneDomain] <String>] 
- [[-MaxResults] <Int32>] [[-OrderBy] <OrderByEnum>] [[-Query] <String>] [[-ShowDeleted] <String>]
- [[-SortOrder] <SortOrderEnum>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-ViewType] <ViewTypeEnum>] [[-Customer] <String>] [[-Domain] <String>] [[-MaxResults] <Int32>]
+ [[-OrderBy] <OrderByEnum>] [[-Query] <String>] [[-ShowDeleted] <String>] [[-SortOrder] <SortOrderEnum>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -174,7 +174,7 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -OneDomain
+### -Domain
 Name of the domain.
 Fill this field to get users from only this domain.
 To return all users in a multi-domain fill customer field instead.
@@ -277,43 +277,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -351,9 +321,6 @@ Name of the domain.
 Fill this field to get users from only this domain.
 To return all users in a multi-domain fill customer field instead.
 
-### Google.Apis.admin.Directory.directory_v1.UsersResource+ListRequest+EventEnum
-Event on which subscription is intended (if subscribing)
-
 ### System.Int32
 Maximum number of results to return.
 Default is 100.
@@ -384,4 +351,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAUser)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

@@ -1,4 +1,4 @@
-# Set-GResellerCustomer
+﻿# Set-GResellerCustomer
 ## SYNOPSIS
 Update a customer resource if one it exists and is owned by the reseller.
 This method supports Set semantics.
@@ -11,7 +11,7 @@ Set-GResellerCustomer [-TargetCustomerId] <String> [-AlternateEmail] <String> [-
  [[-CustomerDomainVerified] <Boolean>] [[-CustomerId] <String>] [[-PhoneNumber] <String>]
  [[-PostalAddress1] <String>] [[-PostalAddress2] <String>] [[-PostalAddress3] <String>]
  [[-PostalContactName] <String>] [[-PostalCountryCode] <String>] [[-PostalLocality] <String>]
- [[-PostalOrgName] <String>] [[-PostalCode] <String>] [[-PostalRegion] <String>] [-Domain <String>] [-WhatIf]
+ [[-PostalOrgName] <String>] [[-PostalCode] <String>] [[-PostalRegion] <String>] [-GAuthId <String>] [-WhatIf]
  [-Confirm]
 ```
 
@@ -19,7 +19,7 @@ Set-GResellerCustomer [-TargetCustomerId] <String> [-AlternateEmail] <String> [-
 ```
 Set-GResellerCustomer [-TargetCustomerId] <String> [-AlternateEmail] <String> [-CustomerDomain] <String>
  [[-CustomerDomainVerified] <Boolean>] [[-CustomerId] <String>] [[-PhoneNumber] <String>]
- [[-PostalAddress] <Address>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [[-PostalAddress] <Address>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -282,43 +282,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -390,4 +360,5 @@ Part of the gShell Project, relating to the Google Reseller API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GResellerCustomer)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

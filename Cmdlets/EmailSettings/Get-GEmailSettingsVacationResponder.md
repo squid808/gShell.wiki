@@ -1,14 +1,14 @@
+﻿## Deprectiation Notice: The Email Settings API is deprecated and will be turned off on July 7, 2017. Migrate to the Gmail API as soon as possible to avoid disruptions to your application. See the following URL for more information: https://developers.google.com/admin-sdk/email-settings/
+
 # Get-GEmailSettingsVacationResponder
-
-### [<font color="darkred">Warning: This API is deprecated and will be turned down on July 7, 2017. Migrate to the Gmail API as soon as possible to avoid disruptions to your application.</font>](https://developers.google.com/admin-sdk/email-settings/)
-
 ## SYNOPSIS
 Retrieve Google Mail vacation-responder settings.
 
 ## SYNTAX
 
 ```
-Get-GEmailSettingsVacationResponder [-UserName] <String> [-Domain <String>] [-WhatIf] [-Confirm]
+Get-GEmailSettingsVacationResponder [-UserName] <String> [-Domain <String>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -43,7 +43,22 @@ Accept wildcard characters: False
 ```
 
 ### -Domain
-{{Fill Domain Description}}
+The target domain for this email settings cmdlet.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
@@ -57,37 +72,10 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
+
+### System.String
+The target domain for this email settings cmdlet.
 
 ## OUTPUTS
 

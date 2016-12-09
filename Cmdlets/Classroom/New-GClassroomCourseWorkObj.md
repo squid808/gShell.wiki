@@ -1,4 +1,4 @@
-# New-GClassroomCourseWorkObj
+﻿# New-GClassroomCourseWorkObj
 ## SYNOPSIS
 Creates a new Classroom API CourseWork object.
 
@@ -23,7 +23,7 @@ You could alternately create this object by calling New-Object -TypeName Google.
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\>New-GClassroomCourseWorkObj
+PS C:\> New-GClassroomCourseWorkObj
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -308,36 +308,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.String
@@ -424,4 +394,5 @@ Part of the gShell Project, relating to the Google Classroom API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GClassroomCourseWorkObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

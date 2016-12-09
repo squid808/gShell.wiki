@@ -1,4 +1,4 @@
-# Set-GGmailThread
+﻿# Set-GGmailThread
 ## SYNOPSIS
 Modifies the labels applied to the thread.
 This applies to all messages in the thread.
@@ -8,18 +8,18 @@ This applies to all messages in the thread.
 ### modify (Default)
 ```
 Set-GGmailThread [-UserId] <String> [-Id] <String> [[-AddLabelIds] <String[]>] [[-RemoveLabelIds] <String[]>]
- [-TargetUserEmail <String>] [-Domain <String>] [-WhatIf] [-Confirm]
-```
-
-### untrash
-```
-Set-GGmailThread [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>] [-Domain <String>]
- [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### trash
 ```
-Set-GGmailThread [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>] [-Domain <String>]
+Set-GGmailThread [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
+```
+
+### untrash
+```
+Set-GGmailThread [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>] [-GAuthId <String>]
  [-WhatIf] [-Confirm]
 ```
 
@@ -150,57 +150,27 @@ Accept wildcard characters: False
 ```
 
 ### -TargetUserEmail
-{{Fill TargetUserEmail Description}}
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Domain
-The domain against which this cmdlet should run.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -240,4 +210,5 @@ Part of the gShell Project, relating to the Google Gmail API; see Related Links 
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GGmailThread)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

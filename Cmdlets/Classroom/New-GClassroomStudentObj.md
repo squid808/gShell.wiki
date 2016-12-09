@@ -1,12 +1,12 @@
-# New-GClassroomStudentObj
+﻿# New-GClassroomStudentObj
 ## SYNOPSIS
 Creates a new Classroom API Student object.
 
 ## SYNTAX
 
 ```
-New-GClassroomStudentObj [[-CourseId] <String>] [[-Profile] <UserProfile>] [[-UserId] <String>] [-WhatIf]
- [-Confirm]
+New-GClassroomStudentObj [[-CourseId] <String>] [[-Profile] <UserProfile>] [[-StudentWorkFolder] <DriveFolder>]
+ [[-UserId] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -59,12 +59,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -UserId
-Identifier of the user.
-When specified as a parameter of a request, this identifier can be one of the following: * the numeric identifier for the user * the email address of the user * the string literal \`"me"\`, indicating the requesting user
+### -StudentWorkFolder
+Information about a Drive Folder for this student's work in this course.
+Only visible to the student and domain administrators.
+Read-only.
 
 ```yaml
-Type: String
+Type: DriveFolder
 Parameter Sets: (All)
 Aliases: 
 
@@ -75,33 +76,19 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
+### -UserId
+Identifier of the user.
+When specified as a parameter of a request, this identifier can be one of the following: * the numeric identifier for the user * the email address of the user * the string literal \`"me"\`, indicating the requesting user
 
 ```yaml
-Type: SwitchParameter
+Type: String
 Parameter Sets: (All)
-Aliases: cf
+Aliases: 
 
 Required: False
-Position: Named
+Position: 3
 Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
@@ -113,6 +100,11 @@ Read-only.
 
 ### Google.Apis.Classroom.v1.Data.UserProfile
 Global user information for the student.
+Read-only.
+
+### Google.Apis.Classroom.v1.Data.DriveFolder
+Information about a Drive Folder for this student's work in this course.
+Only visible to the student and domain administrators.
 Read-only.
 
 ### System.String
@@ -131,4 +123,5 @@ Part of the gShell Project, relating to the Google Classroom API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GClassroomStudentObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

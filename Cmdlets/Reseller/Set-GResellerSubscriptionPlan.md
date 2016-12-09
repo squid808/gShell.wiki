@@ -1,4 +1,4 @@
-# Set-GResellerSubscriptionPlan
+﻿# Set-GResellerSubscriptionPlan
 ## SYNOPSIS
 Changes the plan of a subscription
 
@@ -7,7 +7,7 @@ Changes the plan of a subscription
 ```
 Set-GResellerSubscriptionPlan [-CustomerId] <String> [-SubscriptionId] <String> [-PlanName] <PlanNameEnum>
  [-NumberOfSeats] <Int32> [-MaximumNumberOfSeats] <Int32> [[-PurchaseOrderId] <String>]
- [-LicensedNumberOfSeats] <Int32> [[-DealCode] <String>] [-Domain <String>] [-WhatIf] [-Confirm]
+ [-LicensedNumberOfSeats] <Int32> [[-DealCode] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -154,43 +154,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -240,4 +210,5 @@ Part of the gShell Project, relating to the Google Reseller API; see Related Lin
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Set-GResellerSubscriptionPlan)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

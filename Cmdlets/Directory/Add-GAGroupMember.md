@@ -1,12 +1,12 @@
-# Add-GAGroupMember
+﻿# Add-GAGroupMember
 ## SYNOPSIS
 Add user to the specified group.
 
 ## SYNTAX
 
 ```
-Add-GAGroupMember [-GroupName] <String> [-UserName] <String> [[-Role] <GroupMembershipRoles>]
- [-Domain <String>] [-WhatIf] [-Confirm]
+Add-GAGroupMember [-GroupName] <String> [-Email] <String> [[-Role] <GroupMembershipRoles>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -16,7 +16,7 @@ Add user to the specified group.
 
 ### ----------  EXAMPLE 1  ----------
 ```
-PS C:\> Add-GAGroupMember -GroupKey $SomeGroupKeyString -MemberBody $SomeMemberObj
+PS C:\> Add-GAGroupMembers -GroupKey $SomeGroupKeyString -MemberBody $SomeMemberObj
 ```
 
 This automatically generated example serves to show the bare minimum required to call this Cmdlet.
@@ -40,13 +40,13 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -UserName
-Email of member (Read-only)
+### -Email
+Email of member
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases: UserName
 
 Required: True
 Position: 2
@@ -73,43 +73,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Domain
-The domain against which this cmdlet should run.
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
 Aliases: 
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
 
 Required: False
 Position: Named
@@ -133,4 +103,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Add-GAMembers)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

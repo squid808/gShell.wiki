@@ -1,4 +1,4 @@
-# New-GDataTransferApplicationObj
+﻿# New-GDataTransferApplicationObj
 ## SYNOPSIS
 Creates a new DataTransfer API Application object.
 
@@ -74,36 +74,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -Confirm
-{{Fill Confirm Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -WhatIf
-{{Fill WhatIf Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: wi
-
-Required: False
-Position: Named
-Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ## INPUTS
 
 ### System.Int64
@@ -112,7 +82,7 @@ The application's ID.
 ### System.String
 The application's name.
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam, gShell, Version=0.0.9.0, Culture=neutral, PublicKeyToken=null]]
+### System.Collections.Generic.IList`1[[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
 The list of all possible transfer parameters for this application.
 These parameters can be used to select the data of the user in this application to be transfered.
 
@@ -128,4 +98,5 @@ Part of the gShell Project, relating to the Google DataTransfer API; see Related
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/New-GDataTransferApplicationObj)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 
