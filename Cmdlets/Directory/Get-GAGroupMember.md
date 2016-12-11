@@ -1,18 +1,18 @@
-﻿# Get-GAGroupMember
+# Get-GAGroupMember
 ## SYNOPSIS
 Retrieve Group Member
 
 ## SYNTAX
 
-### OneGroup (Default)
+### Group (Default)
 ```
-Get-GAGroupMember [-GroupName] <String> [[-UserName] <String>] [-Members] [-Managers] [-Owners]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GAGroupMember [-GroupName] <String> [-Members] [-Managers] [-Owners] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
-### AllGroups
+### User
 ```
-Get-GAGroupMember [-All] [-Members] [-Managers] [-Owners] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GAGroupMember [-GroupName] <String> [[-UserName] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -38,15 +38,6 @@ This automatically generated example serves to show the bare minimum required to
 
 Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
-### ----------  EXAMPLE 3  ----------
-```
-PS C:\> Get-GAGroupMember -All
-```
-
-This automatically generated example serves to show the bare minimum required to call this Cmdlet.
-
-Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
-
 ## PARAMETERS
 
 ### -GroupName
@@ -54,7 +45,7 @@ Email or immutable Id of the group
 
 ```yaml
 Type: String
-Parameter Sets: OneGroup
+Parameter Sets: (All)
 Aliases: 
 
 Required: True
@@ -69,27 +60,12 @@ Email or immutable Id of the member
 
 ```yaml
 Type: String
-Parameter Sets: OneGroup
+Parameter Sets: user
 Aliases: 
 
 Required: False
-Position: 2
+Position: 1
 Default value: 
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -All
-A switch to list all results.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: AllGroups
-Aliases: 
-
-Required: True
-Position: 3
-Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -99,11 +75,11 @@ Include members in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: group
 Aliases: 
 
 Required: False
-Position: 4
+Position: 1
 Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -114,11 +90,11 @@ Include managers in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: group
 Aliases: 
 
 Required: False
-Position: 5
+Position: 2
 Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -129,11 +105,11 @@ Include owners in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: group
 Aliases: 
 
 Required: False
-Position: 6
+Position: 3
 Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -169,5 +145,4 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAGroupMember)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
 
