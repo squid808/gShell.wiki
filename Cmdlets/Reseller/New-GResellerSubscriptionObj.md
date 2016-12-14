@@ -8,8 +8,7 @@ Creates a new Reseller API Subscription object.
 New-GResellerSubscriptionObj [[-BillingMethod] <String>] [[-CreationTime] <Int64>] [[-CustomerDomain] <String>]
  [[-CustomerId] <String>] [[-DealCode] <String>] [[-Plan] <PlanData>] [[-PurchaseOrderId] <String>]
  [[-RenewalSettings] <RenewalSettings>] [[-ResourceUiUrl] <String>] [[-Seats] <Seats>] [[-SkuId] <String>]
- [[-Status] <String>] [[-SubscriptionId] <String>]
- [[-SuspensionReasons] <System.Collections.Generic.IList`1[System.String]>]
+ [[-Status] <String>] [[-SubscriptionId] <String>] [[-SuspensionReasons] <String[]>]
  [[-TransferInfo] <TransferInfoData>] [[-TrialSettings] <TrialSettingsData>] [-WhatIf] [-Confirm]
 ```
 
@@ -235,7 +234,7 @@ Possible options include:- PENDING_TOS_ACCEPTANCE - The customer has not logged 
 abuse or otherwise).
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -318,7 +317,7 @@ Status of the subscription.
 ### System.String
 The id of the subscription.
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 Read-only field containing an enumerable of all the current suspension reasons for a subscription.
 It is possible for a subscription to have many concurrent, overlapping suspension reasons.
 A subscription's STATUS is SUSPENDED until all pending suspensions are removed.

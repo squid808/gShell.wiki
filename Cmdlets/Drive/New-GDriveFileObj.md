@@ -12,17 +12,14 @@ New-GDriveFileObj [[-AppProperties] <System.Collections.Generic.IDictionary`2[Sy
  [[-IconLink] <String>] [[-Id] <String>] [[-ImageMediaMetadata] <ImageMediaMetadataData>]
  [[-IsAppAuthorized] <Boolean>] [[-LastModifyingUser] <User>] [[-Md5Checksum] <String>] [[-MimeType] <String>]
  [[-ModifiedByMeTime] <DateTime>] [[-ModifiedTime] <DateTime>] [[-Name] <String>]
- [[-OriginalFilename] <String>] [[-OwnedByMe] <Boolean>]
- [[-Owners] <System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.User]>]
- [[-Parents] <System.Collections.Generic.IList`1[System.String]>]
- [[-Permissions] <System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.Permission]>]
+ [[-OriginalFilename] <String>] [[-OwnedByMe] <Boolean>] [[-Owners] <User[]>] [[-Parents] <String[]>]
+ [[-Permissions] <Permission[]>]
  [[-Properties] <System.Collections.Generic.IDictionary`2[System.String,System.String]>]
  [[-QuotaBytesUsed] <Int64>] [[-Shared] <Boolean>] [[-SharedWithMeTime] <DateTime>] [[-SharingUser] <User>]
- [[-Size] <Int64>] [[-Spaces] <System.Collections.Generic.IList`1[System.String]>] [[-Starred] <Boolean>]
- [[-ThumbnailLink] <String>] [[-Trashed] <Boolean>] [[-Version] <Int64>]
- [[-VideoMediaMetadata] <VideoMediaMetadataData>] [[-ViewedByMe] <Boolean>] [[-ViewedByMeTime] <DateTime>]
- [[-ViewersCanCopyContent] <Boolean>] [[-WebContentLink] <String>] [[-WebViewLink] <String>]
- [[-WritersCanShare] <Boolean>] [-WhatIf] [-Confirm]
+ [[-Size] <Int64>] [[-Spaces] <String[]>] [[-Starred] <Boolean>] [[-ThumbnailLink] <String>]
+ [[-Trashed] <Boolean>] [[-Version] <Int64>] [[-VideoMediaMetadata] <VideoMediaMetadataData>]
+ [[-ViewedByMe] <Boolean>] [[-ViewedByMeTime] <DateTime>] [[-ViewersCanCopyContent] <Boolean>]
+ [[-WebContentLink] <String>] [[-WebViewLink] <String>] [[-WritersCanShare] <Boolean>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -389,7 +386,7 @@ The owners of the file.
 Currently, only certain legacy files may have more than one owner.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.User]
+Type: User[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -405,7 +402,7 @@ The IDs of the parent folders which contain the file.If not specified as part of
 Update requests must use the addParents and removeParents parameters to modify the values.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -421,7 +418,7 @@ The full list of permissions for the file.
 This is only available if the requesting user can share the file.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.Permission]
+Type: Permission[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -529,7 +526,7 @@ The list of spaces which contain the file.
 The currently supported values are 'drive', 'appDataFolder' and 'photos'.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -790,15 +787,15 @@ This is only available for files with binary content in Drive.
 ### System.Boolean
 Whether the user owns the file.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.User, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Drive.v3.Data.User[]
 The owners of the file.
 Currently, only certain legacy files may have more than one owner.
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 The IDs of the parent folders which contain the file.If not specified as part of a create request, the file will be placed directly in the My Drive folder.
 Update requests must use the addParents and removeParents parameters to modify the values.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Permission, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Drive.v3.Data.Permission[]
 The full list of permissions for the file.
 This is only available if the requesting user can share the file.
 
@@ -822,7 +819,7 @@ The user who shared the file with the requesting user, if applicable.
 The size of the file's content in bytes.
 This is only applicable to files with binary content in Drive.
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 The list of spaces which contain the file.
 The currently supported values are 'drive', 'appDataFolder' and 'photos'.
 

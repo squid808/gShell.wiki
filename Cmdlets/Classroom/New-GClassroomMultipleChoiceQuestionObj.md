@@ -5,8 +5,7 @@ Creates a new Classroom API MultipleChoiceQuestion object.
 ## SYNTAX
 
 ```
-New-GClassroomMultipleChoiceQuestionObj [[-Choices] <System.Collections.Generic.IList`1[System.String]>]
- [-WhatIf] [-Confirm]
+New-GClassroomMultipleChoiceQuestionObj [[-Choices] <String[]>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -31,7 +30,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 Possible choices.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -44,7 +43,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 Possible choices.
 
 ## OUTPUTS

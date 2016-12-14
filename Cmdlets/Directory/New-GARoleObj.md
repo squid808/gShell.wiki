@@ -6,9 +6,7 @@ Creates a new Directory API Role object.
 
 ```
 New-GARoleObj [[-IsSuperAdminRole] <Boolean>] [[-IsSystemRole] <Boolean>] [[-RoleDescription] <String>]
- [[-RoleId] <Int64>] [[-RoleName] <String>]
- [[-RolePrivileges] <System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.Role+RolePrivilegesData]>]
- [-WhatIf] [-Confirm]
+ [[-RoleId] <Int64>] [[-RoleName] <String>] [[-RolePrivileges] <RolePrivilegesData[]>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -108,7 +106,7 @@ Accept wildcard characters: False
 The set of privileges that are granted to this role.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.Role+RolePrivilegesData]
+Type: RolePrivilegesData[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -136,7 +134,7 @@ ID of the role.
 ### System.String
 Name of the role.
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.Directory.directory_v1.Data.Role+RolePrivilegesData, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.admin.Directory.directory_v1.Data.Role+RolePrivilegesData[]
 The set of privileges that are granted to this role.
 
 ## OUTPUTS

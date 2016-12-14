@@ -6,12 +6,12 @@ Retrieves a calendar resource.
 
 ### One (Default)
 ```
-Get-GACalendar [-CalendarResourceId] <String> [[-Customer] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm] 
+Get-GACalendar [-CalendarResourceId] <String> [[-Customer] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GACalendar [-All] [[-MaxResults] <Int32>] [[-Customer] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm] 
+Get-GACalendar [-All] [[-MaxResults] <Int32>] [[-Customer] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION

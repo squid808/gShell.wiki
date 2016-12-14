@@ -6,8 +6,7 @@ Creates a new Classroom API UserProfile object.
 
 ```
 New-GClassroomUserProfileObj [[-EmailAddress] <String>] [[-Id] <String>] [[-Name] <Name>]
- [[-Permissions] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.GlobalPermission]>]
- [[-PhotoUrl] <String>] [-WhatIf] [-Confirm]
+ [[-Permissions] <GlobalPermission[]>] [[-PhotoUrl] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -81,7 +80,7 @@ Global permissions of the user.
 Read-only.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.GlobalPermission]
+Type: GlobalPermission[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -122,7 +121,7 @@ Read-only.
 Name of the user.
 Read-only.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.GlobalPermission, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.GlobalPermission[]
 Global permissions of the user.
 Read-only.
 

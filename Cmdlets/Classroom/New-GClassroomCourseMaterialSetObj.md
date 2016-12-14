@@ -5,9 +5,7 @@ Creates a new Classroom API CourseMaterialSet object.
 ## SYNTAX
 
 ```
-New-GClassroomCourseMaterialSetObj
- [[-Materials] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterial]>]
- [[-Title] <String>] [-WhatIf] [-Confirm]
+New-GClassroomCourseMaterialSetObj [[-Materials] <CourseMaterial[]>] [[-Title] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -32,7 +30,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 Materials attached to this set.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterial]
+Type: CourseMaterial[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -60,7 +58,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.CourseMaterial, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.CourseMaterial[]
 Materials attached to this set.
 
 ### System.String

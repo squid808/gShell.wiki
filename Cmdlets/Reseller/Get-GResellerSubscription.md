@@ -66,7 +66,7 @@ Parameter Sets: one
 Aliases: 
 
 Required: True
-Position: 1
+Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -78,7 +78,7 @@ Parameter Sets: all
 Aliases: 
 
 Required: False
-Position: 1
+Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False

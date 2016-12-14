@@ -125,7 +125,7 @@ Parameter Sets: product, sku
 Aliases: 
 
 Required: True
-Position: 4
+Position: 3
 Default value: 
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False

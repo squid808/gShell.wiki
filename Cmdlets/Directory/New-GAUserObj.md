@@ -5,18 +5,17 @@ Creates a new Directory API User object.
 ## SYNTAX
 
 ```
-New-GAUserObj [[-Addresses] <Object>] [[-AgreedToTerms] <Boolean>]
- [[-Aliases] <System.Collections.Generic.IList`1[System.String]>] [[-ChangePasswordAtNextLogin] <Boolean>]
- [[-CreationTime] <DateTime>]
+New-GAUserObj [[-Addresses] <Object>] [[-AgreedToTerms] <Boolean>] [[-Aliases] <String[]>]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-CreationTime] <DateTime>]
  [[-CustomSchemas] <System.Collections.Generic.IDictionary`2[System.String,System.Collections.Generic.IDictionary`2[System.String,System.Object]]>]
  [[-CustomerId] <String>] [[-DeletionTime] <DateTime>] [[-Emails] <Object>] [[-ExternalIds] <Object>]
  [[-HashFunction] <String>] [[-Id] <String>] [[-Ims] <Object>] [[-IncludeInGlobalAddressList] <Boolean>]
  [[-IpWhitelisted] <Boolean>] [[-IsAdmin] <Boolean>] [[-IsDelegatedAdmin] <Boolean>]
  [[-IsMailboxSetup] <Boolean>] [[-LastLoginTime] <DateTime>] [[-Name] <UserName>]
- [[-NonEditableAliases] <System.Collections.Generic.IList`1[System.String]>] [[-Notes] <Object>]
- [[-OrgUnitPath] <String>] [[-Organizations] <Object>] [[-Password] <String>] [[-Phones] <Object>]
- [[-PrimaryEmail] <String>] [[-Relations] <Object>] [[-Suspended] <Boolean>] [[-SuspensionReason] <String>]
- [[-ThumbnailPhotoEtag] <String>] [[-ThumbnailPhotoUrl] <String>] [[-Websites] <Object>] [-WhatIf] [-Confirm]
+ [[-NonEditableAliases] <String[]>] [[-Notes] <Object>] [[-OrgUnitPath] <String>] [[-Organizations] <Object>]
+ [[-Password] <String>] [[-Phones] <Object>] [[-PrimaryEmail] <String>] [[-Relations] <Object>]
+ [[-Suspended] <Boolean>] [[-SuspensionReason] <String>] [[-ThumbnailPhotoEtag] <String>]
+ [[-ThumbnailPhotoUrl] <String>] [[-Websites] <Object>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -71,7 +70,7 @@ Accept wildcard characters: False
 List of aliases (Read-only)
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -344,7 +343,7 @@ Accept wildcard characters: False
 List of non editable aliases (Read-only)
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -542,7 +541,7 @@ Accept wildcard characters: False
 ### System.Boolean
 Indicates if user has agreed to terms (Read-only)
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 List of aliases (Read-only)
 
 ### System.Boolean
@@ -595,7 +594,7 @@ User's last login time.
 ### Google.Apis.admin.Directory.directory_v1.Data.UserName
 User's name
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 List of non editable aliases (Read-only)
 
 ### System.Object

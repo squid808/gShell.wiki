@@ -5,9 +5,8 @@ Creates a new Calendar API Event.RemindersData object.
 ## SYNTAX
 
 ```
-New-GCalendarEventRemindersDataObj
- [[-Overrides] <System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventReminder]>]
- [[-UseDefault] <Boolean>] [-WhatIf] [-Confirm]
+New-GCalendarEventRemindersDataObj [[-Overrides] <EventReminder[]>] [[-UseDefault] <Boolean>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -33,7 +32,7 @@ If the event doesn't use the default reminders, this lists the reminders specifi
 The maximum number of override reminders is 5.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventReminder]
+Type: EventReminder[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -61,7 +60,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventReminder, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Calendar.v3.Data.EventReminder[]
 If the event doesn't use the default reminders, this lists the reminders specific to the event, or, if not set, indicates that no reminders are set for this event.
 The maximum number of override reminders is 5.
 

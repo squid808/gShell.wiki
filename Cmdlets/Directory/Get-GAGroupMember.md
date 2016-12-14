@@ -1,4 +1,4 @@
-# Get-GAGroupMember
+﻿# Get-GAGroupMember
 ## SYNOPSIS
 Retrieve Group Member
 
@@ -60,7 +60,7 @@ Email or immutable Id of the member
 
 ```yaml
 Type: String
-Parameter Sets: user
+Parameter Sets: User
 Aliases: 
 
 Required: False
@@ -75,7 +75,7 @@ Include members in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: group
+Parameter Sets: Group
 Aliases: 
 
 Required: False
@@ -90,7 +90,7 @@ Include managers in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: group
+Parameter Sets: Group
 Aliases: 
 
 Required: False
@@ -105,7 +105,7 @@ Include owners in the results.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: group
+Parameter Sets: Group
 Aliases: 
 
 Required: False
@@ -145,4 +145,5 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Wiki page for this Cmdlet]](https://github.com/squid808/gShell/wiki/Get-GAGroupMember)
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+
 

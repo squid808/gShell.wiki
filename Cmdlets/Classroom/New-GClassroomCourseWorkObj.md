@@ -8,10 +8,9 @@ Creates a new Classroom API CourseWork object.
 New-GClassroomCourseWorkObj [[-AlternateLink] <String>] [[-Assignment] <Assignment>]
  [[-AssociatedWithDeveloper] <Boolean>] [[-CourseId] <String>] [[-CreationTime] <String>]
  [[-Description] <String>] [[-DueDate] <Date>] [[-DueTime] <TimeOfDay>] [[-Id] <String>]
- [[-Materials] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Material]>]
- [[-MaxPoints] <Double>] [[-MultipleChoiceQuestion] <MultipleChoiceQuestion>] [[-State] <String>]
- [[-SubmissionModificationMode] <String>] [[-Title] <String>] [[-UpdateTime] <String>] [[-WorkType] <String>]
- [-WhatIf] [-Confirm]
+ [[-Materials] <Material[]>] [[-MaxPoints] <Double>] [[-MultipleChoiceQuestion] <MultipleChoiceQuestion>]
+ [[-State] <String>] [[-SubmissionModificationMode] <String>] [[-Title] <String>] [[-UpdateTime] <String>]
+ [[-WorkType] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -183,7 +182,7 @@ Additional materials.
 CourseWork must have no more than 20 material items.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Material]
+Type: Material[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -348,7 +347,7 @@ This must be specified if \`due_date\` is specified.
 Classroom-assigned identifier of this course work, unique per course.
 Read-only.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.Material, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.Material[]
 Additional materials.
 CourseWork must have no more than 20 material items.
 

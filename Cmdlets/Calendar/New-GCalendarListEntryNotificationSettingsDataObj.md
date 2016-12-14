@@ -5,9 +5,8 @@ Creates a new Calendar API CalendarListEntry.NotificationSettingsData object.
 ## SYNTAX
 
 ```
-New-GCalendarListEntryNotificationSettingsDataObj
- [[-Notifications] <System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.CalendarNotification]>]
- [-WhatIf] [-Confirm]
+New-GCalendarListEntryNotificationSettingsDataObj [[-Notifications] <CalendarNotification[]>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -32,7 +31,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 The list of notifications set for this calendar.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.CalendarNotification]
+Type: CalendarNotification[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -45,7 +44,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.CalendarNotification, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Calendar.v3.Data.CalendarNotification[]
 The list of notifications set for this calendar.
 
 ## OUTPUTS

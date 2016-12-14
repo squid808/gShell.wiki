@@ -6,11 +6,10 @@ Creates a new Calendar API CalendarListEntry object.
 
 ```
 New-GCalendarListEntryObj [[-AccessRole] <String>] [[-BackgroundColor] <String>] [[-ColorId] <String>]
- [[-DefaultReminders] <System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventReminder]>]
- [[-Deleted] <Boolean>] [[-Description] <String>] [[-ForegroundColor] <String>] [[-Hidden] <Boolean>]
- [[-Id] <String>] [[-Location] <String>] [[-NotificationSettings] <NotificationSettingsData>]
- [[-Primary] <Boolean>] [[-Selected] <Boolean>] [[-Summary] <String>] [[-SummaryOverride] <String>]
- [[-TimeZone] <String>] [-WhatIf] [-Confirm]
+ [[-DefaultReminders] <EventReminder[]>] [[-Deleted] <Boolean>] [[-Description] <String>]
+ [[-ForegroundColor] <String>] [[-Hidden] <Boolean>] [[-Id] <String>] [[-Location] <String>]
+ [[-NotificationSettings] <NotificationSettingsData>] [[-Primary] <Boolean>] [[-Selected] <Boolean>]
+ [[-Summary] <String>] [[-SummaryOverride] <String>] [[-TimeZone] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -91,7 +90,7 @@ Accept wildcard characters: False
 The default reminders that the authenticated user has for this calendar.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventReminder]
+Type: EventReminder[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -325,7 +324,7 @@ This is an ID referring to an entry in the calendar section of the colors defini
 This property is superseded by the backgroundColor and foregroundColor properties and can be ignored when using these properties.
 Optional.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventReminder, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Calendar.v3.Data.EventReminder[]
 The default reminders that the authenticated user has for this calendar.
 
 ### System.Boolean

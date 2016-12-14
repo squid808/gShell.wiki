@@ -11,8 +11,7 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 
 ```
 Set-GClassroomStudentSubmissionAttachment [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String>
- [-AddAttachments] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Attachment]>
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-AddAttachments] <Attachment[]> [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -88,7 +87,7 @@ A student submission may not have more than 20 attachments.
 This may only contain link attachments.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Attachment]
+Type: Attachment[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -126,7 +125,7 @@ Identifier of the course work.
 ### System.String
 Identifier of the student submission.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.Attachment, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.Attachment[]
 Attachments to add.
 A student submission may not have more than 20 attachments.
 This may only contain link attachments.

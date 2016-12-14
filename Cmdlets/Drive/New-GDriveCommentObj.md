@@ -7,9 +7,8 @@ Creates a new Drive API Comment object.
 ```
 New-GDriveCommentObj [[-Anchor] <String>] [[-Author] <User>] [[-Content] <String>] [[-CreatedTime] <DateTime>]
  [[-Deleted] <Boolean>] [[-HtmlContent] <String>] [[-Id] <String>] [[-ModifiedTime] <DateTime>]
- [[-QuotedFileContent] <QuotedFileContentData>]
- [[-Replies] <System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.Reply]>] [[-Resolved] <Boolean>]
- [-WhatIf] [-Confirm]
+ [[-QuotedFileContent] <QuotedFileContentData>] [[-Replies] <Reply[]>] [[-Resolved] <Boolean>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -173,7 +172,7 @@ Accept wildcard characters: False
 The full list of replies to the comment in chronological order.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Drive.v3.Data.Reply]
+Type: Reply[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -232,7 +231,7 @@ The last time the comment or any of its replies was modified (RFC 3339 date-time
 The file content to which the comment refers, typically within the anchor region.
 For a text file, for example, this would be the text at the location of the comment.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Drive.v3.Data.Reply, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Drive.v3.Data.Reply[]
 The full list of replies to the comment in chronological order.
 
 ### System.Boolean

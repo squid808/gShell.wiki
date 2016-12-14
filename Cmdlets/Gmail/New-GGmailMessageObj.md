@@ -6,8 +6,8 @@ Creates a new Gmail API Message object.
 
 ```
 New-GGmailMessageObj [[-HistoryId] <UInt64>] [[-Id] <String>] [[-InternalDate] <Int64>]
- [[-LabelIds] <System.Collections.Generic.IList`1[System.String]>] [[-Payload] <MessagePart>] [[-Raw] <String>]
- [[-SizeEstimate] <Int32>] [[-Snippet] <String>] [[-ThreadId] <String>] [-WhatIf] [-Confirm]
+ [[-LabelIds] <String[]>] [[-Payload] <MessagePart>] [[-Raw] <String>] [[-SizeEstimate] <Int32>]
+ [[-Snippet] <String>] [[-ThreadId] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -79,7 +79,7 @@ Accept wildcard characters: False
 List of IDs of labels applied to this message.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -180,7 +180,7 @@ The internal message creation timestamp (epoch ms), which determines ordering in
 For normal SMTP-received email, this represents the time the message was originally accepted by Google, which is more reliable than the Date header.
 However, for API-migrated mail, it can be configured by client to be based on the Date header.
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 List of IDs of labels applied to this message.
 
 ### Google.Apis.Gmail.v1.Data.MessagePart

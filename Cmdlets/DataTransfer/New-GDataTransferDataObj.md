@@ -5,10 +5,9 @@ Creates a new DataTransfer API DataTransfer object.
 ## SYNTAX
 
 ```
-New-GDataTransferDataObj
- [[-ApplicationDataTransfers] <System.Collections.Generic.IList`1[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationDataTransfer]>]
- [[-Id] <String>] [[-NewOwnerUserId] <String>] [[-OldOwnerUserId] <String>]
- [[-OverallTransferStatusCode] <String>] [[-RequestTime] <DateTime>] [-WhatIf] [-Confirm]
+New-GDataTransferDataObj [[-ApplicationDataTransfers] <ApplicationDataTransfer[]>] [[-Id] <String>]
+ [[-NewOwnerUserId] <String>] [[-OldOwnerUserId] <String>] [[-OverallTransferStatusCode] <String>]
+ [[-RequestTime] <DateTime>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -35,7 +34,7 @@ It contains data transfer details of the applications associated with this trans
 Note that this list is also used to specify the applications for which data transfer has to be done at the time of the transfer resource creation.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationDataTransfer]
+Type: ApplicationDataTransfer[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -123,7 +122,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationDataTransfer, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationDataTransfer[]
 List of per application data transfer resources.
 It contains data transfer details of the applications associated with this transfer resource.
 Note that this list is also used to specify the applications for which data transfer has to be done at the time of the transfer resource creation.

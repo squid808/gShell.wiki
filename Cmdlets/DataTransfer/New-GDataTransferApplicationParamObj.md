@@ -5,8 +5,7 @@ Creates a new DataTransfer API ApplicationTransferParam object.
 ## SYNTAX
 
 ```
-New-GDataTransferApplicationParamObj [[-Key] <String>]
- [[-Value] <System.Collections.Generic.IList`1[System.String]>] [-WhatIf] [-Confirm]
+New-GDataTransferApplicationParamObj [[-Key] <String>] [[-Value] <String[]>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -48,7 +47,7 @@ The value of the coressponding transfer parameter.
 eg: 'PRIVATE' or 'SHARED'
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -65,7 +64,7 @@ Accept wildcard characters: False
 The type of the transfer parameter.
 eg: 'PRIVACY_LEVEL'
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 The value of the coressponding transfer parameter.
 eg: 'PRIVATE' or 'SHARED'
 

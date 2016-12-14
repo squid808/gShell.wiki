@@ -5,9 +5,7 @@ Creates a new Classroom API AssignmentSubmission object.
 ## SYNTAX
 
 ```
-New-GClassroomAssignmentSubmissionObj
- [[-Attachments] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Attachment]>] [-WhatIf]
- [-Confirm]
+New-GClassroomAssignmentSubmissionObj [[-Attachments] <Attachment[]>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -36,7 +34,7 @@ Identifier and alternate_link fields are available, but others (e.g.
 title) may not be.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.Attachment]
+Type: Attachment[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -49,7 +47,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.Attachment, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.Attachment[]
 Attachments added by the student.
 Drive files that correspond to materials with a share mode of SUBMISSION_COPY may not exist yet if the student has not accessed the assignment in Classroom.
 Some attachment metadata is only populated if the requesting user has permission to access it.

@@ -6,11 +6,11 @@ Creates a new Classroom API Course object.
 
 ```
 New-GClassroomCourseObj [[-AlternateLink] <String>] [[-CourseGroupEmail] <String>]
- [[-CourseMaterialSets] <System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterialSet]>]
- [[-CourseState] <String>] [[-CreationTime] <String>] [[-Description] <String>]
- [[-DescriptionHeading] <String>] [[-EnrollmentCode] <String>] [[-GuardiansEnabled] <Boolean>] [[-Id] <String>]
- [[-Name] <String>] [[-OwnerId] <String>] [[-Room] <String>] [[-Section] <String>]
- [[-TeacherFolder] <DriveFolder>] [[-TeacherGroupEmail] <String>] [[-UpdateTime] <String>] [-WhatIf] [-Confirm]
+ [[-CourseMaterialSets] <CourseMaterialSet[]>] [[-CourseState] <String>] [[-CreationTime] <String>]
+ [[-Description] <String>] [[-DescriptionHeading] <String>] [[-EnrollmentCode] <String>]
+ [[-GuardiansEnabled] <Boolean>] [[-Id] <String>] [[-Name] <String>] [[-OwnerId] <String>] [[-Room] <String>]
+ [[-Section] <String>] [[-TeacherFolder] <DriveFolder>] [[-TeacherGroupEmail] <String>]
+ [[-UpdateTime] <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -69,7 +69,7 @@ Sets of materials that appear on the "about" page of this course.
 Read-only.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Classroom.v1.Data.CourseMaterialSet]
+Type: CourseMaterialSet[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -329,7 +329,7 @@ The email address of a Google group containing all members of the course.
 This group does not accept email and can only be used for permissions.
 Read-only.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Classroom.v1.Data.CourseMaterialSet, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Classroom.v1.Data.CourseMaterialSet[]
 Sets of materials that appear on the "about" page of this course.
 Read-only.
 

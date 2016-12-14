@@ -5,9 +5,8 @@ Creates a new Directory API Domains object.
 ## SYNTAX
 
 ```
-New-GADomainsObj [[-CreationTime] <Int64>]
- [[-DomainAliases] <System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.DomainAlias]>]
- [[-DomainName] <String>] [[-IsPrimary] <Boolean>] [[-Verified] <Boolean>] [-WhatIf] [-Confirm]
+New-GADomainsObj [[-CreationTime] <Int64>] [[-DomainAliases] <DomainAlias[]>] [[-DomainName] <String>]
+ [[-IsPrimary] <Boolean>] [[-Verified] <Boolean>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -49,7 +48,7 @@ List of domain alias objects.
 (Read-only)
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.DomainAlias]
+Type: DomainAlias[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -112,7 +111,7 @@ Accept wildcard characters: False
 Creation time of the domain.
 (Read-only).
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.Directory.directory_v1.Data.DomainAlias, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.admin.Directory.directory_v1.Data.DomainAlias[]
 List of domain alias objects.
 (Read-only)
 

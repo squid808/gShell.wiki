@@ -5,9 +5,8 @@ Creates a new Directory API Schema object.
 ## SYNTAX
 
 ```
-New-GASchemaObj
- [[-Fields] <System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.SchemaFieldSpec]>]
- [[-SchemaId] <String>] [[-SchemaName] <String>] [-WhatIf] [-Confirm]
+New-GASchemaObj [[-Fields] <SchemaFieldSpec[]>] [[-SchemaId] <String>] [[-SchemaName] <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -32,7 +31,7 @@ Additional examples may be added, viewed and edited by users on the community wi
 Fields of Schema
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.admin.Directory.directory_v1.Data.SchemaFieldSpec]
+Type: SchemaFieldSpec[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -75,7 +74,7 @@ Accept wildcard characters: False
 
 ## INPUTS
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.Directory.directory_v1.Data.SchemaFieldSpec, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.admin.Directory.directory_v1.Data.SchemaFieldSpec[]
 Fields of Schema
 
 ### System.String

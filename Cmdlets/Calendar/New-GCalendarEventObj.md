@@ -5,16 +5,14 @@ Creates a new Calendar API Event object.
 ## SYNTAX
 
 ```
-New-GCalendarEventObj [[-AnyoneCanAddSelf] <Boolean>]
- [[-Attachments] <System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventAttachment]>]
- [[-Attendees] <System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventAttendee]>]
- [[-AttendeesOmitted] <Boolean>] [[-ColorId] <String>] [[-Created] <DateTime>] [[-Creator] <CreatorData>]
- [[-Description] <String>] [[-End] <EventDateTime>] [[-EndTimeUnspecified] <Boolean>]
- [[-ExtendedProperties] <ExtendedPropertiesData>] [[-Gadget] <GadgetData>] [[-GuestsCanInviteOthers] <Boolean>]
- [[-GuestsCanModify] <Boolean>] [[-GuestsCanSeeOtherGuests] <Boolean>] [[-HangoutLink] <String>]
- [[-HtmlLink] <String>] [[-ICalUID] <String>] [[-Id] <String>] [[-Location] <String>] [[-Locked] <Boolean>]
- [[-Organizer] <OrganizerData>] [[-OriginalStartTime] <EventDateTime>] [[-PrivateCopy] <Boolean>]
- [[-Recurrence] <System.Collections.Generic.IList`1[System.String]>] [[-RecurringEventId] <String>]
+New-GCalendarEventObj [[-AnyoneCanAddSelf] <Boolean>] [[-Attachments] <EventAttachment[]>]
+ [[-Attendees] <EventAttendee[]>] [[-AttendeesOmitted] <Boolean>] [[-ColorId] <String>] [[-Created] <DateTime>]
+ [[-Creator] <CreatorData>] [[-Description] <String>] [[-End] <EventDateTime>]
+ [[-EndTimeUnspecified] <Boolean>] [[-ExtendedProperties] <ExtendedPropertiesData>] [[-Gadget] <GadgetData>]
+ [[-GuestsCanInviteOthers] <Boolean>] [[-GuestsCanModify] <Boolean>] [[-GuestsCanSeeOtherGuests] <Boolean>]
+ [[-HangoutLink] <String>] [[-HtmlLink] <String>] [[-ICalUID] <String>] [[-Id] <String>] [[-Location] <String>]
+ [[-Locked] <Boolean>] [[-Organizer] <OrganizerData>] [[-OriginalStartTime] <EventDateTime>]
+ [[-PrivateCopy] <Boolean>] [[-Recurrence] <String[]>] [[-RecurringEventId] <String>]
  [[-Reminders] <RemindersData>] [[-Sequence] <Int32>] [[-Source] <SourceData>] [[-Start] <EventDateTime>]
  [[-Status] <String>] [[-Summary] <String>] [[-Transparency] <String>] [[-Updated] <DateTime>]
  [[-Visibility] <String>] [-WhatIf] [-Confirm]
@@ -60,7 +58,7 @@ File attachments for the event.
 Currently only Google Drive attachments are supported.In order to modify attachments the supportsAttachments request parameter should be set to true.There can be at most 25 attachments per event,
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventAttachment]
+Type: EventAttachment[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -76,7 +74,7 @@ The attendees of the event.
 See the Events with attendees guide for more information on scheduling events with other calendar users.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.Calendar.v3.Data.EventAttendee]
+Type: EventAttendee[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -445,7 +443,7 @@ Note that DTSTART and DTEND lines are not allowed in this field; event start and
 This field is omitted for single events or instances of recurring events.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[System.String]
+Type: String[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -628,11 +626,11 @@ Whether anyone can invite themselves to the event (currently works for Google+ e
 Optional.
 The default is False.
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventAttachment, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Calendar.v3.Data.EventAttachment[]
 File attachments for the event.
 Currently only Google Drive attachments are supported.In order to modify attachments the supportsAttachments request parameter should be set to true.There can be at most 25 attachments per event,
 
-### System.Collections.Generic.IList`1[[Google.Apis.Calendar.v3.Data.EventAttendee, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.Calendar.v3.Data.EventAttendee[]
 The attendees of the event.
 See the Events with attendees guide for more information on scheduling events with other calendar users.
 
@@ -736,7 +734,7 @@ Optional.
 Immutable.
 The default is False.
 
-### System.Collections.Generic.IList`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
+### System.String[]
 List of RRULE, EXRULE, RDATE and EXDATE lines for a recurring event, as specified in RFC5545.
 Note that DTSTART and DTEND lines are not allowed in this field; event start and end times are specified in the start and end fields.
 This field is omitted for single events or instances of recurring events.

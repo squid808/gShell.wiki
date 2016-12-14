@@ -8,16 +8,16 @@ This method supports Set semantics.
 ### Body
 ```
 Set-GGroupssettings [-GroupUniqueId] <String> [[-GroupsBody] <Groups>]
- [[-DefaultMessageDenyNotificationText] <String>] [-Description <String>] [-Email <String>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+ [[-DefaultMessageDenyNotificationText] <String>] [[-Description] <String>] [[-Email] <String>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Params
 ```
 Set-GGroupssettings [-GroupUniqueId] <String> [[-AllowExternalMembers] <Boolean>]
  [[-AllowGoogleCommunication] <Boolean>] [[-AllowWebPosting] <Boolean>] [[-ArchiveOnly] <Boolean>]
- [[-CustomReplyTo] <String>] [[-DefaultMessageDenyNotificationText] <String>] [-Description <String>]
- [-Email <String>] [[-IncludeInGlobalAddressList] <Boolean>] [[-IsArchived] <Boolean>]
+ [[-CustomReplyTo] <String>] [[-DefaultMessageDenyNotificationText] <String>] [[-Description] <String>]
+ [[-Email] <String>] [[-IncludeInGlobalAddressList] <Boolean>] [[-IsArchived] <Boolean>]
  [[-MaxMessageBytes] <Int32>] [[-MembersCanPostAsTheGroup] <Boolean>]
  [[-MessageDisplayFont] <MessageDisplayFontEnum>] [[-MessageModerationLevel] <MessageModerationLevelEnum>]
  [[-Name] <String>] [[-PrimaryLanguage] <LanguageLanguageAbbrevEnum>] [[-ReplyTo] <String>]
@@ -187,7 +187,7 @@ Parameter Sets: Body
 Aliases: 
 
 Required: False
-Position: Named
+Position: 7
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -199,7 +199,7 @@ Parameter Sets: Params
 Aliases: 
 
 Required: False
-Position: Named
+Position: 7
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -214,7 +214,7 @@ Parameter Sets: Body
 Aliases: 
 
 Required: False
-Position: Named
+Position: 8
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -226,7 +226,7 @@ Parameter Sets: Params
 Aliases: 
 
 Required: False
-Position: Named
+Position: 8
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

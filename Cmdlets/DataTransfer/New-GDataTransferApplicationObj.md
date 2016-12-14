@@ -6,8 +6,7 @@ Creates a new DataTransfer API Application object.
 
 ```
 New-GDataTransferApplicationObj [[-Id] <Int64>] [[-Name] <String>]
- [[-TransferParams] <System.Collections.Generic.IList`1[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam]>]
- [-WhatIf] [-Confirm]
+ [[-TransferParams] <ApplicationTransferParam[]>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -63,7 +62,7 @@ The list of all possible transfer parameters for this application.
 These parameters can be used to select the data of the user in this application to be transfered.
 
 ```yaml
-Type: System.Collections.Generic.IList`1[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam]
+Type: ApplicationTransferParam[]
 Parameter Sets: (All)
 Aliases: 
 
@@ -82,7 +81,7 @@ The application's ID.
 ### System.String
 The application's name.
 
-### System.Collections.Generic.IList`1[[Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam, gShell, Version=0.9.7.0, Culture=neutral, PublicKeyToken=null]]
+### Google.Apis.admin.DataTransfer.datatransfer_v1.Data.ApplicationTransferParam[]
 The list of all possible transfer parameters for this application.
 These parameters can be used to select the data of the user in this application to be transfered.
 
