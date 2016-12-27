@@ -8,14 +8,16 @@ create user.
 ```
 New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-PasswordLength] <Int32>]
  [-ShowNewPassword] [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>] [[-IpWhiteListed] <Boolean>]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### PasswordProvided
 ```
 New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-Password] <String>]
  [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>] [[-IpWhiteListed] <Boolean>]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### SecureString
@@ -23,12 +25,13 @@ New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String> [[-
 New-GAUser [-UserName] <String> [-GivenName] <String> [-FamilyName] <String>
  [[-SecureStringPassword] <SecureString>] [[-IncludeInDirectory] <Boolean>] [[-Suspended] <Boolean>]
  [[-IpWhiteListed] <Boolean>] [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Body
 ```
-New-GAUser [-UserName] <String> [[-UserBody] <User>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+New-GAUser [-UserName] <String> [[-UserBody] <User>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -239,6 +242,21 @@ Required: False
 Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

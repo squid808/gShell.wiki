@@ -6,8 +6,8 @@ This method supports patch semantics.
 ## SYNTAX
 
 ```
-Set-GAGroupMember [-GroupName] <String> [-UserName] <String> [-Role] <GroupMembershipRoles> [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Set-GAGroupMember [-GroupName] <String> [-UserName] <String> [-Role] <GroupMembershipRoles>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -73,6 +73,21 @@ Accepted values: MEMBER, MANAGER, OWNER
 Required: True
 Position: 3
 Default value: MEMBER
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

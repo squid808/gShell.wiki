@@ -5,7 +5,8 @@ Invalidate the current backup verification codes for the user.
 ## SYNTAX
 
 ```
-Revoke-GAVerificationCode [-UserKey] <String> [-Force] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Revoke-GAVerificationCode [-UserKey] <String> [-Force] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -50,6 +51,21 @@ Aliases:
 Required: False
 Position: 1
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

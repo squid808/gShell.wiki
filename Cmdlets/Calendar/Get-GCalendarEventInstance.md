@@ -7,8 +7,8 @@ Returns instances of the specified recurring event.
 ```
 Get-GCalendarEventInstance [-CalendarId] <String> [-EventId] <String> [[-AlwaysIncludeEmail] <Boolean>]
  [[-MaxAttendees] <Int32>] [[-MaxResults] <Int32>] [[-OriginalStart] <String>] [[-ShowDeleted] <Boolean>]
- [[-TimeMax] <DateTime>] [[-TimeMin] <DateTime>] [[-TimeZone] <String>] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-TimeMax] <DateTime>] [[-TimeMin] <DateTime>] [[-TimeZone] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -200,13 +200,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

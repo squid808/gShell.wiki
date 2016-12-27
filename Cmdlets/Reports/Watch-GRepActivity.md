@@ -8,13 +8,14 @@ Push changes to activities
 ```
 Watch-GRepActivity [-ApplicationName] <ApplicationNameEnum> [-UserKey] <String> [[-EventName] <String>]
  [[-Filters] <String>] [[-Id] <String>] [[-Token] <String>] [[-Expiration] <Int64>] [[-Type] <String>]
- [[-Address] <String>] [[-Payload] <Boolean>] [[-Ttl] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-Address] <String>] [[-Payload] <Boolean>] [[-Ttl] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Body
 ```
 Watch-GRepActivity [-ApplicationName] <ApplicationNameEnum> [-UserKey] <String> [[-ChannelBody] <Channel>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -218,6 +219,21 @@ Required: False
 Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

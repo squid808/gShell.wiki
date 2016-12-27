@@ -7,14 +7,15 @@ Retrieves a report which is a collection of properties / statistics for a set of
 ### datetime (Default)
 ```
 Get-GRepUserUsageReport [-Date] <DateTime> [-UserKey] <String> [[-CustomerId] <String>] [[-Filters] <String>]
- [[-Parameters] <String>] [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-Parameters] <String>] [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### datestring
 ```
 Get-GRepUserUsageReport [-DateString] <String> [-UserKey] <String> [[-CustomerId] <String>]
- [[-Filters] <String>] [[-Parameters] <String>] [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+ [[-Filters] <String>] [[-Parameters] <String>] [[-MaxResults] <Int32>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -134,6 +135,21 @@ Aliases:
 
 Required: False
 Position: 5
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

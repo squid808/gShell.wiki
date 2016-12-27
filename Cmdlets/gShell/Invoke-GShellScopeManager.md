@@ -6,7 +6,8 @@ Run the interactive wizard for choosing an API's scopes.
 
 ```
 Invoke-GShellScopeManager [[-ApiName] <String>] [[-ApiVersion] <String>]
- [[-PreSelectScopes] <ScopeSelectionTypes>] [-WhatIf] [-Confirm]
+ [[-PreSelectScopes] <ScopeSelectionTypes>] [-StandardQueryParams <StandardQueryParameters>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -73,6 +74,21 @@ Accepted values: None, All, ReadOnly, ReadWrite
 Required: False
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

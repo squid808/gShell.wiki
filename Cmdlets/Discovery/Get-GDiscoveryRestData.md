@@ -5,7 +5,8 @@ Retrieve the description of a particular version of an api.
 ## SYNTAX
 
 ```
-Get-GDiscoveryRestData [-Api] <String> [-Version] <String> [-WhatIf] [-Confirm]
+Get-GDiscoveryRestData [-Api] <String> [-Version] <String> [-StandardQueryParams <StandardQueryParameters>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -51,6 +52,21 @@ Required: True
 Position: 1
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

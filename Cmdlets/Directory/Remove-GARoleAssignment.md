@@ -5,8 +5,8 @@ Deletes a role assignment.
 ## SYNTAX
 
 ```
-Remove-GARoleAssignment [[-Customer] <String>] [-RoleAssignmentId] <String> [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Remove-GARoleAssignment [[-Customer] <String>] [-RoleAssignmentId] <String>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -52,6 +52,21 @@ Required: True
 Position: 1
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

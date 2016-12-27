@@ -7,8 +7,8 @@ Returns an event.
 ### one (Default)
 ```
 Get-GCalendarEvent [-CalendarId] <String> [-EventId] <String> [[-AlwaysIncludeEmail] <Boolean>]
- [[-MaxAttendees] <Int32>] [[-TimeZone] <String>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+ [[-MaxAttendees] <Int32>] [[-TimeZone] <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
@@ -18,7 +18,7 @@ Get-GCalendarEvent [-CalendarId] <String> [[-AlwaysIncludeEmail] <Boolean>] [[-M
  [[-PrivateExtendedProperty] <String[]>] [[-Q] <String>] [[-SharedExtendedProperty] <String[]>]
  [[-ShowDeleted] <Boolean>] [[-ShowHiddenInvitations] <Boolean>] [[-SingleEvents] <Boolean>]
  [[-SyncToken] <String>] [[-TimeMax] <DateTime>] [[-TimeMin] <DateTime>] [[-UpdatedMin] <DateTime>]
- [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -362,13 +362,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

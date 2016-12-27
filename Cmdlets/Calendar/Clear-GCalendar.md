@@ -6,7 +6,8 @@ This operation deletes all events associated with the primary calendar of an acc
 ## SYNTAX
 
 ```
-Clear-GCalendar [-CalendarId] <String> [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Clear-GCalendar [-CalendarId] <String> [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -43,13 +44,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

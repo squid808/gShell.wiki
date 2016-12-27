@@ -7,7 +7,8 @@ retrieve user
 ### OneUser (Default)
 ```
 Get-GAUser [-UserKey] <String> [[-CustomFieldMask] <String>] [[-Projection] <ProjectionEnum>]
- [[-View] <ViewTypeEnum>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-View] <ViewTypeEnum>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### AllUsers
@@ -15,7 +16,7 @@ Get-GAUser [-UserKey] <String> [[-CustomFieldMask] <String>] [[-Projection] <Pro
 Get-GAUser [-All] [[-CustomFieldMask] <String>] [[-ProjectionType] <ProjectionEnum>]
  [[-ViewType] <ViewTypeEnum>] [[-Customer] <String>] [[-Domain] <String>] [[-MaxResults] <Int32>]
  [[-OrderBy] <OrderByEnum>] [[-Query] <String>] [[-ShowDeleted] <String>] [[-SortOrder] <SortOrderEnum>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -274,6 +275,21 @@ Required: False
 Position: 12
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

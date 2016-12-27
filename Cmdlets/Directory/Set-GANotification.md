@@ -6,8 +6,8 @@ This method supports patch semantics.
 ## SYNTAX
 
 ```
-Set-GANotification [[-Customer] <String>] [-NotificationId] <String> [-IsUnread] <Boolean> [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Set-GANotification [[-Customer] <String>] [-NotificationId] <String> [-IsUnread] <Boolean>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -69,6 +69,21 @@ Required: True
 Position: 3
 Default value: False
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

@@ -10,13 +10,14 @@ Returns one or more student submission.
 ### one (Default)
 ```
 Get-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String>
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
 Get-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [[-UserId] <String>]
- [[-States] <StatesEnum>] [[-Late] <LateEnum>] [[-PageSize] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-States] <StatesEnum>] [[-Late] <LateEnum>] [[-PageSize] <Int32>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -162,6 +163,21 @@ Required: False
 Position: 5
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

@@ -6,20 +6,21 @@ Get license assignment of a particular product and sku for a user
 
 ### one (Default)
 ```
-Get-GLicenseAssignment [-ProductId] <String> [-SkuId] <String> [-UserId] <String> [-GAuthId <String>] [-WhatIf]
+Get-GLicenseAssignment [-ProductId] <String> [-SkuId] <String> [-UserId] <String>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+```
+
+### sku
+```
+Get-GLicenseAssignment [-ProductId] <String> [-SkuId] <String> [-CustomerId] <String> [-ListForProductAndSku]
+ [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
  [-Confirm]
 ```
 
 ### product
 ```
 Get-GLicenseAssignment [-ProductId] <String> [-ListForProduct] [-CustomerId] <String> [[-MaxResults] <Int32>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
-```
-
-### sku
-```
-Get-GLicenseAssignment [-ProductId] <String> [-SkuId] <String> [-CustomerId] <String> [-ListForProductAndSku]
- [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -121,7 +122,7 @@ CustomerId represents the customer for whom licenseassignments are queried
 
 ```yaml
 Type: String
-Parameter Sets: product, sku
+Parameter Sets: sku, product
 Aliases: 
 
 Required: True
@@ -154,13 +155,28 @@ Default value is 100.
 
 ```yaml
 Type: Int32
-Parameter Sets: product, sku
+Parameter Sets: sku, product
 Aliases: 
 
 Required: False
 Position: 4
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

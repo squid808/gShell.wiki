@@ -6,13 +6,14 @@ Gets the specified label.
 
 ### one (Default)
 ```
-Get-GGmailLabel [-UserId] <String> [-Id] <String> [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Get-GGmailLabel [-UserId] <String> [-Id] <String> [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
-Get-GGmailLabel [-UserId] <String> [-All] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GGmailLabel [-UserId] <String> [-All] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -93,6 +94,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

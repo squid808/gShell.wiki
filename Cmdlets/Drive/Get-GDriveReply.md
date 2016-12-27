@@ -7,13 +7,15 @@ Gets a reply by ID.
 ### one (Default)
 ```
 Get-GDriveReply [-FileId] <String> [-CommentId] <String> [-ReplyId] <String> [[-IncludeDeleted] <Boolean>]
- [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### list
 ```
 Get-GDriveReply [-FileId] <String> [-CommentId] <String> [-All] [[-IncludeDeleted] <Boolean>]
- [[-PageSize] <Int32>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-PageSize] <Int32>] [-TargetUserEmail <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -139,6 +141,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

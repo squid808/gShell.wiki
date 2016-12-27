@@ -8,19 +8,20 @@ This applies to all messages in the thread.
 ### modify (Default)
 ```
 Set-GGmailThread [-UserId] <String> [-Id] <String> [[-AddLabelIds] <String[]>] [[-RemoveLabelIds] <String[]>]
- [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
-```
-
-### trash
-```
-Set-GGmailThread [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### untrash
 ```
-Set-GGmailThread [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Set-GGmailThread [-UserId] <String> [-Id] <String> [-Untrash] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+```
+
+### trash
+```
+Set-GGmailThread [-UserId] <String> [-Id] <String> [-Trash] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -156,6 +157,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

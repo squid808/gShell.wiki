@@ -6,14 +6,15 @@ Retrieve a role assignment.
 
 ### One (Default)
 ```
-Get-GARoleAssignment [[-Customer] <String>] [-RoleAssignmentId] <String> [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Get-GARoleAssignment [[-Customer] <String>] [-RoleAssignmentId] <String>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
 Get-GARoleAssignment [[-Customer] <String>] [-All] [[-MaxResults] <Int32>] [[-RoleId] <String>]
- [[-UserKey] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-UserKey] <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -130,6 +131,21 @@ Required: False
 Position: 4
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

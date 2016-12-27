@@ -7,7 +7,8 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 ## SYNTAX
 
 ```
-Remove-GClassroomAlias [-CourseId] <String> [-Alias] <String> [-Force] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Remove-GClassroomAlias [-CourseId] <String> [-Alias] <String> [-Force]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -71,6 +72,21 @@ Aliases:
 Required: False
 Position: 2
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

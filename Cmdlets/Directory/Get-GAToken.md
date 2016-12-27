@@ -6,12 +6,14 @@ Get information about an access token issued by a user.
 
 ### One (Default)
 ```
-Get-GAToken [-UserKey] <String> [-ClientId] <String> [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GAToken [-UserKey] <String> [-ClientId] <String> [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GAToken [-UserKey] <String> [-All] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GAToken [-UserKey] <String> [-All] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -81,6 +83,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

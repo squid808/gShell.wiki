@@ -5,8 +5,8 @@ Creates an access control rule.
 ## SYNTAX
 
 ```
-New-GCalendarAcl [-CalendarId] <String> [[-AclRuleBody] <AclRule>] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+New-GCalendarAcl [-CalendarId] <String> [[-AclRuleBody] <AclRule>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -57,13 +57,13 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

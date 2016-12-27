@@ -12,7 +12,8 @@ New-GResellerSubscription [-TargetCustomerId] <String> [[-SubscriptionBody] <Sub
  [-ResourceUiUrl] <String> [-NumberOfSeats] <Int32> [-MaximumNumberOfSeats] <Int32>
  [-LicensedNumberOfSeats] <Int32> [-SkuId] <String> [[-Status] <StatusEnum>] [-SubscriptionId] <String>
  [-MinimumTransferableSeats] <Int32> [-TransferabilityExpirationTime] <Int64> [-IsInTrial] <Boolean>
- [-TrialEndTime] <Int64> [[-CustomerAuthToken] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-TrialEndTime] <Int64> [[-CustomerAuthToken] <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -414,6 +415,21 @@ Required: False
 Position: 23
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

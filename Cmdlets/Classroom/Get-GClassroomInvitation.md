@@ -8,13 +8,14 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 
 ### one (Default)
 ```
-Get-GClassroomInvitation [-Id] <String> [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GClassroomInvitation [-Id] <String> [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
 Get-GClassroomInvitation [-All] [[-UserId] <String>] [[-CourseId] <String>] [[-PageSize] <Int32>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -119,6 +120,21 @@ Required: False
 Position: 3
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

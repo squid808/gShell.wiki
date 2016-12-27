@@ -6,12 +6,14 @@ Retrieves a role.
 
 ### One (Default)
 ```
-Get-GARole [[-Customer] <String>] [-RoleId] <String> [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GARole [[-Customer] <String>] [-RoleId] <String> [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GARole [[-Customer] <String>] [-All] [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GARole [[-Customer] <String>] [-All] [[-MaxResults] <Int32>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -96,6 +98,21 @@ Required: False
 Position: 1
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

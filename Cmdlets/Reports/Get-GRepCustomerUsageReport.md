@@ -7,13 +7,15 @@ Retrieves a report which is a collection of properties / statistics for a specif
 ### datetime (Default)
 ```
 Get-GRepCustomerUsageReport [-Date] <DateTime> [[-CustomerId] <String>] [[-Parameters] <String>]
- [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### datestring
 ```
 Get-GRepCustomerUsageReport [-DateString] <String> [[-CustomerId] <String>] [[-Parameters] <String>]
- [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -103,6 +105,21 @@ Aliases:
 
 Required: False
 Position: 3
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

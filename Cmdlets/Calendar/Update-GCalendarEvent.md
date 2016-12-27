@@ -7,7 +7,8 @@ Updates an event.
 ```
 Update-GCalendarEvent [-CalendarId] <String> [-EventId] <String> [[-EventBody] <Event>]
  [[-AlwaysIncludeEmail] <Boolean>] [[-MaxAttendees] <Int32>] [[-SendNotifications] <Boolean>]
- [[-SupportsAttachments] <Boolean>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-SupportsAttachments] <Boolean>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -144,13 +145,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

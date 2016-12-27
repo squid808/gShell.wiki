@@ -7,7 +7,7 @@ Revokes any verification that may have been required for using it.
 
 ```
 Remove-GGmailSendAs [-UserId] <String> [-SendAsEmail] <String> [-Force] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -80,6 +80,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

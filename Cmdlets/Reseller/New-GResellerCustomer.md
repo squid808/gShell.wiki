@@ -11,14 +11,15 @@ New-GResellerCustomer [[-CustomerAuthToken] <String>] [[-CustomerBody] <Customer
  [[-PhoneNumber] <String>] [[-PostalAddress1] <String>] [[-PostalAddress2] <String>]
  [[-PostalAddress3] <String>] [[-PostalContactName] <String>] [[-PostalCountryCode] <String>]
  [[-PostalLocality] <String>] [[-PostalOrgName] <String>] [[-PostalCode] <String>] [[-PostalRegion] <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Body
 ```
 New-GResellerCustomer [[-CustomerAuthToken] <String>] [[-CustomerBody] <Customer>] [-AlternateEmail] <String>
  [-CustomerDomain] <String> [[-CustomerDomainVerified] <Boolean>] [[-CustomerId] <String>]
- [[-PhoneNumber] <String>] [[-PostalAddress] <Address>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-PhoneNumber] <String>] [[-PostalAddress] <Address>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -294,6 +295,21 @@ Required: False
 Position: 15
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

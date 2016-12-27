@@ -8,14 +8,16 @@ Retrieves a list of activities for a specific customer and application.
 ```
 Get-GRepActivity [-UserKey] <String> [-ApplicationName] <ApplicationNameEnum> [[-ActorIpAddress] <String>]
  [[-CustomerId] <String>] [[-StartDateTime] <DateTime>] [[-EndDateTime] <DateTime>] [[-EventName] <String>]
- [[-Filters] <String>] [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-Filters] <String>] [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### string
 ```
 Get-GRepActivity [-UserKey] <String> [-ApplicationName] <ApplicationNameEnum> [[-ActorIpAddress] <String>]
  [[-CustomerId] <String>] [[-StartTime] <String>] [[-EndTime] <String>] [[-EventName] <String>]
- [[-Filters] <String>] [[-MaxResults] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-Filters] <String>] [[-MaxResults] <Int32>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -201,6 +203,21 @@ Required: False
 Position: 8
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

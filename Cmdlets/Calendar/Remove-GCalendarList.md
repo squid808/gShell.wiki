@@ -5,8 +5,8 @@ Deletes an entry on the user's calendar list.
 ## SYNTAX
 
 ```
-Remove-GCalendarList [-CalendarId] <String> [-Force] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Remove-GCalendarList [-CalendarId] <String> [-Force] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -57,13 +57,13 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

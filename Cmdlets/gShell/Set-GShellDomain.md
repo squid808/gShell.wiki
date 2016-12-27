@@ -5,7 +5,9 @@ Update a saved domain's default user or mark it as the default domain.
 ## SYNTAX
 
 ```
-Set-GShellDomain [-Domain] <String> [-SetAsDefault] [[-DefaultUser] <String>] [-WhatIf] [-Confirm]
+Set-GShellDomain [-Domain] <String> [-SetAsDefault] [[-DefaultUser] <String>] [[-ParentDomain] <String>]
+ [-RemoveParentDomain] [[-ChildDomainsToAdd] <String[]>] [[-ChildDomainsToRemove] <String[]>] [-WhatIf]
+ [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -64,6 +66,67 @@ Aliases:
 
 Required: False
 Position: 2
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ParentDomain
+This domain's parent domain, if this domain is not a primary domain.
+Use an empty string to remove the parent domain.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 3
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RemoveParentDomain
+Remove this domain's parent domain, if one exists.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 4
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ChildDomainsToAdd
+Child domains of this domain to add, if not already present.
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 5
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ChildDomainsToRemove
+Child domains of this domain to remove, if present.
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: 6
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

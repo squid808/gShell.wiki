@@ -5,7 +5,7 @@ Returns the color definitions for calendars and events.
 ## SYNTAX
 
 ```
-Get-GCalendarColor [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GCalendarColor [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -24,13 +24,13 @@ Additional examples may be added, viewed and edited by users on the community wi
 
 ## PARAMETERS
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

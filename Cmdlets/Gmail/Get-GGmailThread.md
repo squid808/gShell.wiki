@@ -7,14 +7,15 @@ Gets the specified thread.
 ### one (Default)
 ```
 Get-GGmailThread [-UserId] <String> [-Id] <String> [[-Format] <FormatEnum>] [[-MetadataHeaders] <String[]>]
- [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### list
 ```
 Get-GGmailThread [-UserId] <String> [-All] [[-IncludeSpamTrash] <Boolean>] [[-LabelIds] <String[]>]
- [[-MaxResults] <Int32>] [[-Query] <String>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+ [[-MaxResults] <Int32>] [[-Query] <String>] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -190,6 +191,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

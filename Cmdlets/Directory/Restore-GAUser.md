@@ -5,7 +5,8 @@ Undelete a deleted user
 ## SYNTAX
 
 ```
-Restore-GAUser [-UserID] <String> [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Restore-GAUser [-UserID] <String> [[-OrgUnitPath] <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -50,6 +51,21 @@ Aliases:
 
 Required: False
 Position: 1
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

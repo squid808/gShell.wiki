@@ -5,7 +5,8 @@ Inserts a domain of the customer.
 ## SYNTAX
 
 ```
-New-GADomain [[-Customer] <String>] [[-DomainBody] <Domains>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+New-GADomain [[-Customer] <String>] [[-DomainBody] <Domains>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -51,6 +52,21 @@ Required: False
 Position: 1
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

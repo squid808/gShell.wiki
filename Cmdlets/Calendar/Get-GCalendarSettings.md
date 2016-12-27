@@ -6,13 +6,14 @@ Returns a single user setting.
 
 ### one (Default)
 ```
-Get-GCalendarSettings [-Setting] <String> [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GCalendarSettings [-Setting] <String> [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>]
+ [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
-Get-GCalendarSettings [[-MaxResults] <Int32>] [[-SyncToken] <String>] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GCalendarSettings [[-MaxResults] <Int32>] [[-SyncToken] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -90,13 +91,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

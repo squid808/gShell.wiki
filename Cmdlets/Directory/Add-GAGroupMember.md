@@ -5,8 +5,8 @@ Add user to the specified group.
 ## SYNTAX
 
 ```
-Add-GAGroupMember [-GroupName] <String> [-Email] <String> [[-Role] <GroupMembershipRoles>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Add-GAGroupMember [-GroupName] <String> [-Email] <String> [[-Role] <GroupMembershipRoles>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -69,6 +69,21 @@ Accepted values: MEMBER, MANAGER, OWNER
 Required: False
 Position: 3
 Default value: MEMBER
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

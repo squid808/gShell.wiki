@@ -6,8 +6,8 @@ Watch for changes to CalendarList resources.
 
 ```
 Watch-GCalendarList [[-ChannelBody] <Channel>] [[-MaxResults] <Int32>] [[-MinAccessRole] <MinAccessRoleEnum>]
- [[-ShowDeleted] <Boolean>] [[-ShowHidden] <Boolean>] [[-SyncToken] <String>] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-ShowDeleted] <Boolean>] [[-ShowHidden] <Boolean>] [[-SyncToken] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -132,13 +132,13 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -TargetUserEmail
-The email account to be targeted by the service account.
+### -StandardQueryParams
+A Standard Query Parameters Object.
 
 ```yaml
-Type: String
+Type: StandardQueryParameters
 Parameter Sets: (All)
-Aliases: ServiceAccountTarget
+Aliases: 
 
 Required: False
 Position: Named

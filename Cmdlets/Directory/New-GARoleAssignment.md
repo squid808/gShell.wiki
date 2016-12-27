@@ -5,7 +5,8 @@ Creates a role assignment.
 ## SYNTAX
 
 ```
-New-GARoleAssignment [[-Customer] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+New-GARoleAssignment [[-Customer] <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -36,6 +37,21 @@ Required: False
 Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

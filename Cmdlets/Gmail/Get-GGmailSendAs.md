@@ -7,13 +7,14 @@ Fails with an HTTP 404 error if the specified address is not a member of the col
 
 ### One (Default)
 ```
-Get-GGmailSendAs [-UserId] <String> [-SendAsEmail] <String> [-TargetUserEmail <String>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Get-GGmailSendAs [-UserId] <String> [-SendAsEmail] <String> [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
-Get-GGmailSendAs [-UserId] <String> [-All] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GGmailSendAs [-UserId] <String> [-All] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -95,6 +96,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

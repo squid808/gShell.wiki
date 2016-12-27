@@ -5,8 +5,8 @@ Inserts a calendar resource.
 ## SYNTAX
 
 ```
-New-GACalendar [[-Customer] <String>] [[-CalendarResourceBody] <CalendarResource>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+New-GACalendar [[-Customer] <String>] [[-CalendarResourceBody] <CalendarResource>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -53,6 +53,21 @@ Required: False
 Position: 2
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

@@ -6,8 +6,8 @@ This method supports patch semantics.
 ## SYNTAX
 
 ```
-Set-GASchema [[-CustomerId] <String>] [-SchemaKey] <String> [[-SchemaBody] <Schema>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Set-GASchema [[-CustomerId] <String>] [-SchemaKey] <String> [[-SchemaBody] <Schema>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -69,6 +69,21 @@ Required: False
 Position: 3
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

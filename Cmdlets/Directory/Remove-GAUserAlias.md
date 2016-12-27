@@ -5,8 +5,8 @@ Remove a alias for the user
 ## SYNTAX
 
 ```
-Remove-GAUserAlias [-UserAliasName] <String> [[-UserKey] <String>] [-Force] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Remove-GAUserAlias [-UserAliasName] <String> [[-UserKey] <String>] [-Force]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -66,6 +66,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

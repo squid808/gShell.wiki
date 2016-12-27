@@ -10,14 +10,15 @@ May also be returned if the student exists, but the requesting user does not hav
 
 ### one (Default)
 ```
-Get-GClassroomGuardianInvitation [-StudentId] <String> [-InvitationId] <String> [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Get-GClassroomGuardianInvitation [-StudentId] <String> [-InvitationId] <String>
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
 Get-GClassroomGuardianInvitation [-StudentId] <String> [[-InvitedEmailAddress] <String>]
- [[-States] <StatesEnum>] [[-PageSize] <Int32>] [-All] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-States] <StatesEnum>] [[-PageSize] <Int32>] [-All] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -141,6 +142,21 @@ Aliases:
 Required: False
 Position: 4
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

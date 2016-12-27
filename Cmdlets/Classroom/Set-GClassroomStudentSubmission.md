@@ -12,26 +12,26 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 ### update (Default)
 ```
 Set-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String>
- [[-StudentSubmissionBody] <StudentSubmission>] [[-UpdateMask] <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+ [[-StudentSubmissionBody] <StudentSubmission>] [[-UpdateMask] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### reclaim
 ```
 Set-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String> [-Reclaim]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### return
 ```
 Set-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String> [-Return]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### turnIn
 ```
 Set-GClassroomStudentSubmission [-CourseId] <String> [-CourseWorkId] <String> [-Id] <String> [-TurnIn]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -225,6 +225,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

@@ -6,13 +6,14 @@ Retrieve Group Member
 
 ### Group (Default)
 ```
-Get-GAGroupMember [-GroupName] <String> [-Members] [-Managers] [-Owners] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Get-GAGroupMember [-GroupName] <String> [-Members] [-Managers] [-Owners]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### User
 ```
-Get-GAGroupMember [-GroupName] <String> [[-UserName] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Get-GAGroupMember [-GroupName] <String> [[-UserName] <String>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -111,6 +112,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

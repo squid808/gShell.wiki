@@ -7,13 +7,14 @@ Gets a revision's metadata or content by ID.
 ### one (Default)
 ```
 Get-GDriveRevision [-FileId] <String> [-RevisionId] <String> [[-AcknowledgeAbuse] <Boolean>]
- [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-TargetUserEmail <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### list
 ```
-Get-GDriveRevision [-FileId] <String> [-All] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+Get-GDriveRevision [-FileId] <String> [-All] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -109,6 +110,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

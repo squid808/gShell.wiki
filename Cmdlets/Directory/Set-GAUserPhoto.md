@@ -7,7 +7,7 @@ This method supports patch semantics.
 
 ```
 Set-GAUserPhoto [-UserKey] <String> [-Path] <String> [[-Height] <Int32>] [[-MimeType] <MimeTypeEnum>]
- [[-Width] <Int32>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-Width] <Int32>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -102,6 +102,21 @@ Required: False
 Position: 5
 Default value: 
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

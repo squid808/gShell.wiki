@@ -9,26 +9,30 @@ This method supports patch semantics.
 ```
 Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
  [[-Suspended] <Boolean>] [[-NewPassword] <String>] [[-ChangePasswordAtNextLogin] <Boolean>]
- [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-OrgUnitPath] <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
 ```
 
 ### Body
 ```
-Set-GAUser [-UserKey] <String> [[-UserBody] <User>] [-GAuthId <String>] [-WhatIf] [-Confirm]
-```
-
-### PasswordGenerated
-```
-Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
- [[-Suspended] <Boolean>] [[-PasswordLength] <Int32>] [-ShowNewPassword]
- [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+Set-GAUser [-UserKey] <String> [[-UserBody] <User>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### SecureString
 ```
 Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
  [[-Suspended] <Boolean>] [[-SecureStringPassword] <SecureString>] [[-ChangePasswordAtNextLogin] <Boolean>]
- [[-OrgUnitPath] <String>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [[-OrgUnitPath] <String>] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf]
+ [-Confirm]
+```
+
+### PasswordGenerated
+```
+Set-GAUser [-UserKey] <String> [[-NewGivenName] <String>] [[-NewFamilyName] <String>] [[-NewUserName] <String>]
+ [[-Suspended] <Boolean>] [[-PasswordLength] <Int32>] [-ShowNewPassword]
+ [[-ChangePasswordAtNextLogin] <Boolean>] [[-OrgUnitPath] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -83,7 +87,7 @@ First Name
 
 ```yaml
 Type: String
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
@@ -98,7 +102,7 @@ Last Name
 
 ```yaml
 Type: String
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
@@ -113,7 +117,7 @@ Updated user's name
 
 ```yaml
 Type: String
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
@@ -128,7 +132,7 @@ Indicates if user is suspended
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
@@ -203,7 +207,7 @@ Boolean indicating if the user should change password in next login
 
 ```yaml
 Type: Boolean
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
@@ -218,11 +222,26 @@ OrgUnit of User
 
 ```yaml
 Type: String
-Parameter Sets: PasswordProvided, PasswordGenerated, SecureString
+Parameter Sets: PasswordProvided, SecureString, PasswordGenerated
 Aliases: 
 
 Required: False
 Position: 10
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

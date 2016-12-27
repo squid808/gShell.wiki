@@ -6,14 +6,14 @@ Retrieves a notification.
 
 ### One (Default)
 ```
-Get-GANotification [[-Customer] <String>] [-NotificationId] <String> [[-Language] <String>] [-GAuthId <String>]
- [-WhatIf] [-Confirm]
+Get-GANotification [[-Customer] <String>] [-NotificationId] <String> [[-Language] <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### List
 ```
 Get-GANotification [[-Customer] <String>] [-All] [[-Language] <String>] [[-MaxResults] <Int32>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -114,6 +114,21 @@ Aliases:
 
 Required: False
 Position: 4
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
 Default value: 
 Accept pipeline input: False
 Accept wildcard characters: False

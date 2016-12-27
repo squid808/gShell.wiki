@@ -7,14 +7,14 @@ Gets a file's metadata or content by ID.
 ### one (Default)
 ```
 Get-GDriveFile [-FileId] <String> [[-AcknowledgeAbuse] <Boolean>] [-TargetUserEmail <String>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ### list
 ```
 Get-GDriveFile [-All] [[-Corpus] <CorpusEnum>] [[-OrderBy] <String>] [[-PageSize] <Int32>] [[-Q] <String>]
- [[-Spaces] <String>] [[-MaxResults] <Int32>] [-TargetUserEmail <String>] [-GAuthId <String>] [-WhatIf]
- [-Confirm]
+ [[-Spaces] <String>] [[-MaxResults] <Int32>] [-TargetUserEmail <String>]
+ [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -194,6 +194,21 @@ The email account to be targeted by the service account.
 Type: String
 Parameter Sets: (All)
 Aliases: ServiceAccountTarget
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
 
 Required: False
 Position: Named

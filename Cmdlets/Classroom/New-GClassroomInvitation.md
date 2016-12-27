@@ -11,7 +11,8 @@ This method returns the following error codes: * \`PERMISSION_DENIED\` if the re
 ## SYNTAX
 
 ```
-New-GClassroomInvitation [[-InvitationBody] <Invitation>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+New-GClassroomInvitation [[-InvitationBody] <Invitation>] [-StandardQueryParams <StandardQueryParameters>]
+ [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -48,6 +49,21 @@ Required: False
 Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+A Standard Query Parameters Object.
+
+```yaml
+Type: StandardQueryParameters
+Parameter Sets: (All)
+Aliases: 
+
+Required: False
+Position: Named
+Default value: 
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
