@@ -3,14 +3,14 @@ I made up a bunch of questions you might be wondering. Mostly because I like to 
 Q: What is gShell?
 A: gShell is a collection of Cmdlets that provide a convenient and powerful PowerShell wrapper for 15 Google APIs and hundreds of API endpoints.
 
-Q: What is Google Apps?
-A: Google Apps is a professional version of the Gmail type tools (Drive, Email, Calendar, etc). For more information, see https://www.google.com/work/apps/business/
+Q: What is G Suite (formerly Google Apps)?
+A: G Suite is a professional version of the Gmail type tools (Drive, Email, Calendar, etc). For more information, see https://www.google.com/work/apps/business/
 
 Q: Why can't I read my user's Emails, Drive items or Calendars with gShell?
 A: By default the Gmail, Drive and Calendar APIs only work for the person calling the command. However, you can get around this by using a [[service account|Service-Accounts]].
 
 Q: If I have a personal Gmail account, can I use gShell?
-A: Technically, you can use any of the Gmail, Drive and Calendar APIs with gShell - the rest won't work because they assume you are a domain administrator. That said, I'm working on something else that will fill out every other API that Google offers information on, so stay tuned!
+A: Technically, you can use any of the Gmail, Drive and Calendar APIs with gShell - the rest won't work because they assume you are a domain administrator.
 
 Q: Is this an official Google Project?
 A: Nope! I am making gShell to fill a hole in the world that I feel needs to be filled.

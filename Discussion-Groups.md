@@ -7,8 +7,6 @@ https://groups.google.com/forum/#!forum/gshell-development
 
 ####How can you help?
 Right now I'm looking for help in the following areas:
-- Creating and adding examples for each Cmdlet
-- Deciding on which features to implement next
 - Finding bugs
 - Working on the code itself
 

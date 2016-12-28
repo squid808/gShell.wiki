@@ -12,7 +12,7 @@ As an overview, you'll need to do the following steps to start using gShell.<br>
 ## PowerShell
 In order to use gShell, you'll need PowerShell, which is a Windows OS only tool, available in Windows XP and higher.
 
-I recommend you have at least PowerShell 3.0, but if you're installing you may as well go ahead and install PowerShell 4.0. Both come as part of their respective Windows Management Framework installers which can be found along with a list of their own prerequisites on the [Windows PowerShell System Requirements](https://technet.microsoft.com/en-us/library/hh847769.aspx) page.
+I recommend you have at least PowerShell 3.0, but if you're installing you may as well go ahead and install PowerShell 4.0 or 5.0. All come as part of their respective Windows Management Framework installers which can be found along with a list of their own prerequisites on the [Windows PowerShell System Requirements](https://technet.microsoft.com/en-us/library/hh847769.aspx) page.
 
 ## Allow your domain to use APIs
 You'll need to configure your Google Apps domain to allow the use of the APIs. If you haven't already, you can do so by following the *Provisioning API and Google Apps utilities* instructions on the [Administrative APIs](https://support.google.com/a/answer/60757?hl=en).

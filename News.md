@@ -9,6 +9,17 @@ This release apologetically contains a few breaking changes.
 ##### Google APIs being Depreciated
 Google is depreciating both the Admin Settings and the Email Settings APIs, which will affect the related GAdminSettings and GEmailSettings cmdlets.
 
+##### Removed Cmdlets
+- [[Get-GAUserProperty]]
+- [[New-GASchemaField]]
+- [[New-GASchemaFieldCollection]]
+- [[New-GAUserProperty]]
+- [[New-GAUserPropertyCollection]]
+- [[Remove-GAUserProperty]]
+
+##### Renamed Cmdlets
+- Invoke-ScopeManager is now [[Invoke-GShellScopeManager]]
+
 ##### New Cmdlets
 Many more cmdlets have been added, over 30! The accessory cmdlets aren't listed below, but the primary cmdlets of note are:
 

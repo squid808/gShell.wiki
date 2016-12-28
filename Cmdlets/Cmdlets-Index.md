@@ -21,524 +21,602 @@
 
 # <a name="gshell"></a>[gShell Cmdlets](https://github.com/squid808/gShell)
 ## These Cmdlets involve gShell directly and do not interact with the Google APIs
-- [Get-GShellClientSecrets](Get-GShellClientSecrets)
-- [Set-GShellClientSecrets](Set-GShellClientSecrets)
-- [Remove-GShellClientSecrets](Remove-GShellClientSecrets)
-- [Get-GShellDomain](Get-GShellDomain)
-- [Set-GShellDomain](Set-GShellDomain)
-- [Remove-GShellDomain](Remove-GShellDomain)
-- [Get-GShellUser](Get-GShellUser)
-- [Remove-GShellUser](Remove-GShellUser)
-- [Set-GShellServiceAccount](Set-GShellServiceAccount)
-- [Set-GShellSettings](Set-GShellSettings)
-- [Invoke-ScopeManager](Invoke-ScopeManager)
+- [[Get-GShellClientSecrets]]
+- [[Set-GShellClientSecrets]]
+- [[Remove-GShellClientSecrets]]
+- [[Get-GShellDomain]]
+- [[Set-GShellDomain]]
+- [[Remove-GShellDomain]]
+- [[Get-GShellUser]]
+- [[Remove-GShellUser]]
+- [[Set-GShellServiceAccount]]
+- [[Set-GShellSettings]]
+- [[Invoke-GShellScopeManager]]
+- [[New-GShellStandardQueryParameters]]
 
 # <a name="adminsettings"></a>[Admin Settings Cmdlets](https://developers.google.com/admin-sdk/admin-settings/)
 ## The Google Apps Admin Settings API allows administrators of Google Apps domains to retrieve and change the settings of their domains in the form of Google Data API feeds.
-- [Get-GAdminSettingsAdminSecondaryEmail](Get-GAdminSettingsAdminSecondaryEmail)
-- [Get-GAdminSettingsCountryCode](Get-GAdminSettingsCountryCode)
-- [Get-GAdminSettingsCreationTime](Get-GAdminSettingsCreationTime)
-- [Get-GAdminSettingsCurrentUsers](Get-GAdminSettingsCurrentUsers)
-- [Get-GAdminSettingsCustomerPin](Get-GAdminSettingsCustomerPin)
-- [Get-GAdminSettingsDefaultLanguage](Get-GAdminSettingsDefaultLanguage)
-- [Set-GAdminSettingsDefaultLanguage](Set-GAdminSettingsDefaultLanguage)
-- [Get-GAdminSettingsEmailGateway](Get-GAdminSettingsEmailGateway)
-- [Set-GAdminSettingsEmailGateway](Set-GAdminSettingsEmailGateway)
-- [Get-GAdminSettingsMaximumUsers](Get-GAdminSettingsMaximumUsers)
-- [Get-GAdminSettingsMxVerificationRecords](Get-GAdminSettingsMxVerificationRecords)
-- [Set-GAdminSettingsMxVerificationRecords](Set-GAdminSettingsMxVerificationRecords)
-- [Get-GAdminSettingsOrganizationName](Get-GAdminSettingsOrganizationName)
-- [Set-GAdminSettingsOrganizationName](Set-GAdminSettingsOrganizationName)
-- [Get-GAdminSettingsProductVersion](Get-GAdminSettingsProductVersion)
-- [Get-GAdminSettingsSsoSettings](Get-GAdminSettingsSsoSettings)
-- [Set-GAdminSettingsSsoSettings](Set-GAdminSettingsSsoSettings)
-- [Get-GAdminSettingsSsoSigningKey](Get-GAdminSettingsSsoSigningKey)
-- [Set-GAdminSettingsSsoSigningKey](Set-GAdminSettingsSsoSigningKey)
-- [Set-GAdminSettingsCustomLogo](Set-GAdminSettingsCustomLogo)
-- [Set-GAdminSettingsEmailRouting](Set-GAdminSettingsEmailRouting)
+
+## Deprectiation Notice: The Admin Settings API is deprecated and is scheduled to be sunset on August 16, 2017. See the following URL for more information: https://developers.google.com/admin-sdk/admin-settings/
+- [[Get-GAdminSettingsAdminSecondaryEmail]]
+- [[Get-GAdminSettingsCountryCode]]
+- [[Get-GAdminSettingsCreationTime]]
+- [[Get-GAdminSettingsCurrentUsers]]
+- [[Get-GAdminSettingsCustomerPin]]
+- [[Get-GAdminSettingsDefaultLanguage]]
+- [[Set-GAdminSettingsDefaultLanguage]]
+- [[Get-GAdminSettingsEmailGateway]]
+- [[Set-GAdminSettingsEmailGateway]]
+- [[Get-GAdminSettingsMaximumUsers]]
+- [[Get-GAdminSettingsMxVerificationRecords]]
+- [[Set-GAdminSettingsMxVerificationRecords]]
+- [[Get-GAdminSettingsOrganizationName]]
+- [[Set-GAdminSettingsOrganizationName]]
+- [[Get-GAdminSettingsProductVersion]]
+- [[Get-GAdminSettingsSsoSettings]]
+- [[Set-GAdminSettingsSsoSettings]]
+- [[Get-GAdminSettingsSsoSigningKey]]
+- [[Set-GAdminSettingsSsoSigningKey]]
+- [[Set-GAdminSettingsCustomLogo]]
+- [[Set-GAdminSettingsEmailRouting]]
 
 # <a name="calendar"></a>[Calendar Cmdlets](https://developers.google.com/google-apps/calendar/)
 ## The Calendar API lets you display, create and modify calendar events as well as work with many other calendar-related objects, such as calendars or access controls.
 
 #### Calendar
-- [Get-GCalendar](Get-GCalendar)
-- [Set-GCalendar](Set-GCalendar)
-- [New-GCalendar](New-GCalendar)
-- [Remove-GCalendar](Remove-GCalendar)
-- [Clear-GCalendar](Clear-GCalendar)
+- [[Get-GCalendar]]
+- [[Set-GCalendar]]
+- [[New-GCalendar]]
+- [[Remove-GCalendar]]
+- [[Clear-GCalendar]]
 
 #### ACL
-- [Get-GCalendarAcl](Get-GCalendarAcl)
-- [Set-GCalendarAcl](Set-GCalendarAcl)
-- [New-GCalendarAcl](New-GCalendarAcl)
-- [Remove-GCalendarAcl](Remove-GCalendarAcl)
-- [Watch-GCalendarAcl](Watch-GCalendarAcl)
+- [[Get-GCalendarAcl]]
+- [[Set-GCalendarAcl]]
+- [[New-GCalendarAcl]]
+- [[Remove-GCalendarAcl]]
+- [[Watch-GCalendarAcl]]
 
 #### List
-- [Get-GCalendarList](Get-GCalendarList)
-- [Set-GCalendarList](Set-GCalendarList)
-- [New-GCalendarList](New-GCalendarList)
-- [Remove-GCalendarList](Remove-GCalendarList)
-- [Watch-GCalendarList](Watch-GCalendarList)
+- [[Get-GCalendarList]]
+- [[Set-GCalendarList]]
+- [[New-GCalendarList]]
+- [[Remove-GCalendarList]]
+- [[Watch-GCalendarList]]
 
 #### Event
-- [Get-GCalendarEvent](Get-GCalendarEvent)
-- [Set-GCalendarEvent](Set-GCalendarEvent)
-- [Update-GCalendarEvent](Update-GCalendarEvent)
-- [New-GCalendarEvent](New-GCalendarEvent)
-- [Remove-GCalendarEvent](Remove-GCalendarEvent)
-- [Add-GCalendarEvent](Add-GCalendarEvent)
-- [Move-GCalendarEvent](Move-GCalendarEvent)
-- [Import-GCalendarEvent](Import-GCalendarEvent)
-- [Watch-GCalendarEvent](Watch-GCalendarEvent)
-- [Get-GCalendarEventInstance](Get-GCalendarEventInstance)
+- [[Get-GCalendarEvent]]
+- [[Set-GCalendarEvent]]
+- [[Update-GCalendarEvent]]
+- [[New-GCalendarEvent]]
+- [[Remove-GCalendarEvent]]
+- [[Add-GCalendarEvent]]
+- [[Move-GCalendarEvent]]
+- [[Import-GCalendarEvent]]
+- [[Watch-GCalendarEvent]]
+- [[Get-GCalendarEventInstance]]
 
 #### Other Calendar Cmdlets
-- [Get-GCalendarColor](Get-GCalendarColor)
-- [Get-GCalendarFreebusy](Get-GCalendarFreebusy)
-- [Get-GCalendarSettings](Get-GCalendarSettings)
-- [Watch-GCalendarSettings](Watch-GCalendarSettings)
-- [Stop-GCalendarChannel](Stop-GCalendarChannel)
+- [[Get-GCalendarColor]]
+- [[Get-GCalendarFreebusy]]
+- [[Get-GCalendarSettings]]
+- [[Watch-GCalendarSettings]]
+- [[Stop-GCalendarChannel]]
 
 #### Accessory Cmdlets
-- [New-GCalendarAclRuleObj](New-GCalendarAclRuleObj)
-- [New-GCalendarAclRuleScopeDataObj](New-GCalendarAclRuleScopeDataObj)
-- [New-GCalendarListEntryNotificationSettingsDataObj](New-GCalendarListEntryNotificationSettingsDataObj)
-- [New-GCalendarListEntryObj](New-GCalendarListEntryObj)
-- [New-GCalendarNotificationObj](New-GCalendarNotificationObj)
-- [New-GCalendarObj](New-GCalendarObj)
-- [New-GCalendarChannelObj](New-GCalendarChannelObj)
-- [New-GCalendarEventAttachmentObj](New-GCalendarEventAttachmentObj)
-- [New-GCalendarEventAttendeeObj](New-GCalendarEventAttendeeObj)
-- [New-GCalendarEventDateTimeObj](New-GCalendarEventDateTimeObj)
-- [New-GCalendarEventExtendedPropertiesDataObj](New-GCalendarEventExtendedPropertiesDataObj)
-- [New-GCalendarEventGadgetDataObj](New-GCalendarEventGadgetDataObj)
-- [New-GCalendarEventObj](New-GCalendarEventObj)
-- [New-GCalendarEventOrganizerDataObj](New-GCalendarEventOrganizerDataObj)
-- [New-GCalendarEventReminderObj](New-GCalendarEventReminderObj)
-- [New-GCalendarEventRemindersDataObj](New-GCalendarEventRemindersDataObj)
-- [New-GCalendarEventSourceDataObj](New-GCalendarEventSourceDataObj)
+- [[New-GCalendarAclRuleObj]]
+- [[New-GCalendarAclRuleScopeDataObj]]
+- [[New-GCalendarListEntryNotificationSettingsDataObj]]
+- [[New-GCalendarListEntryObj]]
+- [[New-GCalendarNotificationObj]]
+- [[New-GCalendarObj]]
+- [[New-GCalendarChannelObj]]
+- [[New-GCalendarEventAttachmentObj]]
+- [[New-GCalendarEventAttendeeObj]]
+- [[New-GCalendarEventDateTimeObj]]
+- [[New-GCalendarEventExtendedPropertiesDataObj]]
+- [[New-GCalendarEventGadgetDataObj]]
+- [[New-GCalendarEventObj]]
+- [[New-GCalendarEventOrganizerDataObj]]
+- [[New-GCalendarEventReminderObj]]
+- [[New-GCalendarEventRemindersDataObj]]
+- [[New-GCalendarEventSourceDataObj]]
 
 
 # <a name="classroom"></a>[Classroom Cmdlets](https://developers.google.com/classroom/)
 ## Google Classroom is mission control for your classes. As a free service for teachers and students, you can create classes, distribute assignments, send feedback, and see everything in one place.
 #### Alias
-- [Get-GClassroomAlias](Get-GClassroomAlias)
-- [New-GClassroomAlias](New-GClassroomAlias)
-- [Remove-GClassroomAlias](Remove-GClassroomAlias)
+- [[Get-GClassroomAlias]]
+- [[New-GClassroomAlias]]
+- [[Remove-GClassroomAlias]]
 
 #### Course
-- [Get-GClassroomCourse](Get-GClassroomCourse)
-- [Set-GClassroomCourse](Set-GClassroomCourse)
-- [New-GClassroomCourse](New-GClassroomCourse)
-- [Remove-GClassroomCourse](Remove-GClassroomCourse)
+- [[Get-GClassroomCourse]]
+- [[Set-GClassroomCourse]]
+- [[New-GClassroomCourse]]
+- [[Remove-GClassroomCourse]]
+
+#### Course Work
+- [[Get-GClassroomCourseWork]]
+- [[New-GClassroomCourseWork]]
+
+#### Guardian
+- [[Get-GClassroomGuardian]]
+- [[Remove-GClassroomGuardian]]
+
+#### Guardian Invitation
+- [[Get-GClassroomGuardianInvitation]]
+- [[New-GClassroomGuardianInvitation]]
+- [[Set-GClassroomGuardianInvitation]]
 
 #### Invitation
-- [Get-GClassroomInvitation](Get-GClassroomInvitation)
-- [New-GClassroomInvitation](New-GClassroomInvitation)
-- [Remove-GClassroomInvitation](Remove-GClassroomInvitation)
-- [Approve-GClassroomInvitation](Approve-GClassroomInvitation)
+- [[Get-GClassroomInvitation]]
+- [[New-GClassroomInvitation]]
+- [[Remove-GClassroomInvitation]]
+- [[Approve-GClassroomInvitation]]
 
 #### Student
-- [Get-GClassroomStudent](Get-GClassroomStudent)
-- [New-GClassroomStudent](New-GClassroomStudent)
-- [Remove-GClassroomStudent](Remove-GClassroomStudent)
+- [[Get-GClassroomStudent]]
+- [[New-GClassroomStudent]]
+- [[Remove-GClassroomStudent]]
+
+#### Student Submission
+- [[Get-GClassroomStudentSubmission]]
+- [[Set-GClassroomStudentSubmission]]
+- [[Set-GClassroomStudentSubmissionAttachment]]
 
 #### Teacher
-- [Get-GClassroomTeacher](Get-GClassroomTeacher)
-- [New-GClassroomTeacher](New-GClassroomTeacher)
-- [Remove-GClassroomTeacher](Remove-GClassroomTeacher)
+- [[Get-GClassroomTeacher]]
+- [[New-GClassroomTeacher]]
+- [[Remove-GClassroomTeacher]]
 
 #### User Profile
-- [Get-GClassroomUserProfile](Get-GClassroomUserProfile)
+- [[Get-GClassroomUserProfile]]
 
 
 #### Accessory Cmdlets
-- [New-GClassroomCourseAliasObj](New-GClassroomCourseAliasObj)
-- [New-GClassroomCourseObj](New-GClassroomCourseObj)
-- [New-GClassroomGlobalPermissionObj](New-GClassroomGlobalPermissionObj)
-- [New-GClassroomInvitationObj](New-GClassroomInvitationObj)
-- [New-GClassroomNameObj](New-GClassroomNameObj)
-- [New-GClassroomStudentObj](New-GClassroomStudentObj)
-- [New-GClassroomTeacherObj](New-GClassroomTeacherObj)
-- [New-GClassroomUserProfileObj](New-GClassroomUserProfileObj)
+- [[New-GClassroomAssignmentObj]]
+- [[New-GClassroomAssignmentSubmissionObj]]
+- [[New-GClassroomAttachmentObj]]
+- [[New-GClassroomCourseAliasObj]]
+- [[New-GClassroomCourseMaterialObj]]
+- [[New-GClassroomCourseMaterialSetObj]]
+- [[New-GClassroomCourseObj]]
+- [[New-GClassroomCourseWorkObj]]
+- [[New-GClassroomDateObj]]
+- [[New-GClassroomDriveFileObj]]
+- [[New-GClassroomDriveFolderObj]]
+- [[New-GClassroomFormObj]]
+- [[New-GClassroomGlobalPermissionObj]]
+- [[New-GClassroomGuardianInvitationObj]]
+- [[New-GClassroomGuardianObj]]
+- [[New-GClassroomInvitationObj]]
+- [[New-GClassroomLinkObj]]
+- [[New-GClassroomMaterialObj]]
+- [[New-GClassroomMultipleChoiceQuestionObj]]
+- [[New-GClassroomMultipleChoiceSubmissionObj]]
+- [[New-GClassroomNameObj]]
+- [[New-GClassroomSharedDriveFileObj]]
+- [[New-GClassroomShortAnswerSubmissionObj]]
+- [[New-GClassroomStudentObj]]
+- [[New-GClassroomStudentSubmissionObj]]
+- [[New-GClassroomTeacherObj]]
+- [[New-GClassroomTimeOfDayObj]]
+- [[New-GClassroomUserProfileObj]]
+- [[New-GClassroomYouTubeVideoObj]]
 
 
 # <a name="datatransfer"></a>[Data Transfer Cmdlets](https://developers.google.com/admin-sdk/data-transfer/)
 ## The Data Transfer API manages the transfer of data from one user to another within a domain. One use case of this transfer is to reallocate application data belonging to a user who has left the organization.
-- [Get-GDataTransfer](Get-GDataTransfer)
-- [Get-GDataTransferApplication](Get-GDataTransferApplication)
-- [New-GDataTransfer](New-GDataTransfer)
-- [New-GDataTransferApplicationDataObj](New-GDataTransferApplicationDataObj)
-- [New-GDataTransferApplicationObj](New-GDataTransferApplicationObj)
-- [New-GDataTransferApplicationParamObj](New-GDataTransferApplicationParamObj)
-- [New-GDataTransferDataObj](New-GDataTransferDataObj)
+- [[Get-GDataTransfer]]
+- [[Get-GDataTransferApplication]]
+- [[New-GDataTransfer]]
+- [[New-GDataTransferApplicationDataObj]]
+- [[New-GDataTransferApplicationObj]]
+- [[New-GDataTransferApplicationParamObj]]
+- [[New-GDataTransferDataObj]]
 
 # <a name="directory"></a>[Directory Cmdlets](https://developers.google.com/admin-sdk/directory/)
 ## The Directory API lets you perform administrative operations on users, groups, organization units, and devices in your account.
+#### Admin
+- [[Set-GAUserAdmin]]
+
 #### ASP
-- [Get-GAAsp](Get-GAAsp)
-- [Remove-GAAsp](Remove-GAAsp)
+- [[Get-GAAsp]]
+- [[Remove-GAAsp]]
 
 #### Channel
-- [Stop-GAChannel](Stop-GAChannel)
+- [[Stop-GAChannel]]
 
 #### Calendar
-- [Get-GACalendar](Get-GACalendar)
-- [Set-GACalendar](Set-GACalendar)
-- [New-GACalendar](New-GACalendar)
-- [Remove-GACalendar](Remove-GACalendar)
+- [[Get-GACalendar]]
+- [[Set-GACalendar]]
+- [[New-GACalendar]]
+- [[Remove-GACalendar]]
 
 #### ChromeOS Device
-- [Get-GAChromeosdevice](Get-GAChromeosdevice)
-- [Set-GAChromeosdevice](Set-GAChromeosdevice)
+- [[Get-GAChromeosdevice]]
+- [[Set-GAChromeosdevice]]
+- [[Invoke-GAChromeosdevice]]
 
 #### Customers
-- [Get-GACustomers](Get-GACustomers)
-- [Set-GACustomers](Set-GACustomers)
+- [[Get-GACustomers]]
+- [[Set-GACustomers]]
 
 #### Domain
-- [Get-GADomain](Get-GADomain)
-- [New-GADomain](New-GADomain)
-- [Remove-GADomain](Remove-GADomain)
+- [[Get-GADomain]]
+- [[New-GADomain]]
+- [[Remove-GADomain]]
 
 #### Domain Alias
-- [Get-GADomainAlias](Get-GADomainAlias)
-- [New-GADomainAlias](New-GADomainAlias)
-- [Remove-GADomainAlias](Remove-GADomainAlias)
+- [[Get-GADomainAlias]]
+- [[New-GADomainAlias]]
+- [[Remove-GADomainAlias]]
 
 #### Group
-- [Get-GAGroup](Get-GAGroup)
-- [Set-GAGroup](Set-GAGroup)
-- [New-GAGroup](New-GAGroup)
-- [Remove-GAGroup](Remove-GAGroup)
+- [[Get-GAGroup]]
+- [[Set-GAGroup]]
+- [[New-GAGroup]]
+- [[Remove-GAGroup]]
 
 #### Group Alias
-- [Get-GAGroupAlias](Get-GAGroupAlias)
-- [New-GAGroupAlias](New-GAGroupAlias)
-- [Remove-GAGroupAlias](Remove-GAGroupAlias)
+- [[Get-GAGroupAlias]]
+- [[New-GAGroupAlias]]
+- [[Remove-GAGroupAlias]]
 
 #### Group Member
-- [Get-GAGroupMember](Get-GAGroupMember)
-- [Set-GAGroupMember](Set-GAGroupMember)
-- [Add-GAGroupMember](Add-GAGroupMember)
-- [Remove-GAGroupMember](Remove-GAGroupMember)
+- [[Get-GAGroupMember]]
+- [[Set-GAGroupMember]]
+- [[Add-GAGroupMember]]
+- [[Remove-GAGroupMember]]
 
 #### Mobile Device
-- [Get-GAMobiledevice](Get-GAMobiledevice)
-- [Remove-GAMobiledevice](Remove-GAMobiledevice)
-- [Invoke-GAMobiledevice](Invoke-GAMobiledevice)
+- [[Get-GAMobiledevice]]
+- [[Remove-GAMobiledevice]]
+- [[Invoke-GAMobiledevice]]
 
 #### Notification
-- [Get-GANotification](Get-GANotification)
-- [Set-GANotification](Set-GANotification)
-- [Remove-GANotification](Remove-GANotification)
+- [[Get-GANotification]]
+- [[Set-GANotification]]
+- [[Remove-GANotification]]
 
 #### Org Unit
-- [Get-GAOrgUnit](Get-GAOrgUnit)
-- [Set-GAOrgUnit](Set-GAOrgUnit)
-- [New-GAOrgUnit](New-GAOrgUnit)
-- [Remove-GAOrgUnit](Remove-GAOrgUnit)
+- [[Get-GAOrgUnit]]
+- [[Set-GAOrgUnit]]
+- [[New-GAOrgUnit]]
+- [[Remove-GAOrgUnit]]
 
 #### Privilege
-- [Get-GAPrivilege](Get-GAPrivilege)
+- [[Get-GAPrivilege]]
 
 #### Role
-- [Get-GARole](Get-GARole)
-- [Set-GARole](Set-GARole)
-- [New-GARole](New-GARole)
-- [Remove-GARole](Remove-GARole)
+- [[Get-GARole]]
+- [[Set-GARole]]
+- [[New-GARole]]
+- [[Remove-GARole]]
 
 #### Role Assignment
-- [Get-GARoleAssignment](Get-GARoleAssignment)
-- [New-GARoleAssignment](New-GARoleAssignment)
-- [Remove-GARoleAssignment](Remove-GARoleAssignment)
+- [[Get-GARoleAssignment]]
+- [[New-GARoleAssignment]]
+- [[Remove-GARoleAssignment]]
 
 #### Schema
-- [Get-GASchema](Get-GASchema)
-- [Set-GASchema](Set-GASchema)
-- [New-GASchema](New-GASchema)
-- [Remove-GASchema](Remove-GASchema)
-- [New-GASchemaField](New-GASchemaField) *
-- [New-GASchemaFieldCollection](New-GASchemaFieldCollection) *
+- [[Get-GASchema]]
+- [[Set-GASchema]]
+- [[New-GASchema]]
+- [[Remove-GASchema]]
+- [[New-GASchemaField]]
+- [[New-GASchemaFieldCollection]]
 
 #### Token
-- [Get-GAToken](Get-GAToken)
-- [Remove-GAToken](Remove-GAToken)
+- [[Get-GAToken]]
+- [[Remove-GAToken]]
 
 #### User
-- [Get-GAUser](Get-GAUser)
-- [Set-GAUser](Set-GAUser)
-- [New-GAUser](New-GAUser)
-- [Remove-GAUser](Remove-GAUser)
-- [Restore-GAUser](Restore-GAUser)
+- [[Get-GAUser]]
+- [[Set-GAUser]]
+- [[New-GAUser]]
+- [[Remove-GAUser]]
+- [[Restore-GAUser]]
 
 #### User Alias
-- [Get-GAUserAlias](Get-GAUserAlias)
-- [New-GAUserAlias](New-GAUserAlias)
-- [Remove-GAUserAlias](Remove-GAUserAlias)
+- [[Get-GAUserAlias]]
+- [[New-GAUserAlias]]
+- [[Remove-GAUserAlias]]
 
 #### User Photo
-- [Get-GAUserPhoto](Get-GAUserPhoto)
-- [Set-GAUserPhoto](Set-GAUserPhoto)
-- [Remove-GAUserPhoto](Remove-GAUserPhoto)
+- [[Get-GAUserPhoto]]
+- [[Set-GAUserPhoto]]
+- [[Remove-GAUserPhoto]]
 
 #### User Property *
-- [Get-GAUserProperty](Get-GAUserProperty) *
-- [New-GAUserProperty](New-GAUserProperty) *
-- [Remove-GAUserProperty](Remove-GAUserProperty) *
-- [New-GAUserPropertyCollection](New-GAUserPropertyCollection) *
+- [[Get-GAUserProperty]]
+- [[New-GAUserProperty]]
+- [[Remove-GAUserProperty]]
+- [[New-GAUserPropertyCollection]]
 
 #### Verification Code
-- [Get-GAVerificationCode](Get-GAVerificationCode)
-- [New-GAVerificationCode](New-GAVerificationCode)
-- [Revoke-GAVerificationCode](Revoke-GAVerificationCode)
+- [[Get-GAVerificationCode]]
+- [[New-GAVerificationCode]]
+- [[Revoke-GAVerificationCode]]
 
 #### Accessory Cmdlets
-- [New-GAAliasObj](New-GAAliasObj)
-- [New-GACalendarResourceObj](New-GACalendarResourceObj)
-- [New-GACustomerObj](New-GACustomerObj)
-- [New-GACustomerPostalAddressObj](New-GACustomerPostalAddressObj)
-- [New-GADomainAliasObj](New-GADomainAliasObj)
-- [New-GADomainsObj](New-GADomainsObj)
-- [New-GARoleAssignmentObj](New-GARoleAssignmentObj)
-- [New-GARoleObj](New-GARoleObj)
-- [New-GASchemaFieldSpecObj](New-GASchemaFieldSpecObj)
-- [New-GASchemaObj](New-GASchemaObj)
-- [New-GAUserAddressObj](New-GAUserAddressObj)
-- [New-GAUserEmailObj](New-GAUserEmailObj)
-- [New-GAUserExternalIdObj](New-GAUserExternalIdObj)
-- [New-GAUserImObj](New-GAUserImObj)
-- [New-GAUserNameObj](New-GAUserNameObj)
-- [New-GAUserObj](New-GAUserObj)
-- [New-GAUserOrganizationObj](New-GAUserOrganizationObj)
-- [New-GAUserPhoneObj](New-GAUserPhoneObj)
-- [New-GAUserRelationObj](New-GAUserRelationObj)
-- [New-GAUserWebsiteObj](New-GAUserWebsiteObj)
+- [[New-GAAliasObj]]
+- [[New-GACalendarResourceObj]]
+- [[New-GACustomerObj]]
+- [[New-GACustomerPostalAddressObj]]
+- [[New-GADomainAliasObj]]
+- [[New-GADomainsObj]]
+- [[New-GARoleAssignmentObj]]
+- [[New-GARoleObj]]
+- [[New-GASchemaFieldSpecObj]]
+- [[New-GASchemaObj]]
+- [[New-GAUserAddressObj]]
+- [[New-GAUserEmailObj]]
+- [[New-GAUserExternalIdObj]]
+- [[New-GAUserImObj]]
+- [[New-GAUserNameObj]]
+- [[New-GAUserObj]]
+- [[New-GAUserOrganizationObj]]
+- [[New-GAUserPhoneObj]]
+- [[New-GAUserRelationObj]]
+- [[New-GAUserWebsiteObj]]
 
 # <a name="discovery"></a>[Discovery Cmdlets](https://developers.google.com/discovery/)
 ## Programmatically read metadata about Google APIs.
-- [Get-GDiscoveryList](Get-GDiscoveryList)
-- [Get-GDiscoveryRestData](Get-GDiscoveryRestData)
+- [[Get-GDiscoveryList]]
+- [[Get-GDiscoveryRestData]]
 
 # <a name="drive"></a>[Drive Cmdlets](https://developers.google.com/drive/v2/web/about-sdk)
 ## The Drive platform gives you a group of APIs along with client libraries, language-specific examples, and documentation to help you develop apps that integrate with Drive.
 
 #### Change
-- [Get-GDriveChange](Get-GDriveChange)
-- [Watch-GDriveChange](Watch-GDriveChange)
+- [[Get-GDriveChange]]
+- [[Watch-GDriveChange]]
 
 #### Comment
-- [Get-GDriveComment](Get-GDriveComment)
-- [New-GDriveComment](New-GDriveComment)
-- [Remove-GDriveComment](Remove-GDriveComment)
-- [Update-GDriveComment](Update-GDriveComment)
+- [[Get-GDriveComment]]
+- [[New-GDriveComment]]
+- [[Remove-GDriveComment]]
+- [[Update-GDriveComment]]
 
 #### File
-- [Get-GDriveFile](Get-GDriveFile)
-- [New-GDriveFile](New-GDriveFile)
-- [Copy-GDriveFile](Copy-GDriveFile)
-- [Export-GDriveFile](Export-GDriveFile)
-- [Update-GDriveFile](Update-GDriveFile)
-- [Remove-GDriveFile](Remove-GDriveFile)
-- [Watch-GDriveFile](Watch-GDriveFile)
-- [New-GDriveFileId](New-GDriveFileId)
-- [Clear-GDriveTrash](Clear-GDriveTrash)
+- [[Get-GDriveFile]]
+- [[New-GDriveFile]]
+- [[Copy-GDriveFile]]
+- [[Export-GDriveFile]]
+- [[Update-GDriveFile]]
+- [[Remove-GDriveFile]]
+- [[Watch-GDriveFile]]
+- [[New-GDriveFileId]]
+- [[Clear-GDriveTrash]]
 
 #### Permissions
-- [Get-GDrivePermission](Get-GDrivePermission)
-- [New-GDrivePermission](New-GDrivePermission)
-- [Remove-GDrivePermission](Remove-GDrivePermission)
+- [[Get-GDrivePermission]]
+- [[New-GDrivePermission]]
+- [[Remove-GDrivePermission]]
 
 #### Reply
-- [Get-GDriveReply](Get-GDriveReply)
-- [New-GDriveReply](New-GDriveReply)
-- [Remove-GDriveReply](Remove-GDriveReply)
+- [[Get-GDriveReply]]
+- [[New-GDriveReply]]
+- [[Remove-GDriveReply]]
 
 #### Revision
-- [Get-GDriveRevision](Get-GDriveRevision)
-- [Remove-GDriveRevision](Remove-GDriveRevision)
+- [[Get-GDriveRevision]]
+- [[Remove-GDriveRevision]]
 
 #### Other Cmdlets
-- [Get-GDriveAbout](Get-GDriveAbout)
-- [Get-GDriveChangeStartPageToken](Get-GDriveChangeStartPageToken)
-- [Stop-GDriveChannel](Stop-GDriveChannel)
+- [[Get-GDriveAbout]]
+- [[Get-GDriveChangeStartPageToken]]
+- [[Stop-GDriveChannel]]
 
 #### Accessory Cmdlets
-- [New-GDriveCommentObj](New-GDriveCommentObj)
-- [New-GDriveCommentQuotedFileContentDataObj](New-GDriveCommentQuotedFileContentDataObj)
-- [New-GDriveContentHintsDataThumbnailDataObj](New-GDriveContentHintsDataThumbnailDataObj)
-- [New-GDriveFileCapabilitiesDataObj](New-GDriveFileCapabilitiesDataObj)
-- [New-GDriveFileContentHintsDataObj](New-GDriveFileContentHintsDataObj)
-- [New-GDriveFileImageMediaMetadataDataObj](New-GDriveFileImageMediaMetadataDataObj)
-- [New-GDriveFileObj](New-GDriveFileObj)
-- [New-GDriveFileVideoMediaMetadataDataObj](New-GDriveFileVideoMediaMetadataDataObj)
-- [New-GDriveImageMediaMetadataDataLocationDataObj](New-GDriveImageMediaMetadataDataLocationDataObj)
-- [New-GDrivePermissionObj](New-GDrivePermissionObj)
-- [New-GDriveReplyObj](New-GDriveReplyObj)
-- [New-GDriveUserObj](New-GDriveUserObj)
+- [[New-GDriveCommentObj]]
+- [[New-GDriveCommentQuotedFileContentDataObj]]
+- [[New-GDriveContentHintsDataThumbnailDataObj]]
+- [[New-GDriveFileCapabilitiesDataObj]]
+- [[New-GDriveFileContentHintsDataObj]]
+- [[New-GDriveFileImageMediaMetadataDataObj]]
+- [[New-GDriveFileObj]]
+- [[New-GDriveFileVideoMediaMetadataDataObj]]
+- [[New-GDriveImageMediaMetadataDataLocationDataObj]]
+- [[New-GDrivePermissionObj]]
+- [[New-GDriveReplyObj]]
+- [[New-GDriveUserObj]]
 
 # <a name="emailsettings"></a>[Email Settings Cmdlets](https://developers.google.com/admin-sdk/email-settings/)
 ## The Email Settings API enables Google partners to programmatically manipulate most user-level Google Mail settings.
+## Deprectiation Notice: The Email Settings API is deprecated and will be turned off on July 7, 2017. Migrate to the Gmail API as soon as possible to avoid disruptions to your application. See the following URL for more information: https://developers.google.com/admin-sdk/email-settings/
 #### Delegation
-- [Get-GEmailSettingsDelegation](Get-GEmailSettingsDelegation)
-- [New-GEmailSettingsDelegation](New-GEmailSettingsDelegation)
-- [Remove-GEmailSettingsDelegation](Remove-GEmailSettingsDelegation)
+- [[Get-GEmailSettingsDelegation]]
+- [[New-GEmailSettingsDelegation]]
+- [[Remove-GEmailSettingsDelegation]]
 
 #### Forwarding
-- [Get-GEmailSettingsForwarding](Get-GEmailSettingsForwarding)
-- [Set-GEmailSettingsForwarding](Set-GEmailSettingsForwarding)
+- [[Get-GEmailSettingsForwarding]]
+- [[Set-GEmailSettingsForwarding]]
 
 #### IMAP Settings
-- [Get-GEmailSettingsImap](Get-GEmailSettingsImap)
-- [Set-GEmailSettingsImap](Set-GEmailSettingsImap)
+- [[Get-GEmailSettingsImap]]
+- [[Set-GEmailSettingsImap]]
 
 #### Label
-- [Get-GEmailSettingsLabel](Get-GEmailSettingsLabel)
-- [New-GEmailSettingsLabel](New-GEmailSettingsLabel)
-- [Remove-GEmailSettingsLabel](Remove-GEmailSettingsLabel)
+- [[Get-GEmailSettingsLabel]]
+- [[New-GEmailSettingsLabel]]
+- [[Remove-GEmailSettingsLabel]]
 
 #### POP Settings
-- [Get-GEmailSettingsPop](Get-GEmailSettingsPop)
-- [Set-GEmailSettingsPop](Set-GEmailSettingsPop)
+- [[Get-GEmailSettingsPop]]
+- [[Set-GEmailSettingsPop]]
 
 #### SendAs Alias
-- [Get-GEmailSettingsSendasAlias](Get-GEmailSettingsSendasAlias)
-- [New-GEmailSettingsSendasAlias](New-GEmailSettingsSendasAlias)
+- [[Get-GEmailSettingsSendasAlias]]
+- [[New-GEmailSettingsSendasAlias]]
 
 #### Signature
-- [Get-GEmailSettingsSignature](Get-GEmailSettingsSignature)
-- [Set-GEmailSettingsSignature](Set-GEmailSettingsSignature)
+- [[Get-GEmailSettingsSignature]]
+- [[Set-GEmailSettingsSignature]]
 
 #### Vacation Responder
-- [Get-GEmailSettingsVacationResponder](Get-GEmailSettingsVacationResponder)
-- [Set-GEmailSettingsVacationResponder](Set-GEmailSettingsVacationResponder)
+- [[Get-GEmailSettingsVacationResponder]]
+- [[Set-GEmailSettingsVacationResponder]]
 
 #### Other Cmdlets
-- [New-GEmailSettingsFilter](New-GEmailSettingsFilter)
-- [Set-GEmailSettingsGeneral](Set-GEmailSettingsGeneral)
-- [Set-GEmailSettingsLanguage](Set-GEmailSettingsLanguage)
-- [Set-GEmailSettingsWebClip](Set-GEmailSettingsWebClip)
+- [[New-GEmailSettingsFilter]]
+- [[Set-GEmailSettingsGeneral]]
+- [[Set-GEmailSettingsLanguage]]
+- [[Set-GEmailSettingsWebClip]]
 
 # <a name="gmail"></a>[Gmail Cmdlets](https://developers.google.com/gmail/api/)
 ## Read and send messages, work with labels, and search for specific threads.
 #### Attachment
-- [Get-GGmailAttachment](Get-GGmailAttachment)
+- [[Get-GGmailAttachment]]
 
 #### Draft
-- [Get-GGmailDraft](Get-GGmailDraft)
-- [Set-GGmailDraft](Set-GGmailDraft)
-- [New-GGmailDraft](New-GGmailDraft)
-- [Remove-GGmailDraft](Remove-GGmailDraft)
-- [Send-GGmailDraft](Send-GGmailDraft)
+- [[Get-GGmailDraft]]
+- [[Set-GGmailDraft]]
+- [[New-GGmailDraft]]
+- [[Remove-GGmailDraft]]
+- [[Send-GGmailDraft]]
+
+#### Filter
+- [[Get-GGmailFilter]]
+- [[New-GGmailFilter]]
+- [[Remove-GGmailFilter]]
+
+#### Forwarding Address
+- [[Get-GGmailForwardingAddress]]
+- [[New-GGmailForwardingAddress]]
+- [[Remove-GGmailForwardingAddress]]
 
 #### History
-- [Get-GGmailHistory](Get-GGmailHistory)
+- [[Get-GGmailHistory]]
 
 #### Label
-- [Get-GGmailLabel](Get-GGmailLabel)
-- [Set-GGmailLabel](Set-GGmailLabel)
-- [New-GGmailLabel](New-GGmailLabel)
-- [Remove-GGmailLabel](Remove-GGmailLabel)
+- [[Get-GGmailLabel]]
+- [[Set-GGmailLabel]]
+- [[New-GGmailLabel]]
+- [[Remove-GGmailLabel]]
 
 #### Message
-- [Get-GGmailMessage](Get-GGmailMessage)
-- [Set-GGmailMessage](Set-GGmailMessage)
-- [New-GGmailMessage](New-GGmailMessage)
-- [Remove-GGmailMessage](Remove-GGmailMessage)
-- [Import-GGmailMessage](Import-GGmailMessage)
-- [Send-GGmailMessage](Send-GGmailMessage)
+- [[Get-GGmailMessage]]
+- [[Set-GGmailMessage]]
+- [[New-GGmailMessage]]
+- [[Remove-GGmailMessage]]
+- [[Import-GGmailMessage]]
+- [[Send-GGmailMessage]]
 
 #### Profile
-- [Get-GGmailProfile](Get-GGmailProfile)
+- [[Get-GGmailProfile]]
+
+#### SendAs
+- [[Get-GGmailSendAs]]
+- [[New-GGmailSendAs]]
+- [[Remove-GGmailSendAs]]
+- [[Send-GGmailSendAsVerification]]
+- [[Set-GGmailSendAs]]
+
+#### Settings
+- [[Get-GGmailSettings]]
+- [[Set-GGmailSettings]]
 
 #### Thread
-- [Get-GGmailThread](Get-GGmailThread)
-- [Set-GGmailThread](Set-GGmailThread)
-- [Remove-GGmailThread](Remove-GGmailThread)
+- [[Get-GGmailThread]]
+- [[Set-GGmailThread]]
+- [[Remove-GGmailThread]]
 
 #### Watch
-- [Stop-GGmail](Stop-GGmail)
-- [Watch-GGmail](Watch-GGmail)
+- [[Stop-GGmail]]
+- [[Watch-GGmail]]
 
 #### Accessory Cmdlets
-- [New-GGmailMessageObj](New-GGmailMessageObj)
-- [New-GGmailMessagePartObj](New-GGmailMessagePartObj)
+- [[New-GGmailAutoForwardingObj]]
+- [[New-GGmailFilterActionObj]]
+- [[New-GGmailFilterCriteriaObj]]
+- [[New-GGmailFilterObj]]
+- [[New-GGmailImapSettingsObj]]
+- [[New-GGmailMessageObj]]
+- [[New-GGmailMessagePartObj]]
+- [[New-GGmailPopSettingsObj]]
+- [[New-GGmailSendAsObj]]
+- [[New-GGmailSmtpMsaObj]]
+- [[New-GGmailVacationSettingsObj]]
+
 
 # <a name="groupsmigration"></a>[Groups Migration Cmdlets](https://developers.google.com/admin-sdk/groups-migration/v1/get-start/getting-started)
 ## Migrate emails from public folders and distribution lists to Google Groups discussion archives.
-- [New-GGroupsMigration](New-GGroupsMigration)
+- [[New-GGroupsMigration]]
 
 # <a name="groupssettings"></a>[Groups Settings Cmdlets](https://developers.google.com/admin-sdk/groups-settings/get_started)
 ## Manage internal and external group access, edit group notifications, configure discussion archiving and message moderation, and customize your account's user groups.
-- [Get-GGroupssettings](Get-GGroupssettings)
-- [Set-GGroupssettings](Set-GGroupssettings)
+- [[Get-GGroupssettings]]
+- [[Set-GGroupssettings]]
 
 #### Accessory Cmdlets
-- [New-GGroupssettingsObj](New-GGroupssettingsObj)
+- [[New-GGroupssettingsObj]]
 
 # <a name="licensing"></a>[Enterprise License Manager Cmdlets](https://developers.google.com/admin-sdk/licensing/v1/get-start/getting-started)
 ## The Enterprise License Manager API lets you assign, update, retrieve, and delete user licenses.
-- [Get-GLicenseAssignment](Get-GLicenseAssignment)
-- [New-GLicenseAssignment](New-GLicenseAssignment)
-- [Remove-GLicenseAssignment](Remove-GLicenseAssignment)
-- [Set-GLicenseAssignment](Set-GLicenseAssignment)
+- [[Get-GLicenseAssignment]]
+- [[New-GLicenseAssignment]]
+- [[Remove-GLicenseAssignment]]
+- [[Set-GLicenseAssignment]]
 
 # <a name="reports"></a>[Reports Cmdlets](https://developers.google.com/admin-sdk/reports/v1/get-start/getting-started)
 ## Use the Reports API to gain insights on content management with Google Drive activity reports. Audit administrator actions. Generate customer and user usage reports.
-- [Get-GRepActivity](Get-GRepActivity)
-- [Get-GRepCustomerUsageReport](Get-GRepCustomerUsageReport)
-- [Get-GRepUserUsageReport](Get-GRepUserUsageReport)
-- [Stop-GRepChannel](Stop-GRepChannel)
-- [Watch-GRepActivity](Watch-GRepActivity)
+- [[Get-GRepActivity]]
+- [[Get-GRepCustomerUsageReport]]
+- [[Get-GRepUserUsageReport]]
+- [[Stop-GRepChannel]]
+- [[Watch-GRepActivity]]
 
 #### Accessory Cmdlets
-- [New-GReportsChannelObj](New-GReportsChannelObj)
+- [[New-GReportsChannelObj]]
 
 # <a name="reseller"></a>[Reseller Cmdlets](https://developers.google.com/admin-sdk/reseller/v1/get-start/getting-started)
 ## Use the Reseller API to place customer orders and manage Google Apps monthly post-pay subscriptions.
 #### Customer
-- [Get-GResellerCustomer](Get-GResellerCustomer)
-- [Set-GResellerCustomer](Set-GResellerCustomer)
-- [New-GResellerCustomer](New-GResellerCustomer)
+- [[Get-GResellerCustomer]]
+- [[Set-GResellerCustomer]]
+- [[New-GResellerCustomer]]
 
 #### Subscription
-- [Get-GResellerSubscription](Get-GResellerSubscription)
-- [New-GResellerSubscription](New-GResellerSubscription)
-- [Remove-GResellerSubscription](Remove-GResellerSubscription)
-- [Enable-GResellerSubscription](Enable-GResellerSubscription)
-- [Suspend-GResellerSubscription](Suspend-GResellerSubscription)
+- [[Get-GResellerSubscription]]
+- [[New-GResellerSubscription]]
+- [[Remove-GResellerSubscription]]
+- [[Enable-GResellerSubscription]]
+- [[Suspend-GResellerSubscription]]
 
 #### Other Cmdlets
-- [Set-GResellerSubscriptionPlan](Set-GResellerSubscriptionPlan)
-- [Set-GResellerSubscriptionRenewal](Set-GResellerSubscriptionRenewal)
-- [Set-GResellerSubscriptionSeats](Set-GResellerSubscriptionSeats)
-- [Start-GResellerSubscriptionPaidService](Start-GResellerSubscriptionPaidService)
+- [[Set-GResellerSubscriptionPlan]]
+- [[Set-GResellerSubscriptionRenewal]]
+- [[Set-GResellerSubscriptionSeats]]
+- [[Start-GResellerSubscriptionPaidService]]
 
 #### Accessory Cmdlets
-- [New-GResellerCustomerObj](New-GResellerCustomerObj)
-- [New-GResellerRenewalSettingsObj](New-GResellerRenewalSettingsObj)
-- [New-GResellerSeatsObj](New-GResellerSeatsObj)
-- [New-GResellerSubscriptionObj](New-GResellerSubscriptionObj)
-- [New-GResellerSubscriptionPlanDataObj](New-GResellerSubscriptionPlanDataObj)
-- [New-GResellerSubscriptionTransferInfoDataObj](New-GResellerSubscriptionTransferInfoDataObj)
-- [New-GResellerSubscriptionTrialSettingsDataObj](New-GResellerSubscriptionTrialSettingsDataObj)
+- [[New-GResellerCustomerObj]]
+- [[New-GResellerRenewalSettingsObj]]
+- [[New-GResellerSeatsObj]]
+- [[New-GResellerSubscriptionObj]]
+- [[New-GResellerSubscriptionPlanDataObj]]
+- [[New-GResellerSubscriptionTransferInfoDataObj]]
+- [[New-GResellerSubscriptionTrialSettingsDataObj]]
 
 # <a name="sharedcontacts"></a>[Shared Contacts Cmdlets](https://developers.google.com/admin-sdk/domain-shared-contacts/)
 ## NOTE: There is only a partial integration with this API. Some features may not work as expected. Use at your own risk and test thoroughly.
 ## Retrieve and update external contacts that are shared to all users in a Google Apps domain. Access specific photos and contacts with query parameters. Learn how to speed up your app with batch requests.
-- [Get-GSharedContact](Get-GSharedContact)
-- [Set-GSharedContact](Set-GSharedContact)
-- [New-GSharedContact](New-GSharedContact)
-- [Remove-GSharedContact](Remove-GSharedContact)
+- [[Get-GSharedContact]]
+- [[Set-GSharedContact]]
+- [[New-GSharedContact]]
+- [[Remove-GSharedContact]]
 
 #### Accessory Cmdlets
-- [New-GSharedContactEmailObj](New-GSharedContactEmailObj)
-- [New-GSharedContactEntryLinkObj](New-GSharedContactEntryLinkObj)
-- [New-GSharedContactExtendedPropertyObj](New-GSharedContactExtendedPropertyObj)
-- [New-GSharedContactImObj](New-GSharedContactImObj)
-- [New-GSharedContactNameObj](New-GSharedContactNameObj)
-- [New-GSharedContactOrgObj](New-GSharedContactOrgObj)
-- [New-GSharedContactPhoneNumberObj](New-GSharedContactPhoneNumberObj)
-- [New-GSharedContactPostalAddressObj](New-GSharedContactPostalAddressObj)
-- [New-GSharedContactWhereObj](New-GSharedContactWhereObj)
+- [[New-GSharedContactEmailObj]]
+- [[New-GSharedContactEntryLinkObj]]
+- [[New-GSharedContactExtendedPropertyObj]]
+- [[New-GSharedContactImObj]]
+- [[New-GSharedContactNameObj]]
+- [[New-GSharedContactOrgObj]]
+- [[New-GSharedContactPhoneNumberObj]]
+- [[New-GSharedContactPostalAddressObj]]
+- [[New-GSharedContactWhereObj]]
