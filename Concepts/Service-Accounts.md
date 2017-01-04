@@ -41,6 +41,9 @@ You should get no errors if it worked properly.
 - Full Access For Calendar: https://www.googleapis.com/auth/calendar<br>
 - Full Access For Drive: https://www.googleapis.com/auth/drive<br>
 
+Note: As of 0.10.0, you should **always** add the following scope, as well:
+https://www.googleapis.com/auth/userinfo.email
+
 **F)** Save out.
 
 ### Step 4 - Use it!

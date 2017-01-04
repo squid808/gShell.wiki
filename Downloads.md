@@ -7,7 +7,7 @@ The installers provided here were created with the [WIX Toolset](http://wixtools
 ###[gShell v0.9.7 - 2016/10/09](https://goo.gl/VOPiRh)
 
 ###Most Recent [Pre-release]
-### [gShell v0.10.0 - 2016/12/27](https://goo.gl/CPrU3a)
+### [gShell v0.10.1 - 2017/01/04](https://goo.gl/CPrU3a)
 
 #####[[What's new?|News]]
 
