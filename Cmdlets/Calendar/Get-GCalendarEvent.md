@@ -18,7 +18,7 @@ Get-GCalendarEvent [-CalendarId] <String> [[-AlwaysIncludeEmail] <Boolean>] [[-M
  [[-PrivateExtendedProperty] <String[]>] [[-Q] <String>] [[-SharedExtendedProperty] <String[]>]
  [[-ShowDeleted] <Boolean>] [[-ShowHiddenInvitations] <Boolean>] [[-SingleEvents] <Boolean>]
  [[-SyncToken] <String>] [[-TimeMax] <DateTime>] [[-TimeMin] <DateTime>] [[-UpdatedMin] <DateTime>]
- [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
+ [-All] [-StandardQueryParams <StandardQueryParameters>] [-GAuthId <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -45,6 +45,21 @@ This automatically generated example serves to show the bare minimum required to
 Additional examples may be added, viewed and edited by users on the community wiki at the URL found in the related links.
 
 ## PARAMETERS
+
+### -All
+A switch to list all results
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: AllUserAliases
+Aliases: 
+
+Required: False
+Position: 17
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -CalendarId
 Calendar identifier.

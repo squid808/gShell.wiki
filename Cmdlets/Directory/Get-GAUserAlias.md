@@ -10,12 +10,6 @@ Get-GAUserAlias [-UserKey] <String> [-StandardQueryParams <StandardQueryParamete
  [-WhatIf] [-Confirm]
 ```
 
-### AllUserAliases
-```
-Get-GAUserAlias [-All] [-ReturnGoogleAPIObjects] [-StandardQueryParams <StandardQueryParameters>]
- [-GAuthId <String>] [-WhatIf] [-Confirm]
-```
-
 ## DESCRIPTION
 List all aliases for a user
 
@@ -44,36 +38,6 @@ Required: True
 Position: 0
 Default value: 
 Accept pipeline input: True (ByPropertyName, ByValue)
-Accept wildcard characters: False
-```
-
-### -All
-A switch to list all results
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: AllUserAliases
-Aliases: 
-
-Required: False
-Position: 2
-Default value: False
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ReturnGoogleAPIObjects
-Return the actual Google API Objects.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: AllUserAliases
-Aliases: 
-
-Required: False
-Position: Named
-Default value: False
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

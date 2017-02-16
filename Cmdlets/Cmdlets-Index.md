@@ -32,7 +32,7 @@
 - [[Set-GShellServiceAccount]]
 - [[Set-GShellSettings]]
 - [[Invoke-GShellScopeManager]]
-- [[New-GShellStandardQueryParameters]]
+- [[New-GShellStandardQueryParametersObj]]
 
 # <a name="adminsettings"></a>[Admin Settings Cmdlets](https://developers.google.com/admin-sdk/admin-settings/)
 ## The Google Apps Admin Settings API allows administrators of Google Apps domains to retrieve and change the settings of their domains in the form of Google Data API feeds.
