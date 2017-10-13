@@ -67,7 +67,7 @@ Any time you want to use a Cmdlet that is part of a particular API set with a pa
 
 This should only have to be done once each time, however. gShell handles the rest.
 
-So, the first time you run you'll need to authenticate, but that can be done by running pretty much any Cmdlet in gShell that talks to Google's servers (any cmdlet that doesn't have a noun starting with gShell). Alternately you can force this by running [[Invoke-ScopeManager]]. So, let's start with an easy one - be sure to replace the user and domain with something that exists for your domain:
+So, the first time you run you'll need to authenticate, but that can be done by running pretty much any Cmdlet in gShell that talks to Google's servers (any cmdlet that doesn't have a noun starting with gShell). Alternately you can force this by running [[Invoke-GShellScopeManager]]. So, let's start with an easy one - be sure to replace the user and domain with something that exists for your domain:
 
 ```powershell
 Get-GAUser myuser mydomain.com
